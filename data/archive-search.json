@@ -1,9 +1,1305 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T19:21:34.750535+00:00",
-  "edition_count": 137,
-  "story_count": 8532,
+  "generated_at": "2026-11-30T19:25:30.624904+00:00",
+  "edition_count": 138,
+  "story_count": 8596,
   "stories": [
+    {
+      "id": "74cd3a19d4b48af4",
+      "source": "Good News Network",
+      "headline": "‘Rubik’s Cube Molecule’ Promises Shapeshifting Semiconductors for Biotechnology",
+      "summary": "In a potential eureka moment, Canadian scientists have identified a molecule that is both good at conducting electricity and flexible enough to bend like natural tissues. The result is the makings of a next-generation semiconductor that can reorganize its shape—hence the Rubik’s cube moniker—and significantly advance the efficiency of biotechnology solutions. “If we want to",
+      "url": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+      "canonical_url": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 14:00:20 +0000",
+      "sections": [
+        "wonderful"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "bccd3076ba132d36",
+      "source": "Variety",
+      "headline": "‘Dunbar’ Medical Thriller Series in the Works at ABC (EXCLUSIVE)",
+      "summary": "A series adaptation of Ken McClure’s medical thriller books featuring Dr. Stephen Dunbar is in active development at ABC. Kevin Fox, a former co-executive producer of “Law & Order: Special Victims Unit,” is set to write “Dunbar” with Veritas Entertainment’s Peter Jaysen and Alan Gasmer. Andy Cutler will produce for Veritas. “Dunbar” is a medical",
+      "url": "https://variety.com/2026/tv/news/dunbar-medical-thriller-series-abc-1236960401/",
+      "canonical_url": "https://variety.com/2026/tv/news/dunbar-medical-thriller-series-abc-1236960401",
+      "image": "https://variety.com/wp-content/uploads/2026/11/split-image-1000-6-1.jpg",
+      "published": "Mon, 30 Nov 2026 18:30:00 +0000",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "9be598687b5fce9f",
+      "source": "MarTech",
+      "headline": "Your 2027 martech budget: What to cut and what to protect",
+      "summary": "Identify five areas to cut from your 2027 martech budget and redirect savings toward data foundations, AI evaluation, and team skills.",
+      "url": "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect/",
+      "canonical_url": "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect",
+      "image": "https://martech.org/wp-content/uploads/2026/09/flat-marketing-budget-800x450.jpg",
+      "published": "Mon, 30 Nov 2026 13:03:00 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "7706342baafaa4ea",
+      "source": "Madison Local",
+      "headline": "Wisconsin property tax bills expected to jump less than last year - Isthmus | Madison, Wisconsin",
+      "summary": "Wisconsin property tax bills expected to jump less than last year Isthmus | Madison, Wisconsin",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY0F6VGE5Um1vUXNyUHBhNzdCdGdwZDdlYjFyYmlRNGdfYnBYcjA0NEs1ZFpJRDFOblYwcDN0aVFRNHRKVTdsWF9vU19QX1BJX1F4LWtKZzlBaXNReThTZGNhTkRBTmxrd1p6bUlDY01DRWw1cXpISmpYYXg2RjBXYjhjc2YxNENPcVNNZXlYVVhOeUtKc2c?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY0F6VGE5Um1vUXNyUHBhNzdCdGdwZDdlYjFyYmlRNGdfYnBYcjA0NEs1ZFpJRDFOblYwcDN0aVFRNHRKVTdsWF9vU19QX1BJX1F4LWtKZzlBaXNReThTZGNhTkRBTmxrd1p6bUlDY01DRWw1cXpISmpYYXg2RjBXYjhjc2YxNENPcVNNZXlYVVhOeUtKc2c",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 15:15:00 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "b604e9151b36b92c",
+      "source": "Wisconsin News",
+      "headline": "Wisconsin lost 2,000 clean energy jobs in 2025 - The Daily Reporter",
+      "summary": "Wisconsin lost 2,000 clean energy jobs in 2025 The Daily Reporter",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM0xaS1dQRFlwLUFiMWVYQ2EzVU03cmluUWlkVFB1dFFpazJDSEh4YTdlWml4ZWlKMUVwN3ozR09SQ3dhQmRLLXBVSUdnQm9oekUtcnNYZ3VWQ0Z2UHJ1aE5lN1lFOVZmekZsdmpGdXRnS3ZVWkxJQTYzb3pOVTVETG14NFNmWV9fZGVj?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM0xaS1dQRFlwLUFiMWVYQ2EzVU03cmluUWlkVFB1dFFpazJDSEh4YTdlWml4ZWlKMUVwN3ozR09SQ3dhQmRLLXBVSUdnQm9oekUtcnNYZ3VWQ0Z2UHJ1aE5lN1lFOVZmekZsdmpGdXRnS3ZVWkxJQTYzb3pOVTVETG14NFNmWV9fZGVj",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 17:05:35 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "0aa6813f0ab230d7",
+      "source": "BBC Science",
+      "headline": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+      "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/ckregv25130do",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b550/live/e15f3410-ea42-11f1-9fc4-ef897a334b75.jpg",
+      "published": "Mon, 30 Nov 2026 00:20:52 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "ab9c93cefea67541",
+      "source": "Reuters",
+      "headline": "Who's suing AI and who's signing latest: Conde Nast signs Meta deal and US newspapers sue Brave Software - Press Gazette",
+      "summary": "Who's suing AI and who's signing latest: US newspapers sue Brave Software and Canadian publishers sue Anthropic Press Gazette",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 16:09:59 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-11-30",
+        "2026-11-02"
+      ],
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-30",
+      "appearances": 2
+    },
+    {
+      "id": "8e8b8b0ad966adb2",
+      "source": "BBC World",
+      "headline": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1cf3/live/39b075d0-eca9-11f1-a094-5fdc692f3e33.jpg",
+      "published": "Mon, 30 Nov 2026 02:00:50 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "116417c5cc45f5d4",
+      "source": "BBC US & Canada",
+      "headline": "Watch: Man and dog narrowly escape powerful king tide in Oregon",
+      "summary": "Both the man and his dog escaped unharmed, the police department says.",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gnje836x2o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/cm4gnje836x2o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58d3/live/0b805830-e9e1-11f1-a094-5fdc692f3e33.jpg",
+      "published": "Thu, 26 Nov 2026 21:51:16 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-11-30",
+        "2026-11-27"
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
+      "appearances": 2
+    },
+    {
+      "id": "c1f93ae8dd0397ef",
+      "source": "Madison365",
+      "headline": "UW–Madison professor Kevin Lawrence Henry Jr. awarded prestigious Gibb Faculty Fellowship - Madison365",
+      "summary": "UW–Madison professor Kevin Lawrence Henry Jr. awarded prestigious Gibb Faculty Fellowship Madison365",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Tc2w3M0l1bnBRZGYxdk9GeEF0cUE1bmxDQWRWY08xR0tyMy1ZMXQ1aDFZclIwR3RacVBUaVBmVFNoX3VzU25Z?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Tc2w3M0l1bnBRZGYxdk9GeEF0cUE1bmxDQWRWY08xR0tyMy1ZMXQ1aDFZclIwR3RacVBUaVBmVFNoX3VzU25Z",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 18:00:36 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "a898a1fcb7284a03",
+      "source": "Madison Local",
+      "headline": "UW-Madison in lead to claim $1 million prize in Abbott blood drive - The Capital Times",
+      "summary": "UW-Madison in lead to claim $1 million prize in Abbott blood drive The Capital Times",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTXBwS1ZRRS13UkFhTzZrazBQWmZtZUFDVjlESUxUVFRxMTNjYnBKNWF2YXlVdHE1YVAwbnE0SGdKZk5LZnBWWThkSk1zNGk5RktiNkY3RkcxN09aeWRLVmZsUm42UHY0U0VUZWk4WGJXV1JLSXhuazBJU3FRYy1tXzBIdmNMWkpTQzRybDl3dmVpS21JeFlGRVQ2azNxWFZxSFhtUGNEUFdkekh2NW9FSThZaDlwNDEtYkFBT1VVLUZNTXZzWUdwdkYxb21WbzZtdFV1QW1ZSEpVckFmcWZDOVFR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTXBwS1ZRRS13UkFhTzZrazBQWmZtZUFDVjlESUxUVFRxMTNjYnBKNWF2YXlVdHE1YVAwbnE0SGdKZk5LZnBWWThkSk1zNGk5RktiNkY3RkcxN09aeWRLVmZsUm42UHY0U0VUZWk4WGJXV1JLSXhuazBJU3FRYy1tXzBIdmNMWkpTQzRybDl3dmVpS21JeFlGRVQ2azNxWFZxSFhtUGNEUFdkekh2NW9FSThZaDlwNDEtYkFBT1VVLUZNTXZzWUdwdkYxb21WbzZtdFV1QW1ZSEpVckFmcWZDOVFR",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 11:10:00 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "21943fc31fbdde01",
+      "source": "MarTech",
+      "headline": "Updating technical and engagement strategies for email",
+      "summary": "Email deliverability now requires strict authentication protocols and active subscriber pruning to maintain sender reputation and inbox placement.",
+      "url": "https://martech.org/updating-technical-and-engagement-strategies-for-email/",
+      "canonical_url": "https://martech.org/updating-technical-and-engagement-strategies-for-email",
+      "image": "https://martech.org/wp-content/uploads/2026/10/New-MarTechBot-Explains-it-all-800x450.jpg",
+      "published": "Mon, 30 Nov 2026 13:13:00 +0000",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "3bdf6f6b1a9e939a",
+      "source": "BBC World",
+      "headline": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Mon, 30 Nov 2026 14:28:39 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "0e8b10e482e97785",
+      "source": "Mongabay",
+      "headline": "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off - news - Mongabay",
+      "summary": "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off news - Mongabay",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnE1WGhyU2dpY2FFcm9fdDBKNUotTzVCMkQxd0RsdUI2R3lfMFk0N0ktREkxVlVjcTBCcThJSzNDeDVQZzdWRFdNOFZBZU90dGVRVlRDTjN2ZmNMUGx5UGlTSTlUTTVSeDhCVjdZRFFUSTlGbFBxUFlrZ2Z6UjlEX0RiM1VMc3dULTctdXRTa0xFZkowRkdsTEVYeHZPUm5BRl9oMU1FdW9KUUhSaWJLRUdMTl83UTNU0gG-AUFVX3lxTFBna0dseW1QeWpYVWlSZWJGOHR1NTR3eHZ4enNmX2R5OGJpN0NXX3N1UTJSaktMVGxGOWh2enlCTFNjRmVyMmRhYlpibjgwTUhuV01KaXlna0VqSXhzd1B3bkU5U0lZMzhWQUlhbXgzMGFhVkxOUVR6aG5lU2VpYXRZTm5QN0RJamhkazRhSmZOR1RHTWEzTU5kdS11TUZJVjRQdG12WmpzWkdvMENGU2N4c04tTFVpZkpsMy1Qbnc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnE1WGhyU2dpY2FFcm9fdDBKNUotTzVCMkQxd0RsdUI2R3lfMFk0N0ktREkxVlVjcTBCcThJSzNDeDVQZzdWRFdNOFZBZU90dGVRVlRDTjN2ZmNMUGx5UGlTSTlUTTVSeDhCVjdZRFFUSTlGbFBxUFlrZ2Z6UjlEX0RiM1VMc3dULTctdXRTa0xFZkowRkdsTEVYeHZPUm5BRl9oMU1FdW9KUUhSaWJLRUdMTl83UTNU0gG-AUFVX3lxTFBna0dseW1QeWpYVWlSZWJGOHR1NTR3eHZ4enNmX2R5OGJpN0NXX3N1UTJSaktMVGxGOWh2enlCTFNjRmVyMmRhYlpibjgwTUhuV01KaXlna0VqSXhzd1B3bkU5U0lZMzhWQUlhbXgzMGFhVkxOUVR6aG5lU2VpYXRZTm5QN0RJamhkazRhSmZOR1RHTWEzTU5kdS11TUZJVjRQdG12WmpzWkdvMENGU2N4c04tTFVpZkpsMy1Qbnc",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 02:07:36 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "90880279be81d4e9",
+      "source": "BBC Technology",
+      "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Mon, 30 Nov 2026 10:17:10 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "0463cac4db064073",
+      "source": "NPR",
+      "headline": "The Supreme Court case that could change America's gun laws",
+      "summary": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
+      "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+      "canonical_url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 08:38:52 -0500",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "bb114c2d125e16e9",
+      "source": "Ars Technica",
+      "headline": "The Star Wars: Starfighter teaser is finally here",
+      "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
+      "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+      "canonical_url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starfighter1-1152x648.jpg",
+      "published": "Mon, 30 Nov 2026 18:18:28 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "c01c1e00c9ca97a8",
+      "source": "Salesforce",
+      "headline": "The Death of the Cold Lead: How Marketing Automation Turns Prospects Into Pipeline - AEM | Association of Equipment Manufacturers",
+      "summary": "The Death of the Cold Lead: How Marketing Automation Turns Prospects Into Pipeline AEM | Association of Equipment Manufacturers",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUhsOGpDckt6LVhCRnc1TkUxWU5TQnhqYjJ5UExyOW5QZ184UG1qMWlvNDUxY0YwN2hpdEMyUC1KTVZzTDZMTjBhNHBaUDh2Y1VrLXVJS3BqbDJtdkNQakJ0TVlDTDZhQjFTMVNGT212dHhHQkF2UmZpeTRfYlZJdzVhQVhIOHA0MHhseTJaY2VlWXVScndBOUo3cEVZci1JTm01enhfanpOUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUhsOGpDckt6LVhCRnc1TkUxWU5TQnhqYjJ5UExyOW5QZ184UG1qMWlvNDUxY0YwN2hpdEMyUC1KTVZzTDZMTjBhNHBaUDh2Y1VrLXVJS3BqbDJtdkNQakJ0TVlDTDZhQjFTMVNGT212dHhHQkF2UmZpeTRfYlZJdzVhQVhIOHA0MHhseTJaY2VlWXVScndBOUo3cEVZci1JTm01enhfanpOUQ",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 15:11:15 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "6183f8e6d0f79e17",
+      "source": "Taylor Fashion",
+      "headline": "Taylor Swift’s Rich-Looking Black Sweater Is the Perfect Winter Wardrobe Basic — The $26 Look - Yahoo",
+      "summary": "Taylor Swift’s Rich-Looking Black Sweater Is the Perfect Winter Wardrobe Basic — The $26 Look Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWHUzVEs2NkU3VWtDUlE1SzRuQURYWnNCenJGbFNBbTA4UDh3NmJSeVRLcmt3VFphOTdXZGpfVV9KNHRleEtFN1JGRktkSmIyWGhscExaaUJBV3NYWkliRHVnNkI5T1ZsUTl2LUd4V1VRTWVIQmtYaENTeW9nV3VFUENkdnNuT3EtTDRXQUhRT0s1R095Vm1nUXdKU3d3QQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWHUzVEs2NkU3VWtDUlE1SzRuQURYWnNCenJGbFNBbTA4UDh3NmJSeVRLcmt3VFphOTdXZGpfVV9KNHRleEtFN1JGRktkSmIyWGhscExaaUJBV3NYWkliRHVnNkI5T1ZsUTl2LUd4V1VRTWVIQmtYaENTeW9nV3VFUENkdnNuT3EtTDRXQUhRT0s1R095Vm1nUXdKU3d3QQ",
+      "image": "",
+      "published": "Wed, 25 Nov 2026 20:51:13 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "55b46d1d14a1f520",
+      "source": "Taylor Fashion",
+      "headline": "Taylor Swift’s Multimillion-Dollar New York City Homes Will Cost Her an Extra $133,000 for This Reason - www.instyle.com",
+      "summary": "Taylor Swift’s Multimillion-Dollar New York City Homes Will Cost Her an Extra $133,000 for This Reason www.instyle.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjFPbWYyRXN4ZlNHdHFOM2cxMG9RYlRkbl9NbksyT0g4eDVCeTl3YWlocTVlWG5mYjhsbnA4QmdpU0FPaTJ0RnFvMjBvT3dYY2YxTmpDZnVsSHFiLXM3MndWbGVFeUV1a29OeVdjYkJMdjRLLWctTmF1SUE5MUw1V29BWll1NHZTclZsQg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjFPbWYyRXN4ZlNHdHFOM2cxMG9RYlRkbl9NbksyT0g4eDVCeTl3YWlocTVlWG5mYjhsbnA4QmdpU0FPaTJ0RnFvMjBvT3dYY2YxTmpDZnVsSHFiLXM3MndWbGVFeUV1a29OeVdjYkJMdjRLLWctTmF1SUE5MUw1V29BWll1NHZTclZsQg",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 19:01:30 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "732d15875d00b63d",
+      "source": "Taylor Fashion",
+      "headline": "Taylor Swift Has Fall Dressing Down to a Formula, and I'm Stealing 5 of Her Best Looks - Cosmopolitan",
+      "summary": "Taylor Swift Has Fall Dressing Down to a Formula, and I'm Stealing 5 of Her Best Looks Cosmopolitan",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0NadXFzeXlZOEU1NXN4SXVJWEQ5aHJxMGM1RnNvRUdkb0FVbDV6a0tOV2htbmhHTmo4REpwOXdsM2dxMUFEVWM5YlF1T0VsTU9EMWxaMHBUZ0pETUtmamZDSGptUWRzbUVneWlOTkp4dDJDMFZpYkVmTmZ0aFlJWFJ3UzV5M0lubll5X2Y2SQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0NadXFzeXlZOEU1NXN4SXVJWEQ5aHJxMGM1RnNvRUdkb0FVbDV6a0tOV2htbmhHTmo4REpwOXdsM2dxMUFEVWM5YlF1T0VsTU9EMWxaMHBUZ0pETUtmamZDSGptUWRzbUVneWlOTkp4dDJDMFZpYkVmTmZ0aFlJWFJ3UzV5M0lubll5X2Y2SQ",
+      "image": "",
+      "published": "Thu, 26 Nov 2026 13:03:08 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "850345bffed17aa7",
+      "source": "The Verge",
+      "headline": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
+      "summary": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature film, and it's packed with Star Wars staples including some old fashioned spaceship action. Perhaps",
+      "url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
+      "canonical_url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
+      "image": "",
+      "published": "2026-11-30T12:19:12-05:00",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "fb66827ceb07099c",
+      "source": "BBC World",
+      "headline": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
+      "published": "Mon, 30 Nov 2026 15:46:43 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "ccee2678bc0673e4",
+      "source": "NPR",
+      "headline": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "canonical_url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 07:20:11 -0500",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "1a62c0da29c98451",
+      "source": "Wisconsin Public Radio",
+      "headline": "Some older office buildings in Wisconsin getting new life as housing",
+      "summary": "Some older office buildings in Wisconsin are being transformed to make way for housing.",
+      "url": "https://www.wpr.org/news/office-buildings-wisconsin-housing",
+      "canonical_url": "https://www.wpr.org/news/office-buildings-wisconsin-housing",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 11:00:00 +0000",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "2e9ce42cda3eae73",
+      "source": "Good News Network",
+      "headline": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
+      "summary": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her—wearing a matching navy academic gown with gold trim. The university created a special “Dogtor of Education” certificate for the black Lurcher (a mix between a sighthound like a",
+      "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+      "canonical_url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 19:16:36 +0000",
+      "sections": [
+        "wonderful"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "8be1f901e6a44789",
+      "source": "Animals",
+      "headline": "Scottish Wildcat Conservation Project Offers Volunteer Role Giving Threatened Cats a Future - The Animal Rescue Site",
+      "summary": "Scottish Wildcat Conservation Project Offers Volunteer Role Giving Threatened Cats a Future The Animal Rescue Site",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc04wSzJqMkVSaGZrbmczdEl2NkZ4UGNrNFIxRGFYc2gyVG9ZYjhjaVAzU3prLWJBRlBRM18wSWVKR1l6bE5Tcl9UcUZMRFM1UmU4dDZFZ29wNWFIMVdrX21WbmlUREJ6SkE0N0ZZUzNWU3dybnNCS0VPMWoxUGgyeU9rU3ZzZHlkb05OQ0pTR0E3SWhjdlNkRlBUcWJ6bnRVZHVFV1VMYnpOQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc04wSzJqMkVSaGZrbmczdEl2NkZ4UGNrNFIxRGFYc2gyVG9ZYjhjaVAzU3prLWJBRlBRM18wSWVKR1l6bE5Tcl9UcUZMRFM1UmU4dDZFZ29wNWFIMVdrX21WbmlUREJ6SkE0N0ZZUzNWU3dybnNCS0VPMWoxUGgyeU9rU3ZzZHlkb05OQ0pTR0E3SWhjdlNkRlBUcWJ6bnRVZHVFV1VMYnpOQQ",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 15:38:26 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "d5fb114d0bc346bf",
+      "source": "Animals",
+      "headline": "Q&A: How we reported on Kentucky's animal welfare laws - The Courier-Journal",
+      "summary": "Q&A: How we reported on Kentucky's animal welfare laws The Courier-Journal",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkN1dGJ6Nk95czdyVUtLbl9wQ0xESHZrX192M3Y0ZlBwUVlkMGZxSXRSVHFfT1F0WW05OUNncFozMFhpQXZaRUNURGNmY3N4cVF1UzUtNEpqSHJVaHl0eGRkQ3AtUjZiQ1hJYlloV3pObnZCV19WcWdXUVAzbHIwbExVTWxfNWRvVl8xWkNleEI0MndJcU5RaENyU29pbFhZTmNydDh1czZHR0lEZ24yTkEweERTb0FhOVhkOThvRHdjSnctNURVWWp1M1pFTmtnTHloTUp4UQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkN1dGJ6Nk95czdyVUtLbl9wQ0xESHZrX192M3Y0ZlBwUVlkMGZxSXRSVHFfT1F0WW05OUNncFozMFhpQXZaRUNURGNmY3N4cVF1UzUtNEpqSHJVaHl0eGRkQ3AtUjZiQ1hJYlloV3pObnZCV19WcWdXUVAzbHIwbExVTWxfNWRvVl8xWkNleEI0MndJcU5RaENyU29pbFhZTmNydDh1czZHR0lEZ24yTkEweERTb0FhOVhkOThvRHdjSnctNURVWWp1M1pFTmtnTHloTUp4UQ",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 10:01:00 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "f342551cd92c6cf3",
+      "source": "BBC Health",
+      "headline": "Private dentists too expensive for millions, watchdog warns",
+      "summary": "The Competitions and Market Authority says reforms are needed to make sure people get a fair deal.",
+      "url": "https://www.bbc.co.uk/news/articles/c98r7ydp7v0ko?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c98r7ydp7v0ko",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f8f/live/65d6bd90-e97a-11f1-acd8-af22a7ebb474.jpg",
+      "published": "Thu, 26 Nov 2026 14:19:32 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-11-30",
+        "2026-11-26"
+      ],
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
+      "appearances": 2
+    },
+    {
+      "id": "62077f48a3253abd",
+      "source": "BBC US & Canada",
+      "headline": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e0a/live/cc649670-eca1-11f1-b49d-d3d9eece4b14.jpg",
+      "published": "Mon, 30 Nov 2026 17:15:54 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "7ecaeda8bf377f22",
+      "source": "BBC Entertainment",
+      "headline": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+      "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg",
+      "published": "Mon, 30 Nov 2026 14:36:25 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "922d411ca2c435d2",
+      "source": "BBC Entertainment",
+      "headline": "Pedro Pascal speaks of grief about his mother's death",
+      "summary": "The star describes how he has struggled with his mother's loss - and has had therapy - almost all his life.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/038f/live/33c06790-ecb1-11f1-8c26-c73f200610dd.jpg",
+      "published": "Mon, 30 Nov 2026 15:24:17 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "220a84b332651504",
+      "source": "Ars Technica",
+      "headline": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "canonical_url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
+      "published": "Mon, 30 Nov 2026 14:40:03 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "f76b754734cc69c5",
+      "source": "AI News",
+      "headline": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets - Law Commentary",
+      "summary": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets Law Commentary",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHFlV05aNlRKZW9IUS1tRHJ4X0tfbVpVQWRqMlBhNGp1UWlzY0l4RUxfWGJtYzBncFNmRF9KN3NoS0tGdGZ0RWhkcXhhSXY4S2tsazl3TTRjY0FEN2RuY2o2amp2aEtFbzlSclBTLUQ2Z1BIcnBOWThUNUttV1ZrZzI2NlFpeTJrMlNUcFFvQXcycUU?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHFlV05aNlRKZW9IUS1tRHJ4X0tfbVpVQWRqMlBhNGp1UWlzY0l4RUxfWGJtYzBncFNmRF9KN3NoS0tGdGZ0RWhkcXhhSXY4S2tsazl3TTRjY0FEN2RuY2o2amp2aEtFbzlSclBTLUQ2Z1BIcnBOWThUNUttV1ZrZzI2NlFpeTJrMlNUcFFvQXcycUU",
+      "image": "",
+      "published": "Sun, 29 Nov 2026 00:44:00 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "71e06904c63814a7",
+      "source": "Ars Technica",
+      "headline": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "canonical_url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg",
+      "published": "Mon, 30 Nov 2026 18:28:09 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "a5d1c6f9075fa1e0",
+      "source": "BBC World",
+      "headline": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg",
+      "published": "Mon, 30 Nov 2026 18:41:40 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "403feb165d302d05",
+      "source": "Variety",
+      "headline": "Naomi Watts, Sam Worthington and George Miller Join Rose Byrne on Australia’s Tropfest 2027 Jury (EXCLUSIVE)",
+      "summary": "Oscar nominee Naomi Watts, “Avatar” star Sam Worthington and “Mad Max” filmmaker George Miller have joined the jury of Sydney-based short film festival Tropfest 2027. Rose Byrne, announced earlier, will serve as jury president. Each of the new jurors has a history with the festival, which began 34 years ago. Watts, whose credits include “21",
+      "url": "https://variety.com/2026/film/festivals/naomi-watts-sam-worthington-george-miller-tropfest-2027-jury-1236960663/",
+      "canonical_url": "https://variety.com/2026/film/festivals/naomi-watts-sam-worthington-george-miller-tropfest-2027-jury-1236960663",
+      "image": "https://variety.com/wp-content/uploads/2026/11/Naomi-Watts-Sam-Worthington-George-Miller.jpg",
+      "published": "Mon, 30 Nov 2026 18:30:00 +0000",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "769f12d40b92c91e",
+      "source": "Good News Network",
+      "headline": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
+      "summary": "London’s Christmas lights become a magical escape for children in hospital London’s Christmas Lights Become a Magical Escape for Sick Children Thanks to Volunteer Cabbies London Cabbies Volunteer to Take Sick Children on a Tour of the City’s Christmas Lights For just a few hours, 28 London black cabs were transformed into festive sleighs as",
+      "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+      "canonical_url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 16:30:27 +0000",
+      "sections": [
+        "wonderful"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "0270b68bc8aaeb96",
+      "source": "Customer Data",
+      "headline": "Lifecycle automation 2.0: Using predictive triggers instead of static journeys - MarTech",
+      "summary": "Lifecycle automation 2.0: Using predictive triggers instead of static journeys MarTech",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44bEl1THZXWVp0VC1scWljQmNSc1F1UkY0UTJEOWF1OE93Wmc1c195cmxUY3JyWi1uVTdQVkVKNHZod0hxdjVlNEFVcUlqZlQ1NllQVlZaNjEwbWpMVWFRX3VBZ0FUZDE5MGhJV0VPellmbGs?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44bEl1THZXWVp0VC1scWljQmNSc1F1UkY0UTJEOWF1OE93Wmc1c195cmxUY3JyWi1uVTdQVkVKNHZod0hxdjVlNEFVcUlqZlQ1NllQVlZaNjEwbWpMVWFRX3VBZ0FUZDE5MGhJV0VPellmbGs",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 15:15:16 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "b8d50e08fd8892ff",
+      "source": "Reuters",
+      "headline": "Kenya inflation breaches top of government's target band in November - TradingView",
+      "summary": "Kenya inflation breaches top of government's target band in November TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVTVQcnFjQjhYblBLcVV1UFloWW9YSnRic2JiNVl3T0gyeGhwcUtoOFpBRjNuZ0V5ZHVRVmh5Z2tEQ3JPZGZIT0tZS2VjMDZQd05YSk5FQTl2UE9OQWc0SFVIVkVtclhUNC1rMFZ3ejNwc3ZvVFJnc2FfYkdfT3IzVmpKTXFFb2I0alZkU0poOXJodGtmWXdXYmxIbzkxS3BYalFkQ3JETTdydWlrbHNwd2FROC1aaUpZNnVLMnkzVDJLSDFNeEV1TjQzdldVbWtGWkR4cw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVTVQcnFjQjhYblBLcVV1UFloWW9YSnRic2JiNVl3T0gyeGhwcUtoOFpBRjNuZ0V5ZHVRVmh5Z2tEQ3JPZGZIT0tZS2VjMDZQd05YSk5FQTl2UE9OQWc0SFVIVkVtclhUNC1rMFZ3ejNwc3ZvVFJnc2FfYkdfT3IzVmpKTXFFb2I0alZkU0poOXJodGtmWXdXYmxIbzkxS3BYalFkQ3JETTdydWlrbHNwd2FROC1aaUpZNnVLMnkzVDJLSDFNeEV1TjQzdldVbWtGWkR4cw",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 09:56:28 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "27e7ba4e76d58b71",
+      "source": "Dane County",
+      "headline": "Journey Mental Health warns of $1.8 million shortfall - Spectrum News",
+      "summary": "Journey Mental Health warns of $1.8 million shortfall Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3R4RThWZlgxS1Jza0pQekZ6ZjBveHNhLS1tR2dGRmwyQ1RLTXFTQWZTMVhTQ20wRlB1SGNlUEF4X2VNZ09wRElBVHlqZFJGcXNZLWxDUVBJQWxWdG9wOEotWW5XWV83em9OUTc3Z1JUNVVFbmVfeDVTLUJSNjFSZUNiT2gyLUJjWU00T3BYM0VwT3VUc3FOY1Jn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3R4RThWZlgxS1Jza0pQekZ6ZjBveHNhLS1tR2dGRmwyQ1RLTXFTQWZTMVhTQ20wRlB1SGNlUEF4X2VNZ09wRElBVHlqZFJGcXNZLWxDUVBJQWxWdG9wOEotWW5XWV83em9OUTc3Z1JUNVVFbmVfeDVTLUJSNjFSZUNiT2gyLUJjWU00T3BYM0VwT3VUc3FOY1Jn",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 14:00:00 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "8feca8ac7d5a0a67",
+      "source": "Marketing Ops",
+      "headline": "Intense Technologies Ltd (INTENTECH-NS) Share Price Today, Live Chart and News - TechGraph",
+      "summary": "Intense Technologies Ltd (INTENTECH-NS) Share Price Today, Live Chart and News TechGraph",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92OE1TRE5sb3J6d0FZUHFfQlREUnA1dXVaQjN1QS16ZUdSMDl5UHJGZjk4b3g1blR6RmxKcmtZOC1BUUduMndQRHJkSVp6YkJsRWxHWWpmUjNwZFNKajBTbnBWLUE5cU0?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92OE1TRE5sb3J6d0FZUHFfQlREUnA1dXVaQjN1QS16ZUdSMDl5UHJGZjk4b3g1blR6RmxKcmtZOC1BUUduMndQRHJkSVp6YkJsRWxHWWpmUjNwZFNKajBTbnBWLUE5cU0",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 12:08:17 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "1eae50e9f8e293ae",
+      "source": "Mongabay",
+      "headline": "In Myanmar’s Kachin state, local red panda conservation faces trials and tribulations - news - Mongabay",
+      "summary": "In Myanmar’s Kachin state, local red panda conservation faces trials and tribulations news - Mongabay",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSUUzYndHYy1hNWlueElsaGZZRTNJUFUyZmNwbnJjSk5EQ1FYcnU5SURKT2ktbFJZQVZQcVduMUtSN2ZCeFdTNkFIUmpJWUFCdXJEcVRJVWRHTVpYUVR5Q1NjMXdnd0pHMDJPSW5jWTFUemt3dURZTkVidlRWQmFtQ2hadXRoWTMxUzZ6YWRaWWZWc3VvZDY0S1dWSHlPTmp3RW5UMVZCWldfVlZzSzFnM1V3T25rT2lGa1HSAb8BQVVfeXFMTzFCcUMyejdDM213cmhsNDJHRzNzeHZlaWxVYkFuendzVzVSM3R4OGE2UDJDS1lhVnBBdWcwSTZXNTM0UElIdTBJU09mVzlhYm5yVnVFM1BWaWx0Z3g2UnNzbGVINmItQi1KNFRmMW5ZZkNHeEpUV0ZlMElCWUdha0M0OXRwcUw3V3FEZEp5MUlKVG9BVG1pRGRPSjZLclRNaHBuZ2tTaWpfOUFRVGJWUVUwLThiYzlDNzVBWGdKZDg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSUUzYndHYy1hNWlueElsaGZZRTNJUFUyZmNwbnJjSk5EQ1FYcnU5SURKT2ktbFJZQVZQcVduMUtSN2ZCeFdTNkFIUmpJWUFCdXJEcVRJVWRHTVpYUVR5Q1NjMXdnd0pHMDJPSW5jWTFUemt3dURZTkVidlRWQmFtQ2hadXRoWTMxUzZ6YWRaWWZWc3VvZDY0S1dWSHlPTmp3RW5UMVZCWldfVlZzSzFnM1V3T25rT2lGa1HSAb8BQVVfeXFMTzFCcUMyejdDM213cmhsNDJHRzNzeHZlaWxVYkFuendzVzVSM3R4OGE2UDJDS1lhVnBBdWcwSTZXNTM0UElIdTBJU09mVzlhYm5yVnVFM1BWaWx0Z3g2UnNzbGVINmItQi1KNFRmMW5ZZkNHeEpUV0ZlMElCWUdha0M0OXRwcUw3V3FEZEp5MUlKVG9BVG1pRGRPSjZLclRNaHBuZ2tTaWpfOUFRVGJWUVUwLThiYzlDNzVBWGdKZDg",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 06:10:19 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "d66144648adc3a8d",
+      "source": "BBC Health",
+      "headline": "I've been in pain for years, but dentists won't touch my Turkey teeth",
+      "summary": "Dentists warn there's a lack of options for patients who have complications after treatment abroad.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0f3/live/0012b250-ecbf-11f1-8c26-c73f200610dd.jpg",
+      "published": "Mon, 30 Nov 2026 00:00:38 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "0677a1f159e9ea95",
+      "source": "Dane County",
+      "headline": "How UW–Madison’s student wards shaped Madison’s 2026 gubernatorial returns - The Badger Herald",
+      "summary": "How UW–Madison’s student wards shaped Madison’s 2026 gubernatorial returns The Badger Herald",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmlWX083Qm1WVHR4RWI3STFRT3Y4b1haZWdiMVVES09OcFB6VGxZRWo2aDZjTkVzZGxCWjJTMXUyLXBNSE5xRm01XzV1Wk1SY0dPdGdlVVZrUTJ1NmgxcWlWTk4wNFp2Z2JVTHpRc2xrc2FBelhwYzJGYzF1SnhKVXFpaHpHS3VtRzJkSmZKVGVTMDBPay04Sy1uOHBPaFlmd3l0MEVXT1c0cGFfVEZWWGVMaC0?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmlWX083Qm1WVHR4RWI3STFRT3Y4b1haZWdiMVVES09OcFB6VGxZRWo2aDZjTkVzZGxCWjJTMXUyLXBNSE5xRm01XzV1Wk1SY0dPdGdlVVZrUTJ1NmgxcWlWTk4wNFp2Z2JVTHpRc2xrc2FBelhwYzJGYzF1SnhKVXFpaHpHS3VtRzJkSmZKVGVTMDBPay04Sy1uOHBPaFlmd3l0MEVXT1c0cGFfVEZWWGVMaC0",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 15:00:46 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "52242258a8e92e2f",
+      "source": "Animals",
+      "headline": "Historic: Mexico passes its first nationwide animal welfare law - Humane World for Animals",
+      "summary": "Historic: Mexico passes its first nationwide animal welfare law Humane World for Animals",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZTlpR09kT0QxNE9EUXFwWkhaNDlJWVZjZTB5cHFYTFVPZEZTMnZKVGFSeF8yV1F0ZS1DUlRpdGR4NnY4c0dIaVBIcjZVbmNCYmw5YVMxNzhnb2FqNktwZHFFbzU2ZW5DU1pqbjZRSUJUcVQ1ZUZqbEZPVDk5ZllWYTRIQU5rRHRhUXQzUHFn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZTlpR09kT0QxNE9EUXFwWkhaNDlJWVZjZTB5cHFYTFVPZEZTMnZKVGFSeF8yV1F0ZS1DUlRpdGR4NnY4c0dIaVBIcjZVbmNCYmw5YVMxNzhnb2FqNktwZHFFbzU2ZW5DU1pqbjZRSUJUcVQ1ZUZqbEZPVDk5ZllWYTRIQU5rRHRhUXQzUHFn",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 17:34:43 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "4ab7d8a6341654d3",
+      "source": "Audubon",
+      "headline": "Great Blue Heron - Bird Migration Explorer (Audubon)",
+      "summary": "Great Blue Heron Bird Migration Explorer (Audubon)",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSVpabHFocFJQLUNtWk05bDlHNDRBTnRKU3JCWnNJVXRBOHVHdTdNRVVXN3NBM0sxZ0NBSEdYcHYxY0pwRzl2RkEwd2hFNXFfUkhJdUxabDRqdWRPbmpYbnZUb3c0QlRrNWtpSEI2Z19LcnZZNm1md1lNTkhsNGViczNpSkQ4NllyOFVxNDBZd00xeUpLWDdqOUdOV0ZUTktxNzY5Yk1HSWp4Y0V2WWdzTG9aNkMtcW92MzNqa3JoOEdrWEpyM2pFaEYtVE12YlVBeGxLT0ZsZzV0ZEFLc0pDR1ZHY1NHaGs2N3lleldLeVdySDNhSFRUaWZ0NzRNOUM2akE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSVpabHFocFJQLUNtWk05bDlHNDRBTnRKU3JCWnNJVXRBOHVHdTdNRVVXN3NBM0sxZ0NBSEdYcHYxY0pwRzl2RkEwd2hFNXFfUkhJdUxabDRqdWRPbmpYbnZUb3c0QlRrNWtpSEI2Z19LcnZZNm1md1lNTkhsNGViczNpSkQ4NllyOFVxNDBZd00xeUpLWDdqOUdOV0ZUTktxNzY5Yk1HSWp4Y0V2WWdzTG9aNkMtcW92MzNqa3JoOEdrWEpyM2pFaEYtVE12YlVBeGxLT0ZsZzV0ZEFLc0pDR1ZHY1NHaGs2N3lleldLeVdySDNhSFRUaWZ0NzRNOUM2akE",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 18:05:14 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "19206359ef2d5d7f",
+      "source": "Wisconsin Public Radio",
+      "headline": "Gov.-elect David Crowley is Mr. Milwaukee. But he’s about to move to Madison.",
+      "summary": "Just three governors in the history of Wisconsin were born in Milwaukee. Gov.-elect David Crowley is about to become the fourth.",
+      "url": "https://www.wpr.org/news/david-crowley-milwaukee-madison",
+      "canonical_url": "https://www.wpr.org/news/david-crowley-milwaukee-madison",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 11:00:00 +0000",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "6da5da9f0fd171f6",
+      "source": "Search Engine Land",
+      "headline": "Google Position 1 CTR fell 44% in 2026: Study - Search Engine Land",
+      "summary": "Google Position 1 CTR fell 44% in 2026: Study Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mZFNBcmc4ekZ4aU9MdlVMbVZSZDFBWHQxMngwT3hteDBtcmdTRjA2V1IxSEx4RDd1bjl2Vm4xR3VnX1JEc1NUczN6VWxmbEpJZUpqUFVZLURCdUJhWmpxTkxzTmhnTUExVG83Q0djaVlWN09yYWMzZ1NqbTR0QQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mZFNBcmc4ekZ4aU9MdlVMbVZSZDFBWHQxMngwT3hteDBtcmdTRjA2V1IxSEx4RDd1bjl2Vm4xR3VnX1JEc1NUczN6VWxmbEpJZUpqUFVZLURCdUJhWmpxTkxzTmhnTUExVG83Q0djaVlWN09yYWMzZ1NqbTR0QQ",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 18:15:25 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "46f1ecdc879056d9",
+      "source": "Ars Technica",
+      "headline": "Google announces expansion of SMS verification to unlock suspended accounts",
+      "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+      "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+      "canonical_url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-floating-1152x648.jpg",
+      "published": "Mon, 30 Nov 2026 17:39:34 +0000",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "17e9687bbf5ae600",
+      "source": "BBC World",
+      "headline": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
+      "published": "Mon, 30 Nov 2026 12:45:13 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "41b84d03f31655f1",
+      "source": "Wisconsin Public Radio",
+      "headline": "Fewer people are licensed to drive semitrucks in Wisconsin, demand for drivers remains high",
+      "summary": "The majority of goods shipped throughout Wisconsin are transported by truck, but the driver workforce is shrinking in the state.",
+      "url": "https://www.wpr.org/news/fewer-people-licensed-to-drive-semitrucks-wisconsin-demand-for-drivers-high",
+      "canonical_url": "https://www.wpr.org/news/fewer-people-licensed-to-drive-semitrucks-wisconsin-demand-for-drivers-high",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 11:00:00 +0000",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "d49817ca673e26ea",
+      "source": "Audubon",
+      "headline": "Educating Students About Coastal Birds of Tampa Bay - National Audubon Society",
+      "summary": "Educating Students About Coastal Birds of Tampa Bay National Audubon Society",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2V5YmlOc2NST2tMYlhiYjFRVl91Yms0U2ZMSUQ1VkFMTzJvdjJwaXBheC1EaE10alJqYzV3em14dTVNaXRLN0RlRUNmeG03VXA2Y2NBLWUxT2lQT1ZETkZvcE40MDIyeTRyNVdlcjN2VFFjVkVYeFNxYW5ZTTVTOUlNMnh0ZC1vRzZ3V3QtNFNYZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2V5YmlOc2NST2tMYlhiYjFRVl91Yms0U2ZMSUQ1VkFMTzJvdjJwaXBheC1EaE10alJqYzV3em14dTVNaXRLN0RlRUNmeG03VXA2Y2NBLWUxT2lQT1ZETkZvcE40MDIyeTRyNVdlcjN2VFFjVkVYeFNxYW5ZTTVTOUlNMnh0ZC1vRzZ3V3QtNFNYZw",
+      "image": "",
+      "published": "Wed, 25 Nov 2026 20:30:54 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-11-30",
+        "2026-11-26"
+      ],
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
+      "appearances": 2
+    },
+    {
+      "id": "d9d37a4f62d11486",
+      "source": "Wisconsin Examiner",
+      "headline": "Democrats plan 12 debates for 2028 presidential primary - Wisconsin Examiner",
+      "summary": "Democrats plan 12 debates for 2028 presidential primary Wisconsin Examiner",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTS1lSFRkWlRzQk13cUZOeGduS0U5Ymtsd2Y0Q2c5dVkyN2s3akhCSFVnNmRYbnFtSDFJMWtyZTY5bkh1YUgtYTFfb01SMjNIRVd3OGE2c2R3MWZ4Wk9aXzl1VUktQ1diNXo1TDczQjZocHpmcFJCbFNUYVZ5ZU9mbFhEV1YzMTlETXNBQk5KZE1KeHFyOHhCWlkzUEtYZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTS1lSFRkWlRzQk13cUZOeGduS0U5Ymtsd2Y0Q2c5dVkyN2s3akhCSFVnNmRYbnFtSDFJMWtyZTY5bkh1YUgtYTFfb01SMjNIRVd3OGE2c2R3MWZ4Wk9aXzl1VUktQ1diNXo1TDczQjZocHpmcFJCbFNUYVZ5ZU9mbFhEV1YzMTlETXNBQk5KZE1KeHFyOHhCWlkzUEtYZw",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 07:17:03 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "16ebb55b2a7b0fde",
+      "source": "BBC Entertainment",
+      "headline": "Death of former manager Paul McGuinness at 75 an 'incalculable loss' - U2",
+      "summary": "Paul McGuinness, who managed U2 for 35 years, has died aged 75.",
+      "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cjn50165p149o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e60/live/ada2df60-ecee-11f1-9371-396fb86471bd.jpg",
+      "published": "Mon, 30 Nov 2026 18:57:48 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "2bc231758500d3d7",
+      "source": "Dane County",
+      "headline": "Dane County Week Ahead 11/29/26 - Forward Lookout",
+      "summary": "Dane County Week Ahead 11/29/26 Forward Lookout",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xb1paWGtuSlNQY0ZOS0xaV1JrOTl3S0RrTTVmMlVmU25memFhNHpQNEVURmZQQ0RHQ0p1RU5Ga0ktemp0QlN6UE1ETFNEblRtR3ZiLU8wRC0tUUxDZ3pHWGlEU1JadzhyRTZmY0Rab0XSAXZBVV95cUxOVEZ0RUFnbHp4My1lWEZ3bldaemJlV3JoUHExc29wMUpaTWhRTXVpRGIweGNjMG81cmsxOVdvcC1CU2oxLXdxRzQ5WnpETDVGNFE5eGVScHhhOWU1VjlUZUVuVmU0bk1MdFRmTXc1T2w4RzlmZS1n?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xb1paWGtuSlNQY0ZOS0xaV1JrOTl3S0RrTTVmMlVmU25memFhNHpQNEVURmZQQ0RHQ0p1RU5Ga0ktemp0QlN6UE1ETFNEblRtR3ZiLU8wRC0tUUxDZ3pHWGlEU1JadzhyRTZmY0Rab0XSAXZBVV95cUxOVEZ0RUFnbHp4My1lWEZ3bldaemJlV3JoUHExc29wMUpaTWhRTXVpRGIweGNjMG81cmsxOVdvcC1CU2oxLXdxRzQ5WnpETDVGNFE5eGVScHhhOWU1VjlUZUVuVmU0bk1MdFRmTXc1T2w4RzlmZS1n",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 00:16:52 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "1e5edf66401185f1",
+      "source": "Reuters",
+      "headline": "Cyber Monday sales to top $15 billion in US despite inflation woes, buoyed by new gadgets - Reuters",
+      "summary": "Cyber Monday sales to top $15 billion in US despite inflation woes, buoyed by new gadgets Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 18:35:27 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "421a485f7fa2cbfe",
+      "source": "Salesforce",
+      "headline": "CRM Iron Condor Could See a 40% Return in 5 Days - Yahoo Finance",
+      "summary": "CRM Iron Condor Could See a 40% Return in 5 Days Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb3lBY05LM1pNaUl4dEg4RWdEUk9qSXJMY1BSWTBrRS1ZVHU0TFZ1THBSVVZsM1RFWXhWS3hLMlhYN0J0bTE0dmxfRFNWb0JDb19Ia2xYRjhMSlk5eWlLaUdlRkM1ZnhOelVLR2xCWWlGMWM2S1VVVFY0bWRJbTVzUE5QV0M4S2RXTndfX0U5WXhuR2ZaRWc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb3lBY05LM1pNaUl4dEg4RWdEUk9qSXJMY1BSWTBrRS1ZVHU0TFZ1THBSVVZsM1RFWXhWS3hLMlhYN0J0bTE0dmxfRFNWb0JDb19Ia2xYRjhMSlk5eWlLaUdlRkM1ZnhOelVLR2xCWWlGMWM2S1VVVFY0bWRJbTVzUE5QV0M4S2RXTndfX0U5WXhuR2ZaRWc",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 12:00:03 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "374875c19ecf7bfc",
+      "source": "Marketing Brew",
+      "headline": "Coworking with Brennan White",
+      "summary": "He’s co-founder and chief innovation officer of 71 West.",
+      "url": "https://www.marketingbrew.com/stories/coworking-with-brennan-white?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "canonical_url": "https://www.marketingbrew.com/stories/coworking-with-brennan-white",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 18:03:15 +0000",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "f3c1dc4617c5d8c5",
+      "source": "BBC World",
+      "headline": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
+      "published": "Mon, 30 Nov 2026 15:42:06 GMT",
+      "sections": [
+        "big-story"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "7d52d760e314dbb3",
+      "source": "Reuters",
+      "headline": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can’t ignore - Reuters",
+      "summary": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can’t ignore Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 07:00:00 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "52b0a99c42f746b2",
+      "source": "NPR",
+      "headline": "Can Duterte's 'drug war' trial restore faith in international justice?",
+      "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+      "canonical_url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 05:00:00 -0500",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "9458a0ccda56082c",
+      "source": "BBC Entertainment",
+      "headline": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
+      "summary": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix.",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebb1/live/9882fbc0-ecb6-11f1-8c26-c73f200610dd.jpg",
+      "published": "Mon, 30 Nov 2026 17:50:11 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "eed62689a4a94430",
+      "source": "Ars Technica",
+      "headline": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "canonical_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+      "published": "Mon, 30 Nov 2026 17:22:08 +0000",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "0427cb0934c4bb62",
+      "source": "Reuters",
+      "headline": "Anthropic CEO Dario Amodei says new AI models need a 60-day safety wait — but the company will only wait 14 days - MoneyWise.com",
+      "summary": "Anthropic CEO Dario Amodei says new AI models need a 60-day safety wait — but the company will only wait 14 days MoneyWise.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkcwNGNDcWczclo5V1g3T25JdVNIWllzaUFDcU9LSVJCNXJBbEY0RkR2NWxYaW9IbzMwR285NG9sc1BNVjNrUDhQTlk0SFA2WHdRWDhLbmtHdnVHcmpDcHBOdnZjNDQ2MGZpa3JicDhydTRTYXhERjFOaWZQRTlfNHRLaVZmNWZ5eWY3N0NITQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkcwNGNDcWczclo5V1g3T25JdVNIWllzaUFDcU9LSVJCNXJBbEY0RkR2NWxYaW9IbzMwR285NG9sc1BNVjNrUDhQTlk0SFA2WHdRWDhLbmtHdnVHcmpDcHBOdnZjNDQ2MGZpa3JicDhydTRTYXhERjFOaWZQRTlfNHRLaVZmNWZ5eWY3N0NITQ",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 18:49:28 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "11a3e1e5ee4ab582",
+      "source": "Smithsonian",
+      "headline": "An Experimental Combination Therapy Might Be the 'Closest to Cure' Ever Found for Pancreatic Cancer, One of the Deadliest Cancers",
+      "summary": "A pill developed by biotech company Revolution Medicines, plus standard chemotherapy, showed promising results in an early clinical trial. But more research is needed before the treatment regimen can be given to patients",
+      "url": "https://www.smithsonianmag.com/smart-news/an-experimental-combination-therapy-might-be-the-closest-to-cure-ever-found-for-pancreatic-cancer-one-of-the-deadliest-cancers-180989946/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/an-experimental-combination-therapy-might-be-the-closest-to-cure-ever-found-for-pancreatic-cancer-one-of-the-deadliest-cancers-180989946",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/OVQIZX821zgWIF_BadNMYWI8n9U=/420x240/filters:focal(480x270:481x271)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9b/02/9b02a776-1f91-4176-8cba-2fe5cd361dc3/rasonque_daraxonrasib.jpg",
+      "published": "Mon, 30 Nov 2026 18:13:30 +0000",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "5c07723381f685d8",
+      "source": "MIT Technology Review",
+      "headline": "AI learns from us. How can we learn from AI?",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "canonical_url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
+    {
+      "id": "50959dbe0e448ab4",
+      "source": "BBC Health",
+      "headline": "'We don't want other families to go through what we did'",
+      "summary": "The Frew family aim to raise awareness after the death of 10-year-old Robbie, who had a rare type of tumour known as a cancerous ependymoma.",
+      "url": "https://www.bbc.co.uk/news/videos/cwly4zm1d133o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/cwly4zm1d133o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f68/live/953932b0-ecdc-11f1-99a1-253766e7ad8b.jpg",
+      "published": "Mon, 30 Nov 2026 17:01:52 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "appearances": 1
+    },
     {
       "id": "72130a2e47786f39",
       "source": "Good News Network",
@@ -2765,25 +4061,6 @@
       "appearances": 1
     },
     {
-      "id": "116417c5cc45f5d4",
-      "source": "BBC US & Canada",
-      "headline": "Watch: Man and dog narrowly escape powerful king tide in Oregon",
-      "summary": "Both the man and his dog escaped unharmed, the police department says.",
-      "url": "https://www.bbc.co.uk/news/videos/cm4gnje836x2o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/videos/cm4gnje836x2o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58d3/live/0b805830-e9e1-11f1-a094-5fdc692f3e33.jpg",
-      "published": "Thu, 26 Nov 2026 21:51:16 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-11-27"
-      ],
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "appearances": 1
-    },
-    {
       "id": "d23bc687a42a7477",
       "source": "Ars Technica",
       "headline": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
@@ -4248,25 +5525,6 @@
       "appearances": 1
     },
     {
-      "id": "f342551cd92c6cf3",
-      "source": "BBC Health",
-      "headline": "Private dentists too expensive for millions, watchdog warns",
-      "summary": "The Competitions and Market Authority says reforms are needed to make sure people get a fair deal.",
-      "url": "https://www.bbc.co.uk/news/articles/c98r7ydp7v0ko?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c98r7ydp7v0ko",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f8f/live/65d6bd90-e97a-11f1-acd8-af22a7ebb474.jpg",
-      "published": "Thu, 26 Nov 2026 14:19:32 GMT",
-      "sections": [
-        "wellbeing"
-      ],
-      "report_dates": [
-        "2026-11-26"
-      ],
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "appearances": 1
-    },
-    {
       "id": "8bcfde33c3dd2848",
       "source": "BBC World",
       "headline": "Pregnant US inmate escapes in prison vehicle after medical appointment",
@@ -4809,25 +6067,6 @@
       "published": "Thu, 26 Nov 2026 15:59:15 GMT",
       "sections": [
         "wellbeing"
-      ],
-      "report_dates": [
-        "2026-11-26"
-      ],
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "appearances": 1
-    },
-    {
-      "id": "d49817ca673e26ea",
-      "source": "Audubon",
-      "headline": "Educating Students About Coastal Birds of Tampa Bay - National Audubon Society",
-      "summary": "Educating Students About Coastal Birds of Tampa Bay National Audubon Society",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2V5YmlOc2NST2tMYlhiYjFRVl91Yms0U2ZMSUQ1VkFMTzJvdjJwaXBheC1EaE10alJqYzV3em14dTVNaXRLN0RlRUNmeG03VXA2Y2NBLWUxT2lQT1ZETkZvcE40MDIyeTRyNVdlcjN2VFFjVkVYeFNxYW5ZTTVTOUlNMnh0ZC1vRzZ3V3QtNFNYZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2V5YmlOc2NST2tMYlhiYjFRVl91Yms0U2ZMSUQ1VkFMTzJvdjJwaXBheC1EaE10alJqYzV3em14dTVNaXRLN0RlRUNmeG03VXA2Y2NBLWUxT2lQT1ZETkZvcE40MDIyeTRyNVdlcjN2VFFjVkVYeFNxYW5ZTTVTOUlNMnh0ZC1vRzZ3V3QtNFNYZw",
-      "image": "",
-      "published": "Wed, 25 Nov 2026 20:30:54 GMT",
-      "sections": [
-        "animals"
       ],
       "report_dates": [
         "2026-11-26"
@@ -32771,25 +34010,6 @@
       "published": "Mon, 02 Nov 2026 18:31:40 GMT",
       "sections": [
         "local"
-      ],
-      "report_dates": [
-        "2026-11-02"
-      ],
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "appearances": 1
-    },
-    {
-      "id": "ab9c93cefea67541",
-      "source": "AI News",
-      "headline": "Who's suing AI and who's signing latest: US newspapers sue Brave Software and Canadian publishers sue Anthropic - Press Gazette",
-      "summary": "Who's suing AI and who's signing latest: US newspapers sue Brave Software and Canadian publishers sue Anthropic Press Gazette",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA",
-      "image": "",
-      "published": "Mon, 02 Nov 2026 18:14:32 GMT",
-      "sections": [
-        "ai-tech"
       ],
       "report_dates": [
         "2026-11-02"
