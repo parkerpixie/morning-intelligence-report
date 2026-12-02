@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-01.json",
-  "report_date": "2026-12-01",
-  "generated_at": "2026-12-02T05:00:20.611177+00:00",
-  "edition_count": 139,
+  "latest": "data/archive/2026-12-02.json",
+  "report_date": "2026-12-02",
+  "generated_at": "2026-12-02T06:57:21.474471+00:00",
+  "edition_count": 140,
   "editions": [
+    {
+      "report_date": "2026-12-02",
+      "generated_at": "2026-12-02T06:57:21.474471+00:00",
+      "path": "data/archive/2026-12-02.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "North Korea and China pledged closer ties in Kim's first state visit",
+        "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-01",
       "generated_at": "2026-12-02T05:00:20.611177+00:00",
