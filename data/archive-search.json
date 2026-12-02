@@ -1,9 +1,1310 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T00:08:47.531044+00:00",
-  "edition_count": 138,
-  "story_count": 8593,
+  "generated_at": "2026-12-02T02:49:56.415657+00:00",
+  "edition_count": 139,
+  "story_count": 8657,
   "stories": [
+    {
+      "id": "991654caeff6a481",
+      "source": "Wisconsin Public Radio",
+      "headline": "‘The Ice on the Lake’ novel draws from a lesser-known rescue in 2021 ice floe adventure",
+      "summary": "While more than two dozen anglers on an ice floe drifting toward Two Harbors made national news, there was another lone fisherman walking toward Wisconsin — inspiring Twin Ports author Alex Messenger’s novel, “The Ice on the Lake.\"",
+      "url": "https://www.wpr.org/news/ice-on-the-lake-novel-lake-superior-anglers-alex-messenger",
+      "canonical_url": "https://www.wpr.org/news/ice-on-the-lake-novel-lake-superior-anglers-alex-messenger",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "72130a2e47786f39",
+      "source": "Good News Network",
+      "headline": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
+      "summary": "Once a year, the owners of a Texas auto-repair shop would refurbish a donated car and then hand the keys to a member of their community in need. But thanks to their generosity and the generosity of others, they’ve been able to turbocharge their giving, with multiple vehicles going out ever year. “One was not",
+      "url": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
+      "canonical_url": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need",
+      "image": "",
+      "published": "Wed, 25 Nov 2026 14:00:36 +0000",
+      "sections": [
+        "quick-scan",
+        "wonderful"
+      ],
+      "report_dates": [
+        "2026-12-01",
+        "2026-11-29",
+        "2026-11-25"
+      ],
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
+      "appearances": 3
+    },
+    {
+      "id": "bd752a4a4cd7e4e6",
+      "source": "Wisconsin Public Radio",
+      "headline": "Wisconsin tribal university leader responds to federal funding limbo",
+      "summary": "Karen Breit, who was recently appointed as president of Lac Courte Oreilles Ojibwe University, says she hopes longstanding bipartisan support for tribal colleges will continue as Congress debates the 2027 spending plan.",
+      "url": "https://www.wpr.org/news/wisconsin-tribal-university-leader-karen-breit-responds-federal-funding-limbo",
+      "canonical_url": "https://www.wpr.org/news/wisconsin-tribal-university-leader-karen-breit-responds-federal-funding-limbo",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "6a10eca9d98937b4",
+      "source": "MarTech",
+      "headline": "Why adding marketing priorities means dropping others",
+      "summary": "Reassess marketing commitments against business goals, expected impact, and team capacity to make room for higher-priority initiatives.",
+      "url": "https://martech.org/why-adding-marketing-priorities-means-dropping-others/",
+      "canonical_url": "https://martech.org/why-adding-marketing-priorities-means-dropping-others",
+      "image": "https://martech.org/wp-content/uploads/2026/11/subtraction-addition--800x450.png",
+      "published": "Tue, 01 Dec 2026 13:33:00 +0000",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "0e3618b67b72123e",
+      "source": "BBC US & Canada",
+      "headline": "Watch: Storm brings torrential rain and flash flooding to southern California",
+      "summary": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
+      "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85a5/live/b1e53ec0-edc4-11f1-99a1-253766e7ad8b.jpg",
+      "published": "Tue, 01 Dec 2026 20:00:58 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "bfaff60c38aace68",
+      "source": "BBC Health",
+      "headline": "Vital pancreatic cancer drug supplies improve after shortage",
+      "summary": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfc5/live/53f96600-ed0c-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Tue, 01 Dec 2026 00:04:19 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "462f07b402ea2c1a",
+      "source": "Variety",
+      "headline": "Versant Chairman David Novak Resigns for ‘Personal Health Reasons’",
+      "summary": "Versant Media, the parent of CNBC, MS NOW, USA Network and other brands, said that chairman David Novak had resigned from the board “due to personal health reasons.” Novak, 74, notified the board on Monday, Nov. 30, of his decision, according to an SEC filing by Versant. With Novak’s resignation, the board appointed current director",
+      "url": "https://variety.com/2026/tv/news/versant-chairman-david-novak-resigns-health-reasons-1236962736/",
+      "canonical_url": "https://variety.com/2026/tv/news/versant-chairman-david-novak-resigns-health-reasons-1236962736",
+      "image": "https://variety.com/wp-content/uploads/2026/12/David-Novak-_-Versant.jpg",
+      "published": "Wed, 02 Dec 2026 00:08:35 +0000",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "780b29a6e050168b",
+      "source": "UW-Madison Science",
+      "headline": "UW–Madison hosts federal partners for research security discussions - University of Wisconsin–Madison",
+      "summary": "UW–Madison hosts federal partners for research security discussions University of Wisconsin–Madison",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DdjVBa29LU05XMDFGX0xob1BYSDhDWGw4RG1WMHFUT0Ezd2VlOGFESHRhVnc3TW4zUTBfMlQxQm5VMnRTMUMwWnVFa0hJVmdtOXYyY2hmVHFIa2FpdVF4U29HTmV6TE9NVVE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DdjVBa29LU05XMDFGX0xob1BYSDhDWGw4RG1WMHFUT0Ezd2VlOGFESHRhVnc3TW4zUTBfMlQxQm5VMnRTMUMwWnVFa0hJVmdtOXYyY2hmVHFIa2FpdVF4U29HTmV6TE9NVVE",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 17:25:20 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "e0d1c48de302a73f",
+      "source": "Madison365",
+      "headline": "UW-Milwaukee to award honorary degree to acclaimed Indian filmmaker Adoor Gopalakrishnan - Madison365",
+      "summary": "UW-Milwaukee to award honorary degree to acclaimed Indian filmmaker Adoor Gopalakrishnan Madison365",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWV5TmFkbW41S2VZbi1XRzhZUGFIQWliVDFHUXNieE8yTTlaVWtVRUlxV3ZUWVFjazR0LXk0aERJNTkyTEl1TDlyQ1gyZTgwcFIyY3piQ1A4clBZbjF6MmVzNVZlbjVNS1Ywd0dyX0Z4cFNFOFZ6bjlVUzl6OXE5eDFYYUFiM3RlRXo5NXpRcFpTbDB1VkhQZ2RlblM4OERMTERrQ2JHd19YUHhBLTFQQlVR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWV5TmFkbW41S2VZbi1XRzhZUGFIQWliVDFHUXNieE8yTTlaVWtVRUlxV3ZUWVFjazR0LXk0aERJNTkyTEl1TDlyQ1gyZTgwcFIyY3piQ1A4clBZbjF6MmVzNVZlbjVNS1Ywd0dyX0Z4cFNFOFZ6bjlVUzl6OXE5eDFYYUFiM3RlRXo5NXpRcFpTbDB1VkhQZ2RlblM4OERMTERrQ2JHd19YUHhBLTFQQlVR",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 18:55:44 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "cb5b86ac4ea85095",
+      "source": "Animals",
+      "headline": "Urgent Giving Tuesday Appeal: Help Save Orphaned Rhinos Through Care For Wild’s Lifesaving Work - World Animal News",
+      "summary": "Urgent Giving Tuesday Appeal: Help Save Orphaned Rhinos Through Care For Wild’s Lifesaving Work World Animal News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRFpSWFVITmFSb3g4b1J5RlllMm1GMGVfajlTMER5Tk1FejVja3cyYmhFOENIMTFmYl9SYzFTWFNxek8zY1hYeWt5OXdaTjN0ak1hSnJLUVZUMjZodHBhR2poMm56ZTZLQnpiVldDZXVOWENKaFVQNFdlNDBoRTdnRUZlR3hNemxiR3FqRDN4ZXZIazRnMmtac3p0QW5Sbmo4dk1LNjZ0ZXl2Q3lybGlGQVJLQ1g0c0lRTHFEM0JYU2NjYWhJcVNHeHZHSkZmUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRFpSWFVITmFSb3g4b1J5RlllMm1GMGVfajlTMER5Tk1FejVja3cyYmhFOENIMTFmYl9SYzFTWFNxek8zY1hYeWt5OXdaTjN0ak1hSnJLUVZUMjZodHBhR2poMm56ZTZLQnpiVldDZXVOWENKaFVQNFdlNDBoRTdnRUZlR3hNemxiR3FqRDN4ZXZIazRnMmtac3p0QW5Sbmo4dk1LNjZ0ZXl2Q3lybGlGQVJLQ1g0c0lRTHFEM0JYU2NjYWhJcVNHeHZHSkZmUQ",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 19:22:58 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "6e937196dd445d05",
+      "source": "BBC World",
+      "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg",
+      "published": "Tue, 01 Dec 2026 17:47:29 GMT",
+      "sections": [
+        "big-story"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "033b602fc29d8aa8",
+      "source": "Customer Data",
+      "headline": "Truthset ID Max: Validated Identity Resolution - ContentGrip",
+      "summary": "Truthset ID Max: Validated Identity Resolution ContentGrip",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56MlF3WHEzOVdKLXRCdFQ4NmNRLURTemNJaDFRRWgzeTdkcWV5QWFCZjhnNVA2MjFGcmU5UGZncXRNWlNqSjdFWTllWXRBb3ZSb0RaLXJzbDBGN29tY2VGdXBuUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56MlF3WHEzOVdKLXRCdFQ4NmNRLURTemNJaDFRRWgzeTdkcWV5QWFCZjhnNVA2MjFGcmU5UGZncXRNWlNqSjdFWTllWXRBb3ZSb0RaLXJzbDBGN29tY2VGdXBuUQ",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 01:15:47 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "93126d281c276429",
+      "source": "BBC US & Canada",
+      "headline": "Trump given ‘magnificent’ rug with his face on it",
+      "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5be1/live/5d9bf5e0-edbd-11f1-a094-5fdc692f3e33.jpg",
+      "published": "Tue, 01 Dec 2026 19:43:01 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "10ac7ce7e500613b",
+      "source": "BBC Health",
+      "headline": "Thousands of one-year-olds invited for flu vaccine across England",
+      "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9019/live/92c40600-ed76-11f1-85fa-2f5ea19ff05f.jpg",
+      "published": "Wed, 02 Dec 2026 01:24:37 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "d4bd954f6193d016",
+      "source": "Smithsonian Animals",
+      "headline": "The Problem of Airplanes Hitting Birds Dates Almost to the Dawn of Aviation. To Mitigate the Danger, Researchers Must Identify the Feathers - Smithsonian Magazine",
+      "summary": "The Problem of Airplanes Hitting Birds Dates Almost to the Dawn of Aviation. To Mitigate the Danger, Researchers Must Identify the Feathers Smithsonian Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWW4zcmNRVTNKZ0xlVWc3c0N0ZllfbHpTTk9QWEFrY0c1UHJLVjF4SWZFemxMeHJKUjNOV3QtV3dPSW9VeThtTVpuenY0TFpMbnJNYlZFNEZTMVpDV1JrOU9mU3pURlR6Z2hpZk9BMzY5MzE1c0ZsMzhuNDFXNzlpd3lON2F6azhzQmRsRUFQVWJFSFB4cWdqZFFmU25ENlpuck1Tc05wYmJBcWFzTXNicWZNYmdkVHBfc2hZdVlnZE9FQkNBSHVNcHcwVzRpSEtyLVQ5NFFuZEJSN3d6N3dDamxicW1ISVVVVjBXOHFTRURISU9Jd2xsVGQ5azhyTmpneFpfNUh0MlRiSl9hTHBtWWNOSjZDSEs0eXFxcGxQc3ByY3AyZWRCRDhFRQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWW4zcmNRVTNKZ0xlVWc3c0N0ZllfbHpTTk9QWEFrY0c1UHJLVjF4SWZFemxMeHJKUjNOV3QtV3dPSW9VeThtTVpuenY0TFpMbnJNYlZFNEZTMVpDV1JrOU9mU3pURlR6Z2hpZk9BMzY5MzE1c0ZsMzhuNDFXNzlpd3lON2F6azhzQmRsRUFQVWJFSFB4cWdqZFFmU25ENlpuck1Tc05wYmJBcWFzTXNicWZNYmdkVHBfc2hZdVlnZE9FQkNBSHVNcHcwVzRpSEtyLVQ5NFFuZEJSN3d6N3dDamxicW1ISVVVVjBXOHFTRURISU9Jd2xsVGQ5azhyTmpneFpfNUh0MlRiSl9hTHBtWWNOSjZDSEs0eXFxcGxQc3ByY3AyZWRCRDhFRQ",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 20:10:24 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "653b6494fe00cc50",
+      "source": "BBC Science",
+      "headline": "The habitat haven that risks becoming a wildlife island",
+      "summary": "A new report finds the New Forest national park is the most biodiverse place in the UK.",
+      "url": "https://www.bbc.co.uk/news/articles/crx204wg4zj8o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/crx204wg4zj8o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b19c/live/8a73f050-ecd1-11f1-9bde-a990e3a760d4.jpg",
+      "published": "Tue, 01 Dec 2026 06:09:59 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "1455fba0f700c24c",
+      "source": "Taylor Fashion",
+      "headline": "Taylor Swift performs at CMAs for 1st time in 13 years - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Taylor Swift performs at CMAs for 1st time in 13 years ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHRDVUpPMG9hUVBZNHh4LW5SWjE0SDdoRlo0LXBUTVAxWUg2a2dnSTZkVnRiY2M2Q3ZxaS1PNjR0bFpjYU9JTGQwVHoxRk5SNjh0aVZLejE4Q08zZGREVHVyeXlJQjVHaC1zZDV1V2NlTU1SMTJwWFVJNmxIWTFZVkk1WTRJSmsyUVFGVlc1Y0VuYUVlYTV4TEktVl_SAaIBQVVfeXFMTTF3NzEyMGZXUmNlbm8ycEhLdWJoRXB6aUk2VWlDc3BtVzdEMHh3UTRiQ2tWV29QVHJNbmZtSFBySlNuQ25TZENSdWszaEZ4aGZPa3I4aDBpUU4zS1FXRVVfQTRqaTZNREE3S1lEa1JFcGhDYXdpTkFnSWp2WjZUM3lMeUhLSG13RDQzT28zQ2wyRUxmZWx0NzZUbUtTX2dnRWJn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHRDVUpPMG9hUVBZNHh4LW5SWjE0SDdoRlo0LXBUTVAxWUg2a2dnSTZkVnRiY2M2Q3ZxaS1PNjR0bFpjYU9JTGQwVHoxRk5SNjh0aVZLejE4Q08zZGREVHVyeXlJQjVHaC1zZDV1V2NlTU1SMTJwWFVJNmxIWTFZVkk1WTRJSmsyUVFGVlc1Y0VuYUVlYTV4TEktVl_SAaIBQVVfeXFMTTF3NzEyMGZXUmNlbm8ycEhLdWJoRXB6aUk2VWlDc3BtVzdEMHh3UTRiQ2tWV29QVHJNbmZtSFBySlNuQ25TZENSdWszaEZ4aGZPa3I4aDBpUU4zS1FXRVVfQTRqaTZNREE3S1lEa1JFcGhDYXdpTkFnSWp2WjZUM3lMeUhLSG13RDQzT28zQ2wyRUxmZWx0NzZUbUtTX2dnRWJn",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 01:31:51 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-01",
+        "2026-11-21"
+      ],
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-12-01",
+      "appearances": 2
+    },
+    {
+      "id": "1e68841f5b80b6d1",
+      "source": "Medical Xpress",
+      "headline": "Study examines how the brain plans escape from danger - Medical Xpress",
+      "summary": "Study examines how the brain plans escape from danger Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwTmV6TlBiUlI1bU80RmxiajdyYVU0eWFJdW1iUklfc0tKejgyUG8xSnV5ZHBJZEM0QkoxMlhvV25vRkFpaU5KaUx2dUdCdkNPRUZTUVlKVmtlVHVkNUJZSlJCUGFkdms?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwTmV6TlBiUlI1bU80RmxiajdyYVU0eWFJdW1iUklfc0tKejgyUG8xSnV5ZHBJZEM0QkoxMlhvV25vRkFpaU5KaUx2dUdCdkNPRUZTUVlKVmtlVHVkNUJZSlJCUGFkdms",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 01:00:01 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "f5c8cd8b7f548709",
+      "source": "Animals",
+      "headline": "St. Paul animal rescue founder sentenced after dogs found dead in Cottage Grove - Pioneer Press",
+      "summary": "St. Paul animal rescue founder sentenced after dogs found dead in Cottage Grove Pioneer Press",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFlnTV9UMTk3YWtBNDBGaUpsUVV5MmdOcHJ1Xzd0cDRKUGFXcDY0bFZlZy1PU1dIUTlwWHZXWTBUZmROc1Qwc09UeE5TOGVNRVR6N1pSVWhCYXFkZEc3eERsM2UxbTA5Y21rVEE4SXZ0RTdZWE1YcGN2R1ZONWZIdWNNSEhRYm5tNndSUkNyZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFlnTV9UMTk3YWtBNDBGaUpsUVV5MmdOcHJ1Xzd0cDRKUGFXcDY0bFZlZy1PU1dIUTlwWHZXWTBUZmROc1Qwc09UeE5TOGVNRVR6N1pSVWhCYXFkZEc3eERsM2UxbTA5Y21rVEE4SXZ0RTdZWE1YcGN2R1ZONWZIdWNNSEhRYm5tNndSUkNyZw",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 20:51:48 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "3d6fc5218f7d8103",
+      "source": "BBC World",
+      "headline": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg",
+      "published": "Tue, 01 Dec 2026 15:36:57 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "5d6a3c75543b36d2",
+      "source": "BBC Entertainment",
+      "headline": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+      "summary": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
+      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d650/live/129612b0-edb3-11f1-99a1-253766e7ad8b.jpg",
+      "published": "Tue, 01 Dec 2026 18:32:36 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "f92ab1d597d69f74",
+      "source": "Marketing Ops",
+      "headline": "Singdata and SB C&S Sign Exclusive Distribution Agreement for Japan - ACROFAN USA",
+      "summary": "Singdata and SB C&S Sign Exclusive Distribution Agreement for Japan ACROFAN USA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FYUs2bEdIYnlTWFEtdmZXbDd3dWNDSmVid2FUSDVuSjZvVXVobm5nZU1hWm1iZUh5b3puXzJ0V1U1cTFNU1k3UTVLUzl0Wkw5NUVPUGZUZ0NHVlRM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FYUs2bEdIYnlTWFEtdmZXbDd3dWNDSmVid2FUSDVuSjZvVXVobm5nZU1hWm1iZUh5b3puXzJ0V1U1cTFNU1k3UTVLUzl0Wkw5NUVPUGZUZ0NHVlRM",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 02:21:15 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "4979e4a3f7bf50b9",
+      "source": "Wisconsin Public Radio",
+      "headline": "Should a complaint against Madison police move forward after the fatal shooting of Corey Ruiz?",
+      "summary": "In November, Dane County's district attorney declined to bring charges against the officers involved in the July 22 shooting of Madison resident Corey Ruiz.",
+      "url": "https://www.wpr.org/news/madison-police-fire-commission-weighs-complaint-corey-ruiz-shooting",
+      "canonical_url": "https://www.wpr.org/news/madison-police-fire-commission-weighs-complaint-corey-ruiz-shooting",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 00:35:12 +0000",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "e5a829a82822adcc",
+      "source": "BBC Entertainment",
+      "headline": "Russell Brand accuser speaks out to criticise use of rape myths in court",
+      "summary": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
+      "url": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf5/live/00173270-ecfc-11f1-acab-11ae6ecdc5c2.jpg",
+      "published": "Mon, 30 Nov 2026 22:09:54 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "6eda6e6a416e70d9",
+      "source": "BBC US & Canada",
+      "headline": "Quebec lawmakers refuse to take oath to King Charles after court allows it",
+      "summary": "The lawmakers are being allowed to sit without taking the oath while the issue goes through the courts.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy4v9dgyddo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cmwy4v9dgyddo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d0/live/40fd22a0-edb9-11f1-841d-a532edfc37e5.jpg",
+      "published": "Tue, 01 Dec 2026 20:28:25 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "f92416c342a5a967",
+      "source": "Animals",
+      "headline": "PAWCON hosts first animal welfare advocacy gab - Daily Tribune",
+      "summary": "PAWCON hosts first animal welfare advocacy gab Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0ZTTEM5U1hEVnNtVENfdmItYXh2X3dmQjNYTUV0NzFubE1VeWlqcy1GWU5RR2g2S0VxLVJZb3I0ZDhJWi13dU5SSy1pUWdBOVQ2U0k3TUsyMGE5dk1vNEhJMExmNmNZQzRhbEZGTGx4X0dTdDFDc3hOMENYc0NnNGF5cWRYYWc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0ZTTEM5U1hEVnNtVENfdmItYXh2X3dmQjNYTUV0NzFubE1VeWlqcy1GWU5RR2g2S0VxLVJZb3I0ZDhJWi13dU5SSy1pUWdBOVQ2U0k3TUsyMGE5dk1vNEhJMExmNmNZQzRhbEZGTGx4X0dTdDFDc3hOMENYc0NnNGF5cWRYYWc",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 18:23:02 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "24b40f1846b4f773",
+      "source": "Mongabay",
+      "headline": "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts - news - Mongabay",
+      "summary": "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts news - Mongabay",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWEJDYmRWOXlvWFcxNnAtc051TDAxaFdtbzRab09ZQ2Yxc1pNLWhRMHQ3MWlBb2xTd0lsZXIzbzVQOUFadnFHWjNGbExNcW1ub3IxcUotX3dJMW1aZmtZdjl2Z1h4em9ybWk5NHA4M2tUb3o1WGdBaE11ODJtV3JOcjFwVmhyLVZNcFFnTko3WEYtNmNRV3JmczI1OWdHdFYybHpRc2NXcUZ0eEpYeUU5NjZNNDFBMmdDQndWalJ6TnJ4ejh40gHKAUFVX3lxTE5Nd2dCelJvLU1ERU4wNm9DY0ktY2VrNVZPNFpNTnB6N0RlSmJtck5ueVc1VXlPNDZxZEc4VHdxeVRQUHlNWGhLRjRsLTFLeURuMW96Ql9RVzJzcmRKUjlSd2ZkZWRzbFdkeUt3aE5obHcwclRYWHR1blFYRTNsYXZFWnpuVW42OUxTaGZVeU43Zm9FSnU1RGlUb1RvX1FSb1BUZ2VFNC1Tb09VZVJhZmU1YkdVX0VTaGp3bjd2cktBSUhnWWZvMjRiRWc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWEJDYmRWOXlvWFcxNnAtc051TDAxaFdtbzRab09ZQ2Yxc1pNLWhRMHQ3MWlBb2xTd0lsZXIzbzVQOUFadnFHWjNGbExNcW1ub3IxcUotX3dJMW1aZmtZdjl2Z1h4em9ybWk5NHA4M2tUb3o1WGdBaE11ODJtV3JOcjFwVmhyLVZNcFFnTko3WEYtNmNRV3JmczI1OWdHdFYybHpRc2NXcUZ0eEpYeUU5NjZNNDFBMmdDQndWalJ6TnJ4ejh40gHKAUFVX3lxTE5Nd2dCelJvLU1ERU4wNm9DY0ktY2VrNVZPNFpNTnB6N0RlSmJtck5ueVc1VXlPNDZxZEc4VHdxeVRQUHlNWGhLRjRsLTFLeURuMW96Ql9RVzJzcmRKUjlSd2ZkZWRzbFdkeUt3aE5obHcwclRYWHR1blFYRTNsYXZFWnpuVW42OUxTaGZVeU43Zm9FSnU1RGlUb1RvX1FSb1BUZ2VFNC1Tb09VZVJhZmU1YkdVX0VTaGp3bjd2cktBSUhnWWZvMjRiRWc",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 17:15:43 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "042ea576706e2f2f",
+      "source": "BBC US & Canada",
+      "headline": "Nvidia's Huang dodges crowds before facing questions from lawmakers",
+      "summary": "The BBC's Tom Bateman was there when Nvidia's embattled CEO arrived to meet lawmakers to answer questions about his company's computer chips ending up in China.",
+      "url": "https://www.bbc.co.uk/news/videos/cq98x9l42z0ro?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/cq98x9l42z0ro",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b40/live/787f5d50-ed9c-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Tue, 01 Dec 2026 15:40:58 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "902e203a6b159c56",
+      "source": "Salesforce Marketing",
+      "headline": "New Purpose-Built Agents from Salesforce Help Nonprofits Connect with Donors and Maximize Donations - Salesforce",
+      "summary": "New Purpose-Built Agents from Salesforce Help Nonprofits Connect with Donors and Maximize Donations Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRb1p6YTFseGt1UVlIdWZFZlVFbVFYaFowX09pZm5ueXpmWFVsMm80LU45ZHFGbFhnZFZHa3Vjd2dJWUxHZ0l0SWwteGZJZU8zcFJuVU5qckZMX2oyYjVpeTNCajZOTXBaZ2NvZGxBSVZlTExyTXBkSw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRb1p6YTFseGt1UVlIdWZFZlVFbVFYaFowX09pZm5ueXpmWFVsMm80LU45ZHFGbFhnZFZHa3Vjd2dJWUxHZ0l0SWwteGZJZU8zcFJuVU5qckZMX2oyYjVpeTNCajZOTXBaZ2NvZGxBSVZlTExyTXBkSw",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 17:43:14 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "c6ed421ab1d469e2",
+      "source": "BBC Health",
+      "headline": "New children's hospital now £130m over budget, says whistleblower",
+      "summary": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cw62pl773346o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecf8/live/e4cbf2d0-1098-11f0-b6ff-f7b4e8c1b1b9.jpg",
+      "published": "Tue, 01 Dec 2026 18:02:08 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "6a5c1f2de22f3edc",
+      "source": "Taylor Fashion",
+      "headline": "Miley Cyrus 'tapped Taylor Swift filmmaker to video her wedding' - Yahoo Lifestyle Canada",
+      "summary": "Miley Cyrus 'tapped Taylor Swift filmmaker to video her wedding' Yahoo Lifestyle Canada",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nM2ZJYmxRaElRcWJvMzRiaTZZRkQ4VGhfOHZIUUxlV0lWVmNNUG1aRFZnWEIzaVhDNFJTU2xXb25UODV5SVluUXNzZjhqdU9Ldnp1OWFfR0R5XzAyVkx4S2dPeTRGbERlUExzREhpU3FrQVlEcThWbnBsRUM4dw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nM2ZJYmxRaElRcWJvMzRiaTZZRkQ4VGhfOHZIUUxlV0lWVmNNUG1aRFZnWEIzaVhDNFJTU2xXb25UODV5SVluUXNzZjhqdU9Ldnp1OWFfR0R5XzAyVkx4S2dPeTRGbERlUExzREhpU3FrQVlEcThWbnBsRUM4dw",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 17:00:00 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "b153bdbccac60bc3",
+      "source": "BBC Health",
+      "headline": "Man who lost two family members to diabetes reverses his own diagnosis",
+      "summary": "A County Antrim man who was diagnosed with prediabetes reduced his risk with diet and exercise.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b276/live/9e50b810-ed76-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Tue, 01 Dec 2026 11:02:23 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "6ea363bd7d1e4dbe",
+      "source": "Wisconsin Public Radio",
+      "headline": "Liberal firm asks Wisconsin Supreme Court to hold off on gerrymandering ruling",
+      "summary": "After years of lawsuits challenging Wisconsin's Republican-drawn U.S. House districts, a Democratic law firm is asking the state Supreme Court to hold of on it's latest case because the Wisconsin Legislature, now controlled by Democrats, might draw a new map.",
+      "url": "https://www.wpr.org/news/elias-law-group-wisconsin-supreme-court-motion-gerrymandering",
+      "canonical_url": "https://www.wpr.org/news/elias-law-group-wisconsin-supreme-court-motion-gerrymandering",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 22:31:41 +0000",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "044bb75cf5b1655f",
+      "source": "Good News Network",
+      "headline": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
+      "summary": "More than 400 years after the Pilgrims first explored the Cape Cod area, land belonging to Native Americans was returned to Indigenous ownership. On October 30, The Nature Conservancy gave roughly 126 acres of salt marsh and natural habitat in Eastham, Massachusetts to the Native Land Conservancy, an Indigenous-led nonprofit based in Mashpee. The land",
+      "url": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
+      "canonical_url": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach",
+      "image": "",
+      "published": "Wed, 25 Nov 2026 12:59:08 +0000",
+      "sections": [
+        "quick-scan",
+        "wonderful"
+      ],
+      "report_dates": [
+        "2026-12-01",
+        "2026-11-27",
+        "2026-11-25"
+      ],
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
+      "appearances": 3
+    },
+    {
+      "id": "1a9bd4080edbd2ee",
+      "source": "Variety",
+      "headline": "L.A. TV Stations Mobilize to Cover Destructive Storm, Just Days After Earthquakes Shake the Region",
+      "summary": "Los Angeles’ local TV stations went live most of Tuesday with wall-to-wall coverage of the torrential rainfall in Southern California, causing flooding and destruction just days after a series of earthquakes also rattled the region. On KABC-TV, reporter David Gonzalez covered the story of a man and his dog who were rescued after being trapped",
+      "url": "https://variety.com/2026/tv/news/la-tv-stations-cover-rain-storm-earthquakes-1236962807/",
+      "canonical_url": "https://variety.com/2026/tv/news/la-tv-stations-cover-rain-storm-earthquakes-1236962807",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-12.17.47-PM.png",
+      "published": "Wed, 02 Dec 2026 01:55:37 +0000",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "57e2c86606a56e00",
+      "source": "The Verge",
+      "headline": "Jensen Huang’s congressional gauntlet is just getting started",
+      "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "canonical_url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "image": "",
+      "published": "2026-12-01T17:53:54-05:00",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "2c7a4a749f171c6d",
+      "source": "Ars Technica",
+      "headline": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "canonical_url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg",
+      "published": "Tue, 01 Dec 2026 18:40:54 +0000",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "159c89a4a56c721b",
+      "source": "BBC World",
+      "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+      "published": "Tue, 01 Dec 2026 21:10:26 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "c7086ff2bcc22e86",
+      "source": "The Verge",
+      "headline": "Itch.io announces indie game festival after Steam cancellation",
+      "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get",
+      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+      "canonical_url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+      "image": "",
+      "published": "2026-12-01T17:30:58-05:00",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "8b82b192b79578e7",
+      "source": "BBC World",
+      "headline": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
+      "published": "Tue, 01 Dec 2026 13:46:27 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "860bcba993df17f6",
+      "source": "Ars Technica",
+      "headline": "Is accountability coming for Trump administration's war on science?",
+      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+      "canonical_url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2280239427-1024x648.jpg",
+      "published": "Tue, 01 Dec 2026 15:14:44 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "48763ff841318b75",
+      "source": "MarTech",
+      "headline": "How to use customer segmentation to manage price increases",
+      "summary": "Protect your margins by predicting who’ll accept a higher price, who needs a smaller increase, and who’s too valuable to lose.",
+      "url": "https://martech.org/how-to-use-customer-segmentation-to-manage-price-increases/",
+      "canonical_url": "https://martech.org/how-to-use-customer-segmentation-to-manage-price-increases",
+      "image": "https://martech.org/wp-content/uploads/2025/10/ChatGPT-Image-Personas-vs-behavioral-segmentation-800x450.png",
+      "published": "Tue, 01 Dec 2026 13:28:00 +0000",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "cce475ff727ee0e5",
+      "source": "Wisconsin Public Radio",
+      "headline": "Hear the Metropolitan Opera on WPR Music",
+      "summary": "Join WPR for the 2026-27 season of Metropolitan Opera matinee broadcasts from Lincoln Center in New York City, airing every Saturday starting at noon, through June 2027. The season includes",
+      "url": "https://www.wpr.org/music/hear-the-metropolitan-opera-on-wpr-music",
+      "canonical_url": "https://www.wpr.org/music/hear-the-metropolitan-opera-on-wpr-music",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 16:32:53 +0000",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "829c6ab1fd896807",
+      "source": "Good News Network",
+      "headline": "Good News in History, November 25",
+      "summary": "121 years ago today, American photographer Alfred Stieglitz opened the Little Galleries of the Photo-Secession at 291 Fifth Avenue in NYC. This small gallery helped bring art photography to the same stature in America as painting and sculpture, exhibiting famous early photographers like Edward Steichen, Alvin Langdon Coburn, Gertrude Käsebier, and Clarence H. White. But,",
+      "url": "https://www.goodnewsnetwork.org/events061125/",
+      "canonical_url": "https://www.goodnewsnetwork.org/events061125",
+      "image": "",
+      "published": "Wed, 25 Nov 2026 08:00:00 +0000",
+      "sections": [
+        "wonderful"
+      ],
+      "report_dates": [
+        "2026-12-01",
+        "2026-11-29",
+        "2026-11-25"
+      ],
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
+      "appearances": 3
+    },
+    {
+      "id": "d2099f87ace19167",
+      "source": "Madison Local",
+      "headline": "GivingTuesday Madison and Dane County 2026 - Isthmus | Madison, Wisconsin",
+      "summary": "GivingTuesday Madison and Dane County 2026 Isthmus | Madison, Wisconsin",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObWlnYnhQNGJtcUFTNnIyVUlPUkNxMDluYVAyUlVZZk5tdUlpSkFrZ2dQdmZncU1KX1BWYmh1RXhxOHZOVEVRa2NZbHdlVkFfT21ZWWx6OWRMXzlSRDhqRWtYV0hKNVJCejBSZmRsSno2M1NwTjZJV2dtUmZlbmgwVDM3bDRPVXVD?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObWlnYnhQNGJtcUFTNnIyVUlPUkNxMDluYVAyUlVZZk5tdUlpSkFrZ2dQdmZncU1KX1BWYmh1RXhxOHZOVEVRa2NZbHdlVkFfT21ZWWx6OWRMXzlSRDhqRWtYV0hKNVJCejBSZmRsSno2M1NwTjZJV2dtUmZlbmgwVDM3bDRPVXVD",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 13:02:00 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "b3c76b02739c6e4a",
+      "source": "Wisconsin Watch",
+      "headline": "Forward Archives - Nplooj 36 ntawm 36 - Wisconsin Saib - Wisconsin Watch",
+      "summary": "Forward Archives - Nplooj 36 ntawm 36 - Wisconsin Saib Wisconsin Watch",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nT0NKWXdRTXNLeHBRczg4QlFiNWctNjBfRDFHT0FHTlc0elIxalRrNVRMTHdkX1NGZ19uSlhpczh4RklfbG5DMTVtQmYtbFFRbEptMF95ZUtTVk1QVlp6eG8tVEdkZTV6OTNuVW5OeUVDeDNrOUE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nT0NKWXdRTXNLeHBRczg4QlFiNWctNjBfRDFHT0FHTlc0elIxalRrNVRMTHdkX1NGZ19uSlhpczh4RklfbG5DMTVtQmYtbFFRbEptMF95ZUtTVk1QVlp6eG8tVEdkZTV6OTNuVW5OeUVDeDNrOUE",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 15:02:48 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "cdef79e1a209bba9",
+      "source": "Ars Technica",
+      "headline": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "canonical_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+      "published": "Tue, 01 Dec 2026 19:17:08 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "b36413282aac842d",
+      "source": "BBC World",
+      "headline": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+      "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea0a/live/8520bf40-ed92-11f1-a094-5fdc692f3e33.jpg",
+      "published": "Tue, 01 Dec 2026 14:11:21 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "fabc0d5302aa36bb",
+      "source": "Smithsonian",
+      "headline": "England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples",
+      "summary": "The test analyzes fragments of DNA shed by tumors. It's now being offered through the National Health Service in England to patients whose cancer has metastasized—spread to another location in the body—but doctors can't figure out where the disease originated",
+      "url": "https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/3Joq0bCuSzQ6phpv8pwOcp9QB-Q=/420x240/filters:focal(2750x2069:2751x2070)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d3/09/d309238e-e774-42d1-bc87-749e0aef2c29/liquid-biopsy.jpg",
+      "published": "Tue, 01 Dec 2026 19:34:51 +0000",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "32bf3ff64b32c022",
+      "source": "Smithsonian",
+      "headline": "Eavesdropping Seabirds Are Helping Scientists Spot Hidden Ships, Which Could Further Reveal How Vessels Are Affecting Wildlife",
+      "summary": "Scientists outfitted avians with lightweight GPS devices and audio recorders. When they approach the water to feed, the tech can pick up the hum of boats, some of which have their tracking systems turned off",
+      "url": "https://www.smithsonianmag.com/smart-news/eavesdropping-seabirds-are-helping-scientists-spot-hidden-ships-which-could-further-reveal-how-vessels-are-affecting-wildlife-180989954/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/eavesdropping-seabirds-are-helping-scientists-spot-hidden-ships-which-could-further-reveal-how-vessels-are-affecting-wildlife-180989954",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/6wx5HVzOqMIV1RocoHKIj4pK4l8=/420x240/filters:focal(3731x2487:3732x2488)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/85/ad/85ad6578-ab83-47af-8f6b-fbea6a0446c4/northern-gannet.jpg",
+      "published": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "d667743aa1358cf2",
+      "source": "Ars Technica",
+      "headline": "Earth just spent a full week above 2° C of warming for the first time",
+      "summary": "A warming planet crosses a troubling new temperature milestone.",
+      "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+      "canonical_url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/09/GettyImages-1235249608-1024x648.jpg",
+      "published": "Tue, 01 Dec 2026 14:15:12 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "3d3666ccb10645f3",
+      "source": "Associated Press",
+      "headline": "Donald Trump News: Breaking Headlines and Video on President Trump - NBC News",
+      "summary": "Donald Trump News: Breaking Headlines and Video on President Trump NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 00:29:06 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "6913e0c18c185fdf",
+      "source": "Animals",
+      "headline": "Dogs 'absolutely crucial' in modern conservation, says professor - BBC",
+      "summary": "Dogs 'absolutely crucial' in modern conservation, says professor BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UTGlRZ2Y1cEdPeG9KaTUxOWFpQnREUkZ4X1BKeE1odE9Na1RUdnlxLU5jWkhQVmlhWVdwTnNIa3FIM3dtSnFZOHdBMEI1ME53RUIyNGtOcFdZWkE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UTGlRZ2Y1cEdPeG9KaTUxOWFpQnREUkZ4X1BKeE1odE9Na1RUdnlxLU5jWkhQVmlhWVdwTnNIa3FIM3dtSnFZOHdBMEI1ME53RUIyNGtOcFdZWkE",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 19:13:27 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "442cd24741b1f0cf",
+      "source": "Wisconsin News",
+      "headline": "Day One in New Battle for Equality: WILL Amends Three Lawsuits to Enforce Wisconsin's New Constitutional Ban on Race Discrimination - Wisconsin Institute for Law & Liberty",
+      "summary": "Day One in New Battle for Equality: WILL Amends Three Lawsuits to Enforce Wisconsin's New Constitutional Ban on Race Discrimination Wisconsin Institute for Law & Liberty",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaGdDbW5ySzg0aUdidFM0Y0hnejk5R1Zrdm1WNXg5Q25XZm8xUm16SkNxWGNjTVVPT0FMUENTOHBQRXNkUDRmelluaV9DUGdsM2FGQjA2a2drWDdLbWdsNnY4cnVlanVVZHNiaENkM0ZPYS11Y2poWG9YellwbzRWeGtXT0Q1VTVsVkNiOTZ1RHRGQl9XdmlZaGh1enBBMlM3b0ExNUlFSmVGLXpDenJkSlJxUnB3dVNndDhUN3JhazJRQ3d6c3pvMnk1MEpDODRMR0Z2Z1VHSEItcVREQi1FV1F4UnNMQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaGdDbW5ySzg0aUdidFM0Y0hnejk5R1Zrdm1WNXg5Q25XZm8xUm16SkNxWGNjTVVPT0FMUENTOHBQRXNkUDRmelluaV9DUGdsM2FGQjA2a2drWDdLbWdsNnY4cnVlanVVZHNiaENkM0ZPYS11Y2poWG9YellwbzRWeGtXT0Q1VTVsVkNiOTZ1RHRGQl9XdmlZaGh1enBBMlM3b0ExNUlFSmVGLXpDenJkSlJxUnB3dVNndDhUN3JhazJRQ3d6c3pvMnk1MEpDODRMR0Z2Z1VHSEItcVREQi1FV1F4UnNMQQ",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 02:03:45 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "19304b3b79feb258",
+      "source": "BBC Technology",
+      "headline": "Could hackers take control of your car?",
+      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
+      "published": "Wed, 02 Dec 2026 00:49:42 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "15fccb5b15655282",
+      "source": "The Verge",
+      "headline": "Congress passed a giant infrastructure bill",
+      "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "canonical_url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "image": "",
+      "published": "2026-12-01T17:59:01-05:00",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "2d77870ca0866df9",
+      "source": "Variety",
+      "headline": "CJ ENM Sets Sights on Mainstream North America as It Expands FAST Channels and Tving Hubs Abroad (EXCLUSIVE)",
+      "summary": "CJ ENM plans to deepen its footprint in North America in 2027, pushing Korean content toward wider audiences through platform partnerships, ad-supported channels and localization, while keeping its focus on India, the Middle East and North Africa, and Southeast Asia. SVP Jangho Seo and EVP Sebastian Kim outlined the company’s international strategy to Variety at",
+      "url": "https://variety.com/2026/tv/markets-festivals/cj-enm-mainstream-north-america-fast-growth-tving-hubs-1236961719/",
+      "canonical_url": "https://variety.com/2026/tv/markets-festivals/cj-enm-mainstream-north-america-fast-growth-tving-hubs-1236961719",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Sebastian-Kim-Jangho-Seo.jpg",
+      "published": "Wed, 02 Dec 2026 01:00:00 +0000",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "d8da6b658164d1d1",
+      "source": "BBC Entertainment",
+      "headline": "Channel 4 drops Huw Edwards documentary after backlash",
+      "summary": "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79f4/live/850b29e0-edde-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Tue, 01 Dec 2026 22:56:51 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "90bc1c8e21180beb",
+      "source": "BBC US & Canada",
+      "headline": "Canada warns some public websites may go offline after AI cyber threats",
+      "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
+      "published": "Tue, 01 Dec 2026 19:35:47 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "3bedc2337ae0dac4",
+      "source": "Ars Technica",
+      "headline": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "canonical_url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/GettyImages-1245081557-1024x648.jpg",
+      "published": "Tue, 01 Dec 2026 18:30:04 +0000",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "ddf3160fabda7589",
+      "source": "B2B Marketing Ops",
+      "headline": "Audyence Appoints Former Adobe Executive Joe Messer as Chief Revenue Officer - citybiz",
+      "summary": "Audyence Appoints Former Adobe Executive Joe Messer as Chief Revenue Officer citybiz",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaExLNWs2blpkNV9MTksxQVdCRlFiemdGWHl6VWs4VVFHQ2tXeFI5b2pzQXVqU1ZEbnZMdnlRQmoyTzZkTktPbWRUWXc3VWhNVERkd01LcVI4SjlGRTlHRWlxTGdscmhNdFNsdDZocGFrOERYTUNVbmxuTHUxNThuNkFpUmxuYzdWU0Jmb1Y2b2ZYTjNXNFNyRFZDblY5OTczNm9lczZQZ3I5dkdkczF2X3VGZUdHZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaExLNWs2blpkNV9MTksxQVdCRlFiemdGWHl6VWs4VVFHQ2tXeFI5b2pzQXVqU1ZEbnZMdnlRQmoyTzZkTktPbWRUWXc3VWhNVERkd01LcVI4SjlGRTlHRWlxTGdscmhNdFNsdDZocGFrOERYTUNVbmxuTHUxNThuNkFpUmxuYzdWU0Jmb1Y2b2ZYTjNXNFNyRFZDblY5OTczNm9lczZQZ3I5dkdkczF2X3VGZUdHZw",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 22:51:36 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "ed29b0e4fc2d8f0a",
+      "source": "BBC World",
+      "headline": "Anthropic says it has found potential flaws in encryption technology",
+      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdf8/live/2064c550-ed8e-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Tue, 01 Dec 2026 08:40:34 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "e60ba2841f45072b",
+      "source": "Animals",
+      "headline": "Anderson’s Animal Protection League caring for 4 animals found in ‘severely unsanitary living conditions’ - WTHR",
+      "summary": "Anderson’s Animal Protection League caring for 4 animals found in ‘severely unsanitary living conditions’ WTHR",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxONnF4QU1kQzBDYkIyaUdjY011MUZQZlNjbE82TXRmVzZJT3RZVkt2TmZqZWpoVjBlSlFkTEVvV01MNWw5LVlDbE9JRDBMLU82ZVVsWUlBZ0VIZi1VVk8wdUJZNngybkl4WUZaMVJWQVR5dVRDaWpjQmNiMkF3UjZVNWdYcmowU1dSSE1KeGpuRXZIcjdQN09aV3hhazl5ZktIOTdKSkVRenI5Tkp0WnBicUdubVhKcGdJUEpjbl9Rd2JVU3lkUjNwVFdJYnlHQ0RQT0ZvV1c3bEVWeHhOaGlQWllldEJIbWF2T1lrMTZjZ2xZcERQcUdoSkExNlhwc214cHNpY3VBVG1EeE0wLXpfRzZOaHZpdklRdTQtU2hOT1NKZWc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxONnF4QU1kQzBDYkIyaUdjY011MUZQZlNjbE82TXRmVzZJT3RZVkt2TmZqZWpoVjBlSlFkTEVvV01MNWw5LVlDbE9JRDBMLU82ZVVsWUlBZ0VIZi1VVk8wdUJZNngybkl4WUZaMVJWQVR5dVRDaWpjQmNiMkF3UjZVNWdYcmowU1dSSE1KeGpuRXZIcjdQN09aV3hhazl5ZktIOTdKSkVRenI5Tkp0WnBicUdubVhKcGdJUEpjbl9Rd2JVU3lkUjNwVFdJYnlHQ0RQT0ZvV1c3bEVWeHhOaGlQWllldEJIbWF2T1lrMTZjZ2xZcERQcUdoSkExNlhwc214cHNpY3VBVG1EeE0wLXpfRzZOaHZpdklRdTQtU2hOT1NKZWc",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 00:13:00 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "1ad91181e9bad89c",
+      "source": "ScienceDaily Mind & Brain",
+      "headline": "Ancient skulls challenge decades of thinking about human evolution",
+      "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+      "canonical_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+      "image": "",
+      "published": "Mon, 30 Nov 2026 20:32:12 EST",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "d6442a3978f18701",
+      "source": "Smithsonian",
+      "headline": "A Clinical Trial Shows a GLP-1 Can Help Young Kids With Obesity Shed Pounds. But Should Children Take This Type of Medication?",
+      "summary": "A study that tracked kids ages 6 to 11 for two years found that those who took the active ingredient in Ozempic and Wegovy had a greater reduction in body mass index than those who took a placebo. Some experts praise the possibility of a new medical tool, but others worry about unknown effects",
+      "url": "https://www.smithsonianmag.com/smart-news/a-clinical-trial-shows-a-glp-1-can-help-young-kids-with-obesity-shed-pounds-but-should-children-take-this-type-of-medication-180989953/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/a-clinical-trial-shows-a-glp-1-can-help-young-kids-with-obesity-shed-pounds-but-should-children-take-this-type-of-medication-180989953",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/z5IpO554YJs5Roz3wtJFjDm9_AM=/420x240/filters:focal(2716x1784:2717x1785)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/57/35/573527a8-58e5-435a-bd30-61694a905327/kids-glp-1s.jpg",
+      "published": "Tue, 01 Dec 2026 17:45:46 +0000",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "1d1f529b1eaac17c",
+      "source": "Audubon",
+      "headline": "A Bird You Need to See: the King Eider - National Audubon Society",
+      "summary": "A Bird You Need to See: the King Eider National Audubon Society",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KMFl6UDdkVHVjNHItZXI5VXctaHVRT1EtYzhPbGJzd1J5RkFfblg5amRiS0NNazAxNFJ3eDdieWRtbmpyVGhtSWNTcjN3VEFuOUFuSlNrRkJ2TGNySGFJa21sT1ZRVlhSUy1iMWhn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KMFl6UDdkVHVjNHItZXI5VXctaHVRT1EtYzhPbGJzd1J5RkFfblg5amRiS0NNazAxNFJ3eDdieWRtbmpyVGhtSWNTcjN3VEFuOUFuSlNrRkJ2TGNySGFJa21sT1ZRVlhSUy1iMWhn",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 01:18:37 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "1038669c8e3b84c2",
+      "source": "Associated Press",
+      "headline": "2026 Alaska Midterm Election Results - AP News",
+      "summary": "2026 Alaska Midterm Election Results AP News",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PSHdYZDVTR3dZZ2VGUHVJSlBMR0E3VHlWV004VkdNaUZJSTNIekx1d0l3NlVnYUV3b3c5VVRNVjNKSGFneHllcEhUUEJWLVp3dEQ0cUFWd3IzWlJDWnBuN0FJOFhOMWJxUHc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PSHdYZDVTR3dZZ2VGUHVJSlBMR0E3VHlWV004VkdNaUZJSTNIekx1d0l3NlVnYUV3b3c5VVRNVjNKSGFneHllcEhUUEJWLVp3dEQ0cUFWd3IzWlJDWnBuN0FJOFhOMWJxUHc",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 00:56:04 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
+    {
+      "id": "d75453098493e4f1",
+      "source": "BBC Health",
+      "headline": "'One-in-a-million match' donor saves woman 4,000 miles away after transplant",
+      "summary": "A charity says finding a match for a transplant patient is like finding a needle in a haystack.",
+      "url": "https://www.bbc.co.uk/news/articles/cr74p4egkq0vo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cr74p4egkq0vo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9902/live/0c7ba730-df64-11f1-a8af-15d7a25dc0d1.jpg",
+      "published": "Tue, 01 Dec 2026 05:59:56 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "appearances": 1
+    },
     {
       "id": "74cd3a19d4b48af4",
       "source": "Good News Network",
@@ -1307,26 +2608,6 @@
       "appearances": 1
     },
     {
-      "id": "72130a2e47786f39",
-      "source": "Good News Network",
-      "headline": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
-      "summary": "Once a year, the owners of a Texas auto-repair shop would refurbish a donated car and then hand the keys to a member of their community in need. But thanks to their generosity and the generosity of others, they’ve been able to turbocharge their giving, with multiple vehicles going out ever year. “One was not",
-      "url": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
-      "canonical_url": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need",
-      "image": "",
-      "published": "Wed, 25 Nov 2026 14:00:36 +0000",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-11-29",
-        "2026-11-25"
-      ],
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
-      "appearances": 2
-    },
-    {
       "id": "432a1813d5d5d676",
       "source": "Animals",
       "headline": "Young otter keeps returning to Narra home, placed under wildlife care - Palawan News",
@@ -2191,26 +3472,6 @@
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "appearances": 1
-    },
-    {
-      "id": "829c6ab1fd896807",
-      "source": "Good News Network",
-      "headline": "Good News in History, November 25",
-      "summary": "121 years ago today, American photographer Alfred Stieglitz opened the Little Galleries of the Photo-Secession at 291 Fifth Avenue in NYC. This small gallery helped bring art photography to the same stature in America as painting and sculpture, exhibiting famous early photographers like Edward Steichen, Alvin Langdon Coburn, Gertrude Käsebier, and Clarence H. White. But,",
-      "url": "https://www.goodnewsnetwork.org/events061125/",
-      "canonical_url": "https://www.goodnewsnetwork.org/events061125",
-      "image": "",
-      "published": "Wed, 25 Nov 2026 08:00:00 +0000",
-      "sections": [
-        "wonderful"
-      ],
-      "report_dates": [
-        "2026-11-29",
-        "2026-11-25"
-      ],
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
-      "appearances": 2
     },
     {
       "id": "89e21be58cd6e370",
@@ -4485,27 +5746,6 @@
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "appearances": 1
-    },
-    {
-      "id": "044bb75cf5b1655f",
-      "source": "Good News Network",
-      "headline": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
-      "summary": "More than 400 years after the Pilgrims first explored the Cape Cod area, land belonging to Native Americans was returned to Indigenous ownership. On October 30, The Nature Conservancy gave roughly 126 acres of salt marsh and natural habitat in Eastham, Massachusetts to the Native Land Conservancy, an Indigenous-led nonprofit based in Mashpee. The land",
-      "url": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
-      "canonical_url": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach",
-      "image": "",
-      "published": "Wed, 25 Nov 2026 12:59:08 +0000",
-      "sections": [
-        "quick-scan",
-        "wonderful"
-      ],
-      "report_dates": [
-        "2026-11-27",
-        "2026-11-25"
-      ],
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
-      "appearances": 2
     },
     {
       "id": "fe60e367dce5cc01",
@@ -11135,25 +12375,6 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-21",
       "appearances": 2
-    },
-    {
-      "id": "1455fba0f700c24c",
-      "source": "Taylor Alert",
-      "headline": "Taylor Swift performs at CMAs for 1st time in 13 years - ABC News - Breaking News, Latest News and Videos",
-      "summary": "Taylor Swift performs at CMAs for 1st time in 13 years ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHRDVUpPMG9hUVBZNHh4LW5SWjE0SDdoRlo0LXBUTVAxWUg2a2dnSTZkVnRiY2M2Q3ZxaS1PNjR0bFpjYU9JTGQwVHoxRk5SNjh0aVZLejE4Q08zZGREVHVyeXlJQjVHaC1zZDV1V2NlTU1SMTJwWFVJNmxIWTFZVkk1WTRJSmsyUVFGVlc1Y0VuYUVlYTV4TEktVl_SAaIBQVVfeXFMTTF3NzEyMGZXUmNlbm8ycEhLdWJoRXB6aUk2VWlDc3BtVzdEMHh3UTRiQ2tWV29QVHJNbmZtSFBySlNuQ25TZENSdWszaEZ4aGZPa3I4aDBpUU4zS1FXRVVfQTRqaTZNREE3S1lEa1JFcGhDYXdpTkFnSWp2WjZUM3lMeUhLSG13RDQzT28zQ2wyRUxmZWx0NzZUbUtTX2dnRWJn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHRDVUpPMG9hUVBZNHh4LW5SWjE0SDdoRlo0LXBUTVAxWUg2a2dnSTZkVnRiY2M2Q3ZxaS1PNjR0bFpjYU9JTGQwVHoxRk5SNjh0aVZLejE4Q08zZGREVHVyeXlJQjVHaC1zZDV1V2NlTU1SMTJwWFVJNmxIWTFZVkk1WTRJSmsyUVFGVlc1Y0VuYUVlYTV4TEktVl_SAaIBQVVfeXFMTTF3NzEyMGZXUmNlbm8ycEhLdWJoRXB6aUk2VWlDc3BtVzdEMHh3UTRiQ2tWV29QVHJNbmZtSFBySlNuQ25TZENSdWszaEZ4aGZPa3I4aDBpUU4zS1FXRVVfQTRqaTZNREE3S1lEa1JFcGhDYXdpTkFnSWp2WjZUM3lMeUhLSG13RDQzT28zQ2wyRUxmZWx0NzZUbUtTX2dnRWJn",
-      "image": "",
-      "published": "Thu, 19 Nov 2026 03:06:11 GMT",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-11-21"
-      ],
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
-      "appearances": 1
     },
     {
       "id": "275f2f78bc31ac13",

@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-11-30.json",
-  "report_date": "2026-11-30",
-  "generated_at": "2026-12-01T00:07:25.486025+00:00",
-  "edition_count": 138,
+  "latest": "data/archive/2026-12-01.json",
+  "report_date": "2026-12-01",
+  "generated_at": "2026-12-02T02:48:03.868141+00:00",
+  "edition_count": 139,
   "editions": [
+    {
+      "report_date": "2026-12-01",
+      "generated_at": "2026-12-02T02:48:03.868141+00:00",
+      "path": "data/archive/2026-12-01.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+        "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+        "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-11-30",
       "generated_at": "2026-12-01T00:07:25.486025+00:00",
