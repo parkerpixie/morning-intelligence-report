@@ -1,12 +1,12 @@
 {
   "latest": "data/archive/2026-12-04.json",
   "report_date": "2026-12-04",
-  "generated_at": "2026-12-04T18:01:46.564836+00:00",
+  "generated_at": "2026-12-04T19:44:24.007189+00:00",
   "edition_count": 142,
   "editions": [
     {
       "report_date": "2026-12-04",
-      "generated_at": "2026-12-04T18:01:46.564836+00:00",
+      "generated_at": "2026-12-04T19:44:24.007189+00:00",
       "path": "data/archive/2026-12-04.json",
       "top_story": {
         "source": "NPR",
@@ -15,7 +15,7 @@
         "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
         "image": "assets/images/clementine-madison-morning.webp"
       },
-      "story_count": 68,
+      "story_count": 65,
       "section_counts": {
         "local": 8,
         "must-know": 8,
@@ -24,7 +24,7 @@
         "wellbeing": 8,
         "entertainment": 8,
         "animals": 8,
-        "wonderful": 3
+        "wonderful": 0
       }
     },
     {

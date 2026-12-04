@@ -1,9 +1,28 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T18:03:29.014690+00:00",
+  "generated_at": "2026-12-04T19:45:50.931661+00:00",
   "edition_count": 142,
   "story_count": 8838,
   "stories": [
+    {
+      "id": "c9007a5e52f26ff8",
+      "source": "Variety",
+      "headline": "‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges",
+      "summary": "SPOILER ALERT: This article contains spoilers for “Spider-Man: (Brand New) Brand New Day,” now playing in theaters. “Spider-Man: Brand New Day” is swinging back into theaters with new footage. Dubbed “Spider-Man: (Brand New) Brand New Day,” the re-release adds several new scenes, including one that ties directly into “Avengers: Doomsday.” Out of the newly added",
+      "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605/",
+      "canonical_url": "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605",
+      "image": "https://variety.com/wp-content/uploads/2026/12/spider-man.jpg",
+      "published": "Fri, 04 Dec 2026 19:04:54 +0000",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
     {
       "id": "b81a8752d874cf90",
       "source": "BBC World",
@@ -15,25 +34,6 @@
       "published": "Fri, 04 Dec 2026 09:59:28 GMT",
       "sections": [
         "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
-      "id": "6f70329f3e636809",
-      "source": "Wisconsin Public Radio",
-      "headline": "Wisconsin regulators ask DOJ to prosecute Enbridge for alleged violations on Line 5",
-      "summary": "Wisconsin regulators are asking state justice officials to use the full extent of its authority to prosecute Enbridge and seek fines for dozens of alleged violations of state environmental laws.",
-      "url": "https://www.wpr.org/news/wisconsin-regulators-ask-doj-to-prosecute-enbridge-for-alleged-violations-on-line-5",
-      "canonical_url": "https://www.wpr.org/news/wisconsin-regulators-ask-doj-to-prosecute-enbridge-for-alleged-violations-on-line-5",
-      "image": "",
-      "published": "Thu, 03 Dec 2026 14:09:11 +0000",
-      "sections": [
-        "local"
       ],
       "report_dates": [
         "2026-12-04"
@@ -81,16 +81,16 @@
       "appearances": 1
     },
     {
-      "id": "0be64729e6608306",
-      "source": "BBC US & Canada",
-      "headline": "Why are tech firms worried about our online security?",
-      "summary": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
-      "url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128b/live/6f247f40-ef24-11f1-99a1-253766e7ad8b.jpg",
-      "published": "Thu, 03 Dec 2026 15:30:34 GMT",
+      "id": "ac55f5b04cf1e1dd",
+      "source": "BBC Health",
+      "headline": "What you eat could be making your hangovers worse - four meal swaps to try instead",
+      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60da/live/e632b0b0-efca-11f1-a094-5fdc692f3e33.jpg",
+      "published": "Fri, 04 Dec 2026 14:15:13 GMT",
       "sections": [
-        "ai-tech"
+        "wellbeing"
       ],
       "report_dates": [
         "2026-12-04"
@@ -100,14 +100,14 @@
       "appearances": 1
     },
     {
-      "id": "ac55f5b04cf1e1dd",
+      "id": "79f87e0a1cac20d3",
       "source": "BBC Health",
-      "headline": "What you eat could be making your hangovers worse - four meal swaps to try instead",
-      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
-      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60da/live/e632b0b0-efca-11f1-a094-5fdc692f3e33.jpg",
-      "published": "Fri, 04 Dec 2026 14:15:13 GMT",
+      "headline": "Welsh gender service review finds five patients unsuitable for surgery, with 21 to go ahead",
+      "summary": "A total of 59 surgeries were cancelled this year when NHS officials paused referrals.",
+      "url": "https://www.bbc.co.uk/news/articles/cq62pvplynedo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cq62pvplynedo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33d8/live/b5a7a1f0-f009-11f1-a094-5fdc692f3e33.jpg",
+      "published": "Fri, 04 Dec 2026 19:24:07 GMT",
       "sections": [
         "wellbeing"
       ],
@@ -157,16 +157,16 @@
       "appearances": 1
     },
     {
-      "id": "a2865cdc8ca18341",
-      "source": "Animals",
-      "headline": "Victoria Authorities Seize Wombat During Wildlife Shelter Raid - www.suaralandak.co.id",
-      "summary": "Victoria Authorities Seize Wombat During Wildlife Shelter Raid www.suaralandak.co.id",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaeG9OVVVPc1htaXA3aUs5UUhCMlloSGlSMWV3WmFGZERMZFVyZVFLMDNDb0JZQzFCal94YlpWQkhQOUFIZFBZb25BQXIzYkw0aGZHd1hQLUdMcnJZUG9KeWlVc3o1TldnVkhORWJn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaeG9OVVVPc1htaXA3aUs5UUhCMlloSGlSMWV3WmFGZERMZFVyZVFLMDNDb0JZQzFCal94YlpWQkhQOUFIZFBZb25BQXIzYkw0aGZHd1hQLUdMcnJZUG9KeWlVc3o1TldnVkhORWJn",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 04:02:41 GMT",
+      "id": "c0dcd4ffc0295a51",
+      "source": "BBC US & Canada",
+      "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+      "published": "Fri, 04 Dec 2026 19:36:32 GMT",
       "sections": [
-        "animals"
+        "must-know"
       ],
       "report_dates": [
         "2026-12-04"
@@ -184,6 +184,25 @@
       "canonical_url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
       "published": "Thu, 03 Dec 2026 19:50:34 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
+      "id": "9af6e784072c1b9a",
+      "source": "AI News",
+      "headline": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upgrade their foundational security systems in…",
+      "summary": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upgrade their foundational security systems in response to the accelerating capabilities of A.I. Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR1pNOUNDZy1HcUhsWmNsWHZFdjJJNW9ZS2cxRzFzTlJqVkR5dzhSVHlaUVRIa1NRc1lqa1BXX05vUmtFSVBQVGJaeVFvZVVBOXVnNXVqSE8tU0xnUlhUZzAwdUZoamFxWWdFNFcybzhGSWtoa0RiSGVnUlBvaWViR1Z0U0ZaU0tZMVA3NS1XQXQ0dzFYM2FoVTMtVzhDRXhtYllabzQ1OThCTDVoVElSNE9teGJvc2hzVVNlSjhsdDVEdXdzX195aVRNcVFwblhUeVpWaQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR1pNOUNDZy1HcUhsWmNsWHZFdjJJNW9ZS2cxRzFzTlJqVkR5dzhSVHlaUVRIa1NRc1lqa1BXX05vUmtFSVBQVGJaeVFvZVVBOXVnNXVqSE8tU0xnUlhUZzAwdUZoamFxWWdFNFcybzhGSWtoa0RiSGVnUlBvaWViR1Z0U0ZaU0tZMVA3NS1XQXQ0dzFYM2FoVTMtVzhDRXhtYllabzQ1OThCTDVoVElSNE9teGJvc2hzVVNlSjhsdDVEdXdzX195aVRNcVFwblhUeVpWaQ",
+      "image": "",
+      "published": "Thu, 03 Dec 2026 19:01:23 GMT",
       "sections": [
         "ai-tech"
       ],
@@ -214,6 +233,25 @@
       "appearances": 1
     },
     {
+      "id": "4e02ed2490cfa889",
+      "source": "The Verge",
+      "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "canonical_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "image": "",
+      "published": "2026-12-04T13:45:03-05:00",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
       "id": "796e04829e50daf4",
       "source": "BBC World",
       "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
@@ -221,7 +259,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "published": "Fri, 04 Dec 2026 16:09:39 GMT",
+      "published": "Fri, 04 Dec 2026 18:24:10 GMT",
       "sections": [
         "must-know"
       ],
@@ -233,16 +271,16 @@
       "appearances": 1
     },
     {
-      "id": "8427f991981ac806",
-      "source": "NPR",
-      "headline": "They left Iraq for a better life. They died on the front lines of Russia's war",
-      "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-      "canonical_url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 05:00:00 -0500",
+      "id": "44e3b95d0340a48e",
+      "source": "Smithsonian",
+      "headline": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
+      "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A.",
+      "url": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/M_WLIq1XDVgt8dtM0dpza1CZ-AA=/420x240/filters:focal(2640x1986:2641x1987)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ce/6c/ce6cc03c-543c-412f-97d1-0bacbaf58fa1/wildlife-crossing.jpg",
+      "published": "Fri, 04 Dec 2026 18:58:41 +0000",
       "sections": [
-        "must-know"
+        "animals"
       ],
       "report_dates": [
         "2026-12-04"
@@ -309,25 +347,6 @@
       "appearances": 1
     },
     {
-      "id": "0517d9715681359e",
-      "source": "Variety",
-      "headline": "Shawn Levy on Breaking ‘Star Wars’ ‘Rules’ With ‘Starfighter’ and How Ryan Gosling’s On-Set Improv Shaped His ‘Audacious’ Character",
-      "summary": "Shawn Levy has been spending a lot of time online since the first teaser for “Star Wars: Starfighter” dropped, poring over fan theories and reaction videos to his upcoming Ryan Gosling-led entry in the franchise. “The internet is super fucking smart, and I love it, actually,” Levy told Variety on Thursday night at the American",
-      "url": "https://variety.com/2026/film/news/shawn-levy-ryan-gosling-improvisation-star-wars-starfighter-1236965848/",
-      "canonical_url": "https://variety.com/2026/film/news/shawn-levy-ryan-gosling-improvisation-star-wars-starfighter-1236965848",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308168146.jpg",
-      "published": "Fri, 04 Dec 2026 17:37:41 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
       "id": "3f6a07f552fc6b0d",
       "source": "NPR",
       "headline": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
@@ -357,6 +376,25 @@
       "published": "Fri, 04 Dec 2026 06:42:37 -0500",
       "sections": [
         "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
+      "id": "60441d86ee324e2a",
+      "source": "Madison365",
+      "headline": "Savion Castro seeks re-election to Madison School Board - Madison365",
+      "summary": "Savion Castro seeks re-election to Madison School Board Madison365",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWmh6MTFCVGNaNVVpbTJnR2NlbUhucHo1eEhuMnc4Q1RUNWJ6S0p0OWJCR3djY21rVzd4LXl2TVR1MGx5bjN1b0toZVRnb2lLNDNiZE4xdm5BZWV4aHhVdjVmdDJhWU1BNVRnNVNhTmlEUXBwSC1EVmQtT2RjMS1hUVMwQzVFQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWmh6MTFCVGNaNVVpbTJnR2NlbUhucHo1eEhuMnc4Q1RUNWJ6S0p0OWJCR3djY21rVzd4LXl2TVR1MGx5bjN1b0toZVRnb2lLNDNiZE4xdm5BZWV4aHhVdjVmdDJhWU1BNVRnNVNhTmlEUXBwSC1EVmQtT2RjMS1hUVMwQzVFQQ",
+      "image": "",
+      "published": "Fri, 04 Dec 2026 11:55:51 GMT",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-04"
@@ -461,25 +499,6 @@
       "appearances": 1
     },
     {
-      "id": "1505ea893805d843",
-      "source": "Good News Network",
-      "headline": "Quick-Thinking Teen Rallies Family to Push 5,000-Pound SUV off Their Neighbor’s Chest (WATCH)",
-      "summary": "With the weight of a Chevy Tahoe pinned on his chest, Jake Williams knew there was no point in trying to scream for help—he couldn’t breathe for starters. The Ohioan was working on the SUV at his home in Montgomery Co. when he accidently put it in neutral while tinkering with the fuel lines. First",
-      "url": "https://www.goodnewsnetwork.org/quick-thinking-teen-rallies-family-to-push-5000-pound-suv-off-their-neighbors-chest-watch/",
-      "canonical_url": "https://www.goodnewsnetwork.org/quick-thinking-teen-rallies-family-to-push-5000-pound-suv-off-their-neighbors-chest-watch",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 14:00:48 +0000",
-      "sections": [
-        "wonderful"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
       "id": "00be549ea105d3ee",
       "source": "Reuters",
       "headline": "PODCAST: Senators rebuke Huang, AI encryption warning and Catholic Church criticism - Reuters",
@@ -490,25 +509,6 @@
       "published": "Fri, 04 Dec 2026 13:48:48 GMT",
       "sections": [
         "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
-      "id": "a32255e85d98e726",
-      "source": "Reuters",
-      "headline": "PODCAST: Bitcoin's OpenAI problem - Reuters",
-      "summary": "PODCAST: Bitcoin's OpenAI problem Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1BWaDZTUHdPRHh1UnI3cXBQa1NMTmJ3dTJ4SElaMWU2QW4yMXZHdG9JODl0YlQycW9SdGdVcm91ZzZ4dTZxVmFXU1Jldk5lc0o4RjFsaUFuX1RncHdtZHA1d1lOWVJOeXlRdWdyTTJVaTFLcnp3dFA5alpaUWZKWVczcEtQRERCMXdXOXRael9aUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1BWaDZTUHdPRHh1UnI3cXBQa1NMTmJ3dTJ4SElaMWU2QW4yMXZHdG9JODl0YlQycW9SdGdVcm91ZzZ4dTZxVmFXU1Jldk5lc0o4RjFsaUFuX1RncHdtZHA1d1lOWVJOeXlRdWdyTTJVaTFLcnp3dFA5alpaUWZKWVczcEtQRERCMXdXOXRael9aUQ",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 11:10:49 GMT",
-      "sections": [
-        "quick-scan"
       ],
       "report_dates": [
         "2026-12-04"
@@ -537,44 +537,6 @@
       "appearances": 1
     },
     {
-      "id": "477b4b99779f1bd6",
-      "source": "Marketing Ops",
-      "headline": "Perfusion Bioreactors Market Forecast (2026–2036) - Future Market Insights",
-      "summary": "Perfusion Bioreactors Market Forecast (2026–2036) Future Market Insights",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14clluVHNVMjlwYk5NS0FXRjdWVGFfTXc2NjJ1VW52T2NrRlJxU2VjWG42Zy1NSWN6U1EtS3BILUFNZWxfQjMwbUJ3cjJsTGdQUDNqaEFhLW5RSkhNcGhTZlJKbnFDV09sQno0bTNjZEM5aW55V00yME5QMnRBQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14clluVHNVMjlwYk5NS0FXRjdWVGFfTXc2NjJ1VW52T2NrRlJxU2VjWG42Zy1NSWN6U1EtS3BILUFNZWxfQjMwbUJ3cjJsTGdQUDNqaEFhLW5RSkhNcGhTZlJKbnFDV09sQno0bTNjZEM5aW55V00yME5QMnRBQQ",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 13:10:30 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
-      "id": "87b065e578d11eb1",
-      "source": "NIH News",
-      "headline": "Patient-derived cancer models mirror drug response rates in human clinical trials - National Institutes of Health (NIH) | (.gov)",
-      "summary": "Patient-derived cancer models mirror drug response rates in human clinical trials National Institutes of Health (NIH) | (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTdyRnBmUW9Jcm0xNzJVQ0Q3NERPcndNeWtyeGgwd2I1ZUNWdUdIeDhpY0l6RG5GLVJOakhqRnQzcUFKMUh4cEY2d1hzZkRZNWR4YjN0b0Jrb3g3QzcyWF9ScVU5OFlQR3kzaUdhRFIwWkZmWWVCRXBMUHAxWE8zVXREZ1FXejhtQWpQSFBOSUluRE5aZmFyNEsyd1RXRklMeUZVQ19TZnpqcmJkWkw3TWVBVVRKVmQ3MzlnV3ZZZVU3QQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTdyRnBmUW9Jcm0xNzJVQ0Q3NERPcndNeWtyeGgwd2I1ZUNWdUdIeDhpY0l6RG5GLVJOakhqRnQzcUFKMUh4cEY2d1hzZkRZNWR4YjN0b0Jrb3g3QzcyWF9ScVU5OFlQR3kzaUdhRFIwWkZmWWVCRXBMUHAxWE8zVXREZ1FXejhtQWpQSFBOSUluRE5aZmFyNEsyd1RXRklMeUZVQ19TZnpqcmJkWkw3TWVBVVRKVmQ3MzlnV3ZZZVU3QQ",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 13:40:50 GMT",
-      "sections": [
-        "wellbeing"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
       "id": "ccc5a56007d8a0a8",
       "source": "BBC World",
       "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
@@ -582,28 +544,9 @@
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-      "published": "Fri, 04 Dec 2026 17:01:21 GMT",
+      "published": "Fri, 04 Dec 2026 18:33:59 GMT",
       "sections": [
         "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
-      "id": "ee37609bbf80a23e",
-      "source": "BBC Health",
-      "headline": "Nurses on action short of strike - but what does that mean?",
-      "summary": "Nurses in Northern Ireland have begun continuous action short of strike, including working to rule, as part of a dispute about pay.",
-      "url": "https://www.bbc.co.uk/news/videos/ckgj3w8qy819o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/videos/ckgj3w8qy819o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bf7/live/24b77cb0-ef46-11f1-99b6-a35a62fa4264.jpg",
-      "published": "Thu, 03 Dec 2026 17:15:29 GMT",
-      "sections": [
-        "quick-scan"
       ],
       "report_dates": [
         "2026-12-04"
@@ -632,26 +575,6 @@
       "appearances": 1
     },
     {
-      "id": "77f3e26930e07a67",
-      "source": "Reuters",
-      "headline": "New surveillance footage shows ICE confrontation in NYC street before shooting - ABC News - Breaking News, Latest News and Videos",
-      "summary": "New surveillance footage shows ICE confrontation in NYC street before shooting ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObnpDR3hvNzBoNTR3TmFpUGF6eEdrX1d2aVc2SWtTeFJoVk9aSGpuVF9zSnpuZGZIQXhFRHdYRVhiOXVWVEhYbHRlejFGdUxEeTktYy03cWphTUVTWDBHRWFhV2VkbHlLUWtrYkZhMlN4Y2tReUJoNUpZZFplS2JFTUZ5Z0phaHpQOG90RUF6NS1iMFRNT1RkSTN30gGfAUFVX3lxTE9PQXo1TVNGOGNTeVhvYlFva29pLXhBbUVEd3E1RWRLWlNnc3lsdmtKQTVmWkhwZmNrZnZNekFTOFdoR1E3SWcwZUN5NWRUU0pCS3ZBLUowSEpfaGQ4eW9lUFlKNm1QdHljamVEVDRyRDE4Nmc3Rkp3YkVzUS1fT21LcnQzTzE4QWd5blVnSlk3dHEzN1ljOWc2OVVxeXdjbw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObnpDR3hvNzBoNTR3TmFpUGF6eEdrX1d2aVc2SWtTeFJoVk9aSGpuVF9zSnpuZGZIQXhFRHdYRVhiOXVWVEhYbHRlejFGdUxEeTktYy03cWphTUVTWDBHRWFhV2VkbHlLUWtrYkZhMlN4Y2tReUJoNUpZZFplS2JFTUZ5Z0phaHpQOG90RUF6NS1iMFRNT1RkSTN30gGfAUFVX3lxTE9PQXo1TVNGOGNTeVhvYlFva29pLXhBbUVEd3E1RWRLWlNnc3lsdmtKQTVmWkhwZmNrZnZNekFTOFdoR1E3SWcwZUN5NWRUU0pCS3ZBLUowSEpfaGQ4eW9lUFlKNm1QdHljamVEVDRyRDE4Nmc3Rkp3YkVzUS1fT21LcnQzTzE4QWd5blVnSlk3dHEzN1ljOWc2OVVxeXdjbw",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 10:48:20 GMT",
-      "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-04",
-        "2026-11-29"
-      ],
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-04",
-      "appearances": 2
-    },
-    {
       "id": "ef00f29318276ed9",
       "source": "Associated Press",
       "headline": "Michigan names Derek Kerr interim AD to evaluate Kyle Whittingham, ends Warde Manuel era at school - Bay News 9",
@@ -662,6 +585,25 @@
       "published": "Fri, 04 Dec 2026 15:00:00 GMT",
       "sections": [
         "must-know"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
+      "id": "20bd67aa9a87fe81",
+      "source": "Variety",
+      "headline": "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
+      "summary": "In a competitive situation, Netflix has won the rights to develop a series based on the upcoming Catriona Stewart novel “Smokeshow” with Meghann Fahy attached to star. The project was first reported to be going out to the market back in September when it landed at SK Global. The novel on which it is based",
+      "url": "https://variety.com/2026/tv/news/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1236965972/",
+      "canonical_url": "https://variety.com/2026/tv/news/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1236965972",
+      "image": "https://variety.com/wp-content/uploads/2026/12/meghann-fahy.png",
+      "published": "Fri, 04 Dec 2026 19:27:45 +0000",
+      "sections": [
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-04"
@@ -690,26 +632,6 @@
       "appearances": 1
     },
     {
-      "id": "b676cd09888fc9c1",
-      "source": "Klaviyo",
-      "headline": "Make every message count: 12 Black Friday Cyber Monday email examples for 2026 - Klaviyo",
-      "summary": "Make every message count: 12 Black Friday Cyber Monday email examples for 2026 Klaviyo",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQi1sYk5yTUYwaFlpeEVlZkNFV0h3b1QtbU45ajRJMXI0Qk1XTXNHeWhoRC1jODdHeEw0SUotNm13QzJfdmk3S2p4eFNsTFQ4ZkJ6VEZRcVhxT1lKVTR5N0tDRmRZa1BnbkE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQi1sYk5yTUYwaFlpeEVlZkNFV0h3b1QtbU45ajRJMXI0Qk1XTXNHeWhoRC1jODdHeEw0SUotNm13QzJfdmk3S2p4eFNsTFQ4ZkJ6VEZRcVhxT1lKVTR5N0tDRmRZa1BnbkE",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 11:50:46 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-04",
-        "2026-11-07"
-      ],
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-12-04",
-      "appearances": 2
-    },
-    {
       "id": "d3085fab56366529",
       "source": "Wisconsin Public Radio",
       "headline": "Madison parents say new high school grading system could jeopardize students’ futures",
@@ -729,16 +651,16 @@
       "appearances": 1
     },
     {
-      "id": "85d5944f04a107a6",
-      "source": "Variety",
-      "headline": "John Turturro to Be Honored at Palm Springs International Film Awards (EXCLUSIVE)",
-      "summary": "The Palm Springs International Film Awards will honor John Turturro with the career achievement award, celebrating his career that spans more than four decades. Most recently starring in “The Only Living Pickpocket in New York,” Turturro’s film credits also include “Barton Fink,” “Do the Right Thing,” “The Batman,” “The Big Lebowski” and “Quiz Show,” the",
-      "url": "https://variety.com/2026/film/news/john-turturro-honored-palm-springs-film-awards-1236965128/",
-      "canonical_url": "https://variety.com/2026/film/news/john-turturro-honored-palm-springs-film-awards-1236965128",
-      "image": "https://variety.com/wp-content/uploads/2026/12/John_Turturro_Credit-Taylor-Jewell.jpg",
-      "published": "Fri, 04 Dec 2026 18:00:00 +0000",
+      "id": "dddabba3d5230737",
+      "source": "NPR",
+      "headline": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+      "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+      "canonical_url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+      "image": "",
+      "published": "Fri, 04 Dec 2026 14:33:51 -0500",
       "sections": [
-        "entertainment"
+        "must-know"
       ],
       "report_dates": [
         "2026-12-04"
@@ -787,7 +709,7 @@
     },
     {
       "id": "2b656b95912b6836",
-      "source": "BBC Health",
+      "source": "BBC Entertainment",
       "headline": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
       "summary": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
       "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
@@ -945,28 +867,9 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmR1JGM3JNOTB6amNZVEUyWGRxTEdzcVdZZzV0MHVTTjdEbFBzRzVUZUhleVJMOWNyU3dFOWhmS3JxYkhFWE5oaFRSVEViVGJRNDBHOVZuT0FWV1ZVeTdoNHRNM2p4RFlvc3J2aVZaMjdGeElPcnc?oc=5",
       "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmR1JGM3JNOTB6amNZVEUyWGRxTEdzcVdZZzV0MHVTTjdEbFBzRzVUZUhleVJMOWNyU3dFOWhmS3JxYkhFWE5oaFRSVEViVGJRNDBHOVZuT0FWV1ZVeTdoNHRNM2p4RFlvc3J2aVZaMjdGeElPcnc",
       "image": "",
-      "published": "Fri, 04 Dec 2026 16:01:59 GMT",
+      "published": "Fri, 04 Dec 2026 13:00:00 GMT",
       "sections": [
         "local"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
-      "id": "2b7dae36ed5d4dcf",
-      "source": "Animals",
-      "headline": "GIANT CLOUD RAT, FOUND A Northern Luzon giant cloud rat was turned over to DENR-CAR by a resident from Twin Peaks, Tuba, Benguet. The animal was found along Kennon Road and brought to a…",
-      "summary": "GIANT CLOUD RAT, FOUND A Northern Luzon giant cloud rat was turned over to DENR-CAR by a resident from Twin Peaks, Tuba, Benguet. The animal was found along Kennon Road and brought to a nearby parish compound before being taken in by the resident. (📸: DENR Cordillera Administrative Region/Facebook) Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeFpCcnZCN1BhaGM5Mk9DTm5wNGp0THlXcU1XcWZUZHFJdm5IakFGTHJ5NFdDYUNiVE5Wank5T2swZEVsM05kRUNLTlZ3S0lGTHZjUGEzRmZKZi1aMEpTWnVTYnlfQ0NLQVJ5YXNKakFXVGN4SGk5V1lLdjdZQUhTZjJNMVhGeUV0eGQ1aEZ2OE5nb2lpbFJRVlVvWHhRXzlVWWlHSEtDNE5rUk9YZEV5Wkt2VHN4NmZPeGg1b2J5RHZidFFnTVFtREE1eFV1OXFYY2w3alpnRQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeFpCcnZCN1BhaGM5Mk9DTm5wNGp0THlXcU1XcWZUZHFJdm5IakFGTHJ5NFdDYUNiVE5Wank5T2swZEVsM05kRUNLTlZ3S0lGTHZjUGEzRmZKZi1aMEpTWnVTYnlfQ0NLQVJ5YXNKakFXVGN4SGk5V1lLdjdZQUhTZjJNMVhGeUV0eGQ1aEZ2OE5nb2lpbFJRVlVvWHhRXzlVWWlHSEtDNE5rUk9YZEV5Wkt2VHN4NmZPeGg1b2J5RHZidFFnTVFtREE1eFV1OXFYY2w3alpnRQ",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 05:43:02 GMT",
-      "sections": [
-        "animals"
       ],
       "report_dates": [
         "2026-12-04"
@@ -995,25 +898,6 @@
       "appearances": 1
     },
     {
-      "id": "64d4f646ff5f3631",
-      "source": "B2B Marketing Ops",
-      "headline": "Future sells B2B division and Meta to launch new social app in 2027: Latest industry moves - Performance Marketing World",
-      "summary": "Future sells B2B division and Meta to launch new social app in 2027: Latest industry moves Performance Marketing World",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzk5aTVSazVUbWkxa1kwTXZqZ1pmSUtwR0tYb0dmZkpkdGdkeUNqNkM5b0o1ZHRxR1FrNnBkYzlDN1U3T3VQcHZNVkdvRzRER1VYaVFQeVdnYmpKbm93RlJjaEZqUVg0SXNIZU5VZDFRM1VBUEhUQ0tsbW1ZNFZLMmVJRVdJa0ZZcmVORGthaG01cDZKaUVHWjJXLUZ4bm5icjNJMHVDLUJCOUtsRE42V0F4d2w3eVJGOWVaRDZZei0zYXlheExlU05raDJkT0x4SC1F?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzk5aTVSazVUbWkxa1kwTXZqZ1pmSUtwR0tYb0dmZkpkdGdkeUNqNkM5b0o1ZHRxR1FrNnBkYzlDN1U3T3VQcHZNVkdvRzRER1VYaVFQeVdnYmpKbm93RlJjaEZqUVg0SXNIZU5VZDFRM1VBUEhUQ0tsbW1ZNFZLMmVJRVdJa0ZZcmVORGthaG01cDZKaUVHWjJXLUZ4bm5icjNJMHVDLUJCOUtsRE42V0F4d2w3eVJGOWVaRDZZei0zYXlheExlU05raDJkT0x4SC1F",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 10:04:27 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
       "id": "69f58de5ada5629a",
       "source": "NPR",
       "headline": "Frozen bits of bats could harbor hints about the next spillover virus",
@@ -1033,6 +917,25 @@
       "appearances": 1
     },
     {
+      "id": "aa1731c194fcaa61",
+      "source": "Smithsonian",
+      "headline": "Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats",
+      "summary": "A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today",
+      "url": "https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/m7dz36rn6GMCni0hzGK6ZkoFunE=/420x240/filters:focal(540x391:541x392)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/24/03/2403bfe4-d24c-43cc-b9f8-d52920f3181f/froggy-crime-14087070-mary-evans-picture-library.jpg",
+      "published": "Fri, 04 Dec 2026 18:25:52 +0000",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
       "id": "ba199b5380689e7a",
       "source": "BBC World",
       "headline": "Five killed in explosion at Russian nuclear centre, officials say",
@@ -1040,7 +943,45 @@
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
-      "published": "Fri, 04 Dec 2026 15:41:38 GMT",
+      "published": "Fri, 04 Dec 2026 18:19:52 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
+      "id": "b751a32f36866cd6",
+      "source": "Madison Local",
+      "headline": "Fan favorite Ryan Carmichael leaves Forward Madison for club-record transfer fee - Channel 3000",
+      "summary": "Fan favorite Ryan Carmichael leaves Forward Madison for club-record transfer fee Channel 3000",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMHZuUjlaUEZFc2Qwc0ppZmVJZ1NMRGlvaldqRXJJcDk3akJRNGQ5NDdvWDV2U0xWdVc1bEpFa3c5RUUwY3V0V25wN19EODZZcmE5NzNxc2FUaXJqQXphZ09jQVFiUUFmTDU2VTB0NmlaQjZuM2VBSDdsblpJZ2o1LWd2N01HeFFhdk8zekNwd1ByQ3ZRaTBEQnpVVVRMSmVxaHppWGdxdzdMWDFPV0k5aXdtZ3hqNlNVNmxDTHFqa2V2T1MzQ0ZtcXNteTNQZEJTV1pTTDFjQ3VZRnhXWjg1aXJZckJWRmlvVlR5cjJQNm1yM0ZuTDFtNUFWci1nTHVwV05HbENB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMHZuUjlaUEZFc2Qwc0ppZmVJZ1NMRGlvaldqRXJJcDk3akJRNGQ5NDdvWDV2U0xWdVc1bEpFa3c5RUUwY3V0V25wN19EODZZcmE5NzNxc2FUaXJqQXphZ09jQVFiUUFmTDU2VTB0NmlaQjZuM2VBSDdsblpJZ2o1LWd2N01HeFFhdk8zekNwd1ByQ3ZRaTBEQnpVVVRMSmVxaHppWGdxdzdMWDFPV0k5aXdtZ3hqNlNVNmxDTHFqa2V2T1MzQ0ZtcXNteTNQZEJTV1pTTDFjQ3VZRnhXWjg1aXJZckJWRmlvVlR5cjJQNm1yM0ZuTDFtNUFWci1nTHVwV05HbENB",
+      "image": "",
+      "published": "Fri, 04 Dec 2026 18:08:00 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
+      "id": "0eaa37481e549f9d",
+      "source": "BBC US & Canada",
+      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months in prison.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Fri, 04 Dec 2026 19:07:37 GMT",
       "sections": [
         "must-know"
       ],
@@ -1061,7 +1002,26 @@
       "image": "",
       "published": "Thu, 03 Dec 2026 21:17:00 GMT",
       "sections": [
-        "animals"
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
+      "id": "daf129180c97a4d3",
+      "source": "Salesforce Marketing",
+      "headline": "Don't Vibe Code Your CRM — Vibe Code With It - Salesforce",
+      "summary": "Don't Vibe Code Your CRM — Vibe Code With It Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44OXBmZC1Mdy1faXEwc2Zma2IzSzVVa2M2LW1obXFpMTU0NFB5ZjB6OU9kQ2w5cF84djBGTU5iZUVjN0Vod1JDX0dYdnVmX09XTmRtVm9Fd0o5ZGlsdGgxU29zR1dXZUpKVS13MXN6ZzROUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44OXBmZC1Mdy1faXEwc2Zma2IzSzVVa2M2LW1obXFpMTU0NFB5ZjB6OU9kQ2w5cF84djBGTU5iZUVjN0Vod1JDX0dYdnVmX09XTmRtVm9Fd0o5ZGlsdGgxU29zR1dXZUpKVS13MXN6ZzROUQ",
+      "image": "",
+      "published": "Fri, 04 Dec 2026 16:37:27 GMT",
+      "sections": [
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-04"
@@ -1090,6 +1050,25 @@
       "appearances": 1
     },
     {
+      "id": "a882ac90801b613b",
+      "source": "BBC Entertainment",
+      "headline": "Designer Sir Paul Smith pledges estate to foundation",
+      "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+      "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg",
+      "published": "Fri, 04 Dec 2026 12:37:44 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
       "id": "1008421909cc4a83",
       "source": "HubSpot Marketing",
       "headline": "CRM with email automation for movers, explained",
@@ -1109,51 +1088,13 @@
       "appearances": 1
     },
     {
-      "id": "45d6bfa89b176247",
-      "source": "Variety",
-      "headline": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
-      "summary": "The critics are weighing in. Christopher Nolan’s “The Odyssey” leads the film nominations for the 32nd Critics Choice Awards with 19, the most for any movie in the group’s history. It breaks the record of 18 set by “Barbie” three years ago. “Dune: Part Three” and “La Bola Negra” follow with 11 each, and “Project",
-      "url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
-      "canonical_url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818",
-      "image": "https://variety.com/wp-content/uploads/2026/07/MCDODYS_UV011.jpg",
-      "published": "Fri, 04 Dec 2026 16:55:24 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
-      "id": "03bb9f1662bbe68b",
-      "source": "Good News Network",
-      "headline": "Cincinnati Urban Orchards Are Producing Thousands of Pounds of Free Fruit for Residents",
-      "summary": "More than 40 small orchards have sprung up around Cincinnati over the past 9 years, producing 10,000 pounds of free fruit annually out of ordinary public spaces and vacant lots. Planted and maintained by volunteers with the Common Orchard Project, the sites grow everything from the more familiar apples, peaches, and pears, to less familiar",
-      "url": "https://www.goodnewsnetwork.org/cincinnati-urban-orchards-are-producing-thousands-of-pounds-of-free-fruit-for-residents/",
-      "canonical_url": "https://www.goodnewsnetwork.org/cincinnati-urban-orchards-are-producing-thousands-of-pounds-of-free-fruit-for-residents",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 12:30:17 +0000",
-      "sections": [
-        "wonderful"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
       "id": "8c1a660bbd73ddce",
       "source": "BBC Entertainment",
       "headline": "Celine Dion announces first UK concerts in eight years",
       "summary": "The Canadian superstar recently made an acclaimed comeback after health problems.",
       "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af2e/live/e3578b20-eff4-11f1-94e8-f5fc2bd6120d.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85e6/live/d06bde40-f00c-11f1-99a1-253766e7ad8b.jpg",
       "published": "Fri, 04 Dec 2026 12:01:14 GMT",
       "sections": [
         "wellbeing"
@@ -1166,16 +1107,35 @@
       "appearances": 1
     },
     {
-      "id": "88b65cf82ef5c482",
-      "source": "Reuters",
-      "headline": "Breaking News - The New Republic",
-      "summary": "Breaking News The New Republic",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xbTZfVUxGSkREWEpuaFFIcXIyaHhqM1FGRkllWk1fTmJOWTd0RjVNUzFEcGJ0QjlaR1hYVXg5V2hIQWY3YllJNXI0N0gtUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xbTZfVUxGSkREWEpuaFFIcXIyaHhqM1FGRkllWk1fTmJOWTd0RjVNUzFEcGJ0QjlaR1hYVXg5V2hIQWY3YllJNXI0N0gtUQ",
+      "id": "8ce8c88b99bbe212",
+      "source": "Audubon",
+      "headline": "Celebrating the Stewards of Audubon Certified Bird-Friendly Land in California - National Audubon Society",
+      "summary": "Celebrating the Stewards of Audubon Certified Bird-Friendly Land in California National Audubon Society",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGd4bFdJdmxaa0hPb0F0NS1seDZvTjlCb0hSMk4xYWg4ZXBQTDE2WnpKekxDcFl6RkxmMmdIYy1HNG8ySU5zT1cwZEhPOHV1M2tfYXpBVzlRTV83N1hqclJqTEVISkc2NE1XZVBSVGFQZ3llTm8xUWVuNmw2TnFqX29DU0VaNThXeDdwMnRaeDdWMWlMMWRUNWpJSXFXWUhTZ2RWOU83U1RLaTI1VzVpdQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGd4bFdJdmxaa0hPb0F0NS1seDZvTjlCb0hSMk4xYWg4ZXBQTDE2WnpKekxDcFl6RkxmMmdIYy1HNG8ySU5zT1cwZEhPOHV1M2tfYXpBVzlRTV83N1hqclJqTEVISkc2NE1XZVBSVGFQZ3llTm8xUWVuNmw2TnFqX29DU0VaNThXeDdwMnRaeDdWMWlMMWRUNWpJSXFXWUhTZ2RWOU83U1RLaTI1VzVpdQ",
       "image": "",
-      "published": "Fri, 04 Dec 2026 15:01:04 GMT",
+      "published": "Fri, 04 Dec 2026 16:36:28 GMT",
       "sections": [
-        "must-know"
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
+      "id": "e29b8203db3cc358",
+      "source": "Isthmus",
+      "headline": "Behind the Isthmus cover — December 2026 - Isthmus | Madison, Wisconsin",
+      "summary": "Behind the Isthmus cover — December 2026 Isthmus | Madison, Wisconsin",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1JXaGcxYnRCd25hQ1Qwak1qVVdPbnZsa0tuM2YtZllzV1JoazhJSlUxM3pxQUhIeWVib0dKZHN6ZUhpOFM3UHlHNEo0SmphR0xaQzhnaFlsVkZrRmhGNHA0cGRJQWZscEpkVHNJWGNMWDVIODhJREt2eUswdlYycDVxbmxQbmxVMVhVY01B?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1JXaGcxYnRCd25hQ1Qwak1qVVdPbnZsa0tuM2YtZllzV1JoazhJSlUxM3pxQUhIeWVib0dKZHN6ZUhpOFM3UHlHNEo0SmphR0xaQzhnaFlsVkZrRmhGNHA0cGRJQWZscEpkVHNJWGNMWDVIODhJREt2eUswdlYycDVxbmxQbmxVMVhVY01B",
+      "image": "",
+      "published": "Fri, 04 Dec 2026 19:00:00 GMT",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-04"
@@ -1204,6 +1164,25 @@
       "appearances": 1
     },
     {
+      "id": "478c115699253552",
+      "source": "Audubon",
+      "headline": "Bates Creek Cattle Company Joins Audubon Conservation Ranching, Continuing a Legacy of Stewardship for Rangelands and Grassland Birds - National Audubon Society",
+      "summary": "Bates Creek Cattle Company Joins Audubon Conservation Ranching, Continuing a Legacy of Stewardship for Rangelands and Grassland Birds National Audubon Society",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTZYU05zdW9Tekl6aGVvSWJSZ0xzUWh5dUMxaUItLUdTb1F5ZDk2SG5xMjloX2tWNTh6SThDbVJUOWhtcXJGaDFCYXJkeTVhZm9KTlpua1U5WVExU0tTT25KOGZVRmNPTG5OY09FNFoxdlgzTVNOcEVpRWY4cGg3QWdzemVnc2ZnREFNRHU5bmM4Y3REUWlGaHlHci1NTTR6bU1BQjNiZWZFTmVBMHdqVG9JbnhJWHZjUlFVQw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTZYU05zdW9Tekl6aGVvSWJSZ0xzUWh5dUMxaUItLUdTb1F5ZDk2SG5xMjloX2tWNTh6SThDbVJUOWhtcXJGaDFCYXJkeTVhZm9KTlpua1U5WVExU0tTT25KOGZVRmNPTG5OY09FNFoxdlgzTVNOcEVpRWY4cGg3QWdzemVnc2ZnREFNRHU5bmM4Y3REUWlGaHlHci1NTTR6bU1BQjNiZWZFTmVBMHdqVG9JbnhJWHZjUlFVQw",
+      "image": "",
+      "published": "Fri, 04 Dec 2026 17:07:12 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
       "id": "562609c4e24acd01",
       "source": "UW-Madison Science",
       "headline": "Apply to present your work at the Data Science Research Bazaar by Jan. 11 - University of Wisconsin–Madison",
@@ -1213,84 +1192,45 @@
       "image": "",
       "published": "Fri, 04 Dec 2026 14:39:09 GMT",
       "sections": [
-        "local"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
-      "id": "d2d89bc8f43f1d89",
-      "source": "Good News Network",
-      "headline": "After Classroom’s Gingerbread Man Escapes, Dozens of Letters Arrive Showing Where He’s Been (LOOK)",
-      "summary": "There’s a holiday story you’ve got to ‘catch’ now before it gets buried in the news cycle. A Missouri kindergarten classroom is trying to keep up with their gingerbread man, who’s traveling the world as fast as he can—from Mets Stadium to the shores of Arctic Norway. Having baked a gingerbread man named Jerry in",
-      "url": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
-      "canonical_url": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 16:30:43 +0000",
-      "sections": [
-        "wonderful"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
-      "id": "66845a1291d75f0e",
-      "source": "Isthmus",
-      "headline": "A Christmas Carol: Live Radio Play - Isthmus | Madison, Wisconsin",
-      "summary": "A Christmas Carol: Live Radio Play Isthmus | Madison, Wisconsin",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFA2UXczWmF6UVhkUlJNdlkzUzdSd1I1OWFVSk9najBFbTQtQllnd2NZRUt1RWk1NUhxUmFDWFJqeFBBXzNOYWNTakIzZUctNEVSUGZ3QlJGb0o4UU5QZWdRNjdXbFJobGpCLU5GM05NZ0JVemhXR1MwNVhDZU1wRUo5X0lqbjBkc3lWZHRIcTUyb0tw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFA2UXczWmF6UVhkUlJNdlkzUzdSd1I1OWFVSk9najBFbTQtQllnd2NZRUt1RWk1NUhxUmFDWFJqeFBBXzNOYWNTakIzZUctNEVSUGZ3QlJGb0o4UU5QZWdRNjdXbFJobGpCLU5GM05NZ0JVemhXR1MwNVhDZU1wRUo5X0lqbjBkc3lWZHRIcTUyb0tw",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 02:04:47 GMT",
-      "sections": [
-        "local"
-      ],
-      "report_dates": [
-        "2026-12-04"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "appearances": 1
-    },
-    {
-      "id": "a5a21edbb7404fa5",
-      "source": "Good News Network",
-      "headline": "50,000 Newly Planted Cypress Trees Will Help Bring a Flood-Ravaged Texas River Back to Life",
-      "summary": "A major reforestation effort is underway along a Texas river devastated by catastrophic flooding, with volunteers painstakingly collecting 850,000 seeds from native trees to help grow a new forest of bald cypress. Ecologists are hoping that this new generation of iconic trees will grow a fresh start for local communities heavily impacted by the flooding.",
-      "url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
-      "canonical_url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life",
-      "image": "",
-      "published": "Wed, 02 Dec 2026 12:30:49 +0000",
-      "sections": [
         "quick-scan"
       ],
       "report_dates": [
-        "2026-12-04",
-        "2026-12-03"
+        "2026-12-04"
       ],
-      "first_seen": "2026-12-03",
+      "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "appearances": 2
+      "appearances": 1
     },
     {
-      "id": "c67a3c7af059ec97",
-      "source": "Animals",
-      "headline": "11 Pet Gifts Rescue Workers Say Families Regret Most by Spring - NewsBreak: Local News & Alerts",
-      "summary": "11 Pet Gifts Rescue Workers Say Families Regret Most by Spring NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVV9neXFkR1hzaWVycFhEdXpmaWs2ejFwb1F2YU5IalFaVm5jUVZmZnA3QVdUNEpGRU1ZTlFucDVfNkxSNFZOUnJnRll5NHZ3aDRHc0dDMm1rMkxFNC1wX0J3Y0U2NFB4RUNoUzIwTmlDVmt4RVNja3FZZ0JDT0RaOERNbzFDOWlBNmZaOTFrUFRhci1iR0Mwa2dsRU9fUE1zREI1OUxpQ2VfdFQxMlh0Tmx1VjZHamlRQ2pBLTdRX2FKbm1CYVhoQzl5eDI5Q1UzbTc0?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVV9neXFkR1hzaWVycFhEdXpmaWs2ejFwb1F2YU5IalFaVm5jUVZmZnA3QVdUNEpGRU1ZTlFucDVfNkxSNFZOUnJnRll5NHZ3aDRHc0dDMm1rMkxFNC1wX0J3Y0U2NFB4RUNoUzIwTmlDVmt4RVNja3FZZ0JDT0RaOERNbzFDOWlBNmZaOTFrUFRhci1iR0Mwa2dsRU9fUE1zREI1OUxpQ2VfdFQxMlh0Tmx1VjZHamlRQ2pBLTdRX2FKbm1CYVhoQzl5eDI5Q1UzbTc0",
+      "id": "33b70282036aa70b",
+      "source": "Salesforce",
+      "headline": "Agentic Marketing in Action: 4 Use Cases Driving Pipeline Today - Salesforce",
+      "summary": "Agentic Marketing in Action: 4 Use Cases Driving Pipeline Today Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0dQejBPN3FLU2tLbThzdWFtOVFMX3BBYWFmNV80SGJQME0xQjlEZzgtNjNiQWZSczhNZV90WFNQaEtqQUJwa2VZMzRJQmROLWNoR2R5ZHBWZ0xSRmE1Z3M1N3k3T2VwWHlfZm5VZ181Nk5jd3ZuWjMwdkFWU2Jva1B3YmRqQkU?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0dQejBPN3FLU2tLbThzdWFtOVFMX3BBYWFmNV80SGJQME0xQjlEZzgtNjNiQWZSczhNZV90WFNQaEtqQUJwa2VZMzRJQmROLWNoR2R5ZHBWZ0xSRmE1Z3M1N3k3T2VwWHlfZm5VZ181Nk5jd3ZuWjMwdkFWU2Jva1B3YmRqQkU",
       "image": "",
-      "published": "Fri, 04 Dec 2026 09:01:21 GMT",
+      "published": "Fri, 04 Dec 2026 17:11:33 GMT",
       "sections": [
-        "animals"
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "appearances": 1
+    },
+    {
+      "id": "7ca3810f1da88a9d",
+      "source": "BBC Entertainment",
+      "headline": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+      "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/841e/live/48028b60-efc8-11f1-99a1-253766e7ad8b.jpg",
+      "published": "Fri, 04 Dec 2026 11:44:26 GMT",
+      "sections": [
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-04"
@@ -2490,6 +2430,25 @@
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
       "sections": [
         "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-03"
+      ],
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "appearances": 1
+    },
+    {
+      "id": "a5a21edbb7404fa5",
+      "source": "Good News Network",
+      "headline": "50,000 Newly Planted Cypress Trees Will Help Bring a Flood-Ravaged Texas River Back to Life",
+      "summary": "A major reforestation effort is underway along a Texas river devastated by catastrophic flooding, with volunteers painstakingly collecting 850,000 seeds from native trees to help grow a new forest of bald cypress. Ecologists are hoping that this new generation of iconic trees will grow a fresh start for local communities heavily impacted by the flooding.",
+      "url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
+      "canonical_url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 12:30:49 +0000",
+      "sections": [
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-03"
@@ -6844,6 +6803,25 @@
       "published": "Sat, 28 Nov 2026 21:24:22 GMT",
       "sections": [
         "wellbeing"
+      ],
+      "report_dates": [
+        "2026-11-29"
+      ],
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "appearances": 1
+    },
+    {
+      "id": "77f3e26930e07a67",
+      "source": "Reuters",
+      "headline": "New surveillance footage shows ICE confrontation in NYC street before shooting - ABC News - Breaking News, Latest News and Videos",
+      "summary": "New surveillance footage shows ICE confrontation in NYC street before shooting ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObnpDR3hvNzBoNTR3TmFpUGF6eEdrX1d2aVc2SWtTeFJoVk9aSGpuVF9zSnpuZGZIQXhFRHdYRVhiOXVWVEhYbHRlejFGdUxEeTktYy03cWphTUVTWDBHRWFhV2VkbHlLUWtrYkZhMlN4Y2tReUJoNUpZZFplS2JFTUZ5Z0phaHpQOG90RUF6NS1iMFRNT1RkSTN30gGfAUFVX3lxTE9PQXo1TVNGOGNTeVhvYlFva29pLXhBbUVEd3E1RWRLWlNnc3lsdmtKQTVmWkhwZmNrZnZNekFTOFdoR1E3SWcwZUN5NWRUU0pCS3ZBLUowSEpfaGQ4eW9lUFlKNm1QdHljamVEVDRyRDE4Nmc3Rkp3YkVzUS1fT21LcnQzTzE4QWd5blVnSlk3dHEzN1ljOWc2OVVxeXdjbw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObnpDR3hvNzBoNTR3TmFpUGF6eEdrX1d2aVc2SWtTeFJoVk9aSGpuVF9zSnpuZGZIQXhFRHdYRVhiOXVWVEhYbHRlejFGdUxEeTktYy03cWphTUVTWDBHRWFhV2VkbHlLUWtrYkZhMlN4Y2tReUJoNUpZZFplS2JFTUZ5Z0phaHpQOG90RUF6NS1iMFRNT1RkSTN30gGfAUFVX3lxTE9PQXo1TVNGOGNTeVhvYlFva29pLXhBbUVEd3E1RWRLWlNnc3lsdmtKQTVmWkhwZmNrZnZNekFTOFdoR1E3SWcwZUN5NWRUU0pCS3ZBLUowSEpfaGQ4eW9lUFlKNm1QdHljamVEVDRyRDE4Nmc3Rkp3YkVzUS1fT21LcnQzTzE4QWd5blVnSlk3dHEzN1ljOWc2OVVxeXdjbw",
+      "image": "",
+      "published": "Sun, 29 Nov 2026 11:48:22 GMT",
+      "sections": [
+        "must-know"
       ],
       "report_dates": [
         "2026-11-29"
@@ -33153,6 +33131,25 @@
       "published": "Sat, 07 Nov 2026 10:44:38 GMT",
       "sections": [
         "entertainment"
+      ],
+      "report_dates": [
+        "2026-11-07"
+      ],
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-11-07",
+      "appearances": 1
+    },
+    {
+      "id": "b676cd09888fc9c1",
+      "source": "Klaviyo",
+      "headline": "Make every message count: 12 Black Friday Cyber Monday email examples for 2026 - Klaviyo",
+      "summary": "Make every message count: 12 Black Friday Cyber Monday email examples for 2026 Klaviyo",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQi1sYk5yTUYwaFlpeEVlZkNFV0h3b1QtbU45ajRJMXI0Qk1XTXNHeWhoRC1jODdHeEw0SUotNm13QzJfdmk3S2p4eFNsTFQ4ZkJ6VEZRcVhxT1lKVTR5N0tDRmRZa1BnbkE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQi1sYk5yTUYwaFlpeEVlZkNFV0h3b1QtbU45ajRJMXI0Qk1XTXNHeWhoRC1jODdHeEw0SUotNm13QzJfdmk3S2p4eFNsTFQ4ZkJ6VEZRcVhxT1lKVTR5N0tDRmRZa1BnbkE",
+      "image": "",
+      "published": "Sat, 07 Nov 2026 08:07:54 GMT",
+      "sections": [
+        "work-marketing"
       ],
       "report_dates": [
         "2026-11-07"
