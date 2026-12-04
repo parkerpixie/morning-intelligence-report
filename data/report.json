@@ -1,580 +1,548 @@
 {
-  "generated_at": "2026-12-03T13:32:09.224409+00:00",
-  "generated_at_local": "2026-12-03T07:32:09.224409-06:00",
-  "report_date": "2026-12-03",
+  "generated_at": "2026-12-04T14:57:07.015178+00:00",
+  "generated_at_local": "2026-12-04T08:57:07.015178-06:00",
+  "report_date": "2026-12-04",
   "top_story": {
     "source": "BBC World",
-    "headline": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-    "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-    "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
-    "published": "Thu, 03 Dec 2026 10:18:30 GMT"
+    "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+    "published": "Fri, 04 Dec 2026 14:36:12 GMT"
   },
   "quick_scan": [
     {
-      "source": "BBC World",
-      "headline": "Nepal confirms thousands more deaths from August floods",
-      "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg",
-      "published": "Thu, 03 Dec 2026 09:28:18 GMT"
-    },
-    {
-      "source": "BBC World",
-      "headline": "Rubio warns Ukraine war risks spreading into other countries",
-      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
-      "published": "Wed, 02 Dec 2026 23:41:16 GMT"
-    },
-    {
-      "source": "Ars Technica",
-      "headline": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png",
-      "published": "Thu, 03 Dec 2026 12:15:38 +0000"
-    },
-    {
-      "source": "BBC Health",
-      "headline": "Mum of boy with PTSD calls for support as report finds out-of-school pupils being 'failed'",
-      "summary": "Children's Commissioner Chris Quinn has asked the Department of Health (DoH) to \"stop asking simply why children are not in school\" and start taking action to prevent long-term absences.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qj5ywlkj0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a77/live/3b4b9400-ee71-11f1-b90e-97940d1d4fba.jpg",
-      "published": "Thu, 03 Dec 2026 11:14:21 GMT"
-    },
-    {
-      "source": "BBC Health",
-      "headline": "Early flu surge sees record number of patients in hospital for this time of year",
-      "summary": "Flu season has started earlier this year, with 3,800 flu patients taking up a hospital bed every night of last week in England.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceac/live/465c0000-ef07-11f1-bd44-5519a705eaf5.jpg",
-      "published": "Thu, 03 Dec 2026 10:39:32 GMT"
-    },
-    {
-      "source": "BBC Health",
-      "headline": "Dad died after being discharged from hospital with no shoes, coat or phone",
-      "summary": "Mark James Pullin, 42, was found dead five days after he was discharged from hospital in the middle of the night, an inquest hears.",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n0j7g03o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd7a/live/5abe0ac0-eea3-11f1-99e5-ed5e82b27a6a.jpg",
-      "published": "Thu, 03 Dec 2026 10:34:10 GMT"
-    },
-    {
-      "source": "Good News Network",
-      "headline": "50,000 Newly Planted Cypress Trees Will Help Bring a Flood-Ravaged Texas River Back to Life",
-      "summary": "A major reforestation effort is underway along a Texas river devastated by catastrophic flooding, with volunteers painstakingly collecting 850,000 seeds from native trees to help grow a new forest of bald cypress. Ecologists are hoping that this new generation of iconic trees will grow a fresh start for local communities heavily impacted by the flooding.",
-      "url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
+      "source": "Wisconsin Public Radio",
+      "headline": "Wisconsin regulators ask DOJ to prosecute Enbridge for alleged violations on Line 5",
+      "summary": "Wisconsin regulators are asking state justice officials to use the full extent of its authority to prosecute Enbridge and seek fines for dozens of alleged violations of state environmental laws.",
+      "url": "https://www.wpr.org/news/wisconsin-regulators-ask-doj-to-prosecute-enbridge-for-alleged-violations-on-line-5",
       "image": "",
-      "published": "Wed, 02 Dec 2026 12:30:49 +0000"
+      "published": "Thu, 03 Dec 2026 14:09:11 +0000"
     },
     {
-      "source": "Good News Network",
-      "headline": "World’s Largest Electric Ferries Will Do 40 Knots and Charge in 30 Minutes When They Debut in 2028",
-      "summary": "Electric ferryboats set to ply a route between Danish islands will feature one of the largest maritime purchase of battery systems in history as the industry seeks to further decarbonize. The batteries can send a ferryboat large enough to carry 500 automobiles at an impressive 40 knots while also charging up again in just half",
-      "url": "https://www.goodnewsnetwork.org/worlds-largest-electric-ferries-will-do-40-knots-and-charge-in-30-minutes-when-they-debut-in-2028/",
+      "source": "BBC Technology",
+      "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+      "published": "Fri, 04 Dec 2026 12:41:08 GMT"
+    },
+    {
+      "source": "BBC Health",
+      "headline": "Maternity hospital whistleblowers to meet committee",
+      "summary": "The whistleblowers alleged trust bosses were advised not to accept the building because of ongoing issues.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rxq3d0gro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fb2/live/34816d80-4512-11ef-9bf6-a9736cd43191.jpg",
+      "published": "Thu, 03 Dec 2026 18:23:22 GMT"
+    },
+    {
+      "source": "BBC Health",
+      "headline": "Nurses on action short of strike - but what does that mean?",
+      "summary": "Nurses in Northern Ireland have begun continuous action short of strike, including working to rule, as part of a dispute about pay.",
+      "url": "https://www.bbc.co.uk/news/videos/ckgj3w8qy819o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bf7/live/24b77cb0-ef46-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Thu, 03 Dec 2026 17:15:29 GMT"
+    },
+    {
+      "source": "BBC US & Canada",
+      "headline": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
+      "published": "Thu, 03 Dec 2026 10:18:30 GMT"
+    },
+    {
+      "source": "BBC US & Canada",
+      "headline": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+      "published": "Thu, 03 Dec 2026 11:04:20 GMT"
+    },
+    {
+      "source": "BBC US & Canada",
+      "headline": "Heavyweight great Louis given posthumous pardon by Trump",
+      "summary": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a821/live/6f79dbc0-eee3-11f1-bee9-df9e47157d3e.jpg",
+      "published": "Thu, 03 Dec 2026 07:57:17 GMT"
+    },
+    {
+      "source": "Associated Press",
+      "headline": "2026 Texas Midterm Election Results - AP News",
+      "summary": "2026 Texas Midterm Election Results AP News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5",
       "image": "",
-      "published": "Thu, 03 Dec 2026 12:30:04 +0000"
+      "published": "Fri, 04 Dec 2026 05:30:53 GMT"
     }
   ],
   "sections": {
     "local": [
       {
-        "source": "Wisconsin Public Radio",
-        "headline": "Wisconsin’s construction industry remains steady as input costs outpace inflation",
-        "summary": "Wisconsin’s construction industry workforce experienced healthy job growth over the last year, even as the industry's input costs outpace inflation.",
-        "url": "https://www.wpr.org/news/wisconsin-construction-industry-steady-input-costs-outpace-inflation",
+        "source": "Isthmus",
+        "headline": "Going to the mat for abortion rights - Isthmus | Madison, Wisconsin",
+        "summary": "Going to the mat for abortion rights Isthmus | Madison, Wisconsin",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmR1JGM3JNOTB6amNZVEUyWGRxTEdzcVdZZzV0MHVTTjdEbFBzRzVUZUhleVJMOWNyU3dFOWhmS3JxYkhFWE5oaFRSVEViVGJRNDBHOVZuT0FWV1ZVeTdoNHRNM2p4RFlvc3J2aVZaMjdGeElPcnc?oc=5",
         "image": "",
-        "published": "Thu, 03 Dec 2026 11:00:00 +0000"
-      },
-      {
-        "source": "Madison Local",
-        "headline": "Wisconsin’s demographics are changing. Can UW-Madison keep up? - The Daily Cardinal",
-        "summary": "Wisconsin’s demographics are changing. Can UW-Madison keep up? The Daily Cardinal",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2ZaMHRad0hrSGRqUFFUdnJ5bTdBMmRZQ2ZyejRucEs2c1ZtT3M4V2xidTYzV29YZjJqWlpCTUdsbnNVOVc2cGxET1F5YkNqejVVOXhuVWNldkpXWlF2dEdEcjN3UDFBbUdmdVlJd1JSa2ZSY3RfanNWeTZaMlVBRDlZQUNjLXREUXhOZTRmNndISWpPZzRNVm1PM290eFM3bi1vNHFxazg?oc=5",
-        "image": "",
-        "published": "Thu, 03 Dec 2026 11:01:33 GMT"
-      },
-      {
-        "source": "Madison365",
-        "headline": "Madison native Aarushi Agni brings award-winning musical comedy show home for one-night performance - Madison365",
-        "summary": "Madison native Aarushi Agni brings award-winning musical comedy show home for one-night performance Madison365",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVkhETWljVTc3dzVCLTY0WEpRZERPN19uaHM1cVpFNkpVNHNOUHdHX3ZrVE5PYkJicEVIbFZ6MUxSbmxUZTZPWmNuUjNweU4wM2FwWVFYbTNTQ0NhOHlhSUk1Mlo2RklqYVJjN0J0c3dpVHc5UlUyOWlwWDI1dFp3NExjMk9vMWpreVNXNUowSjlGLVByOUYzWURyd25kRkwzWWQ3UHdFOElQN0pUYnFlbFNBam5sUmJGaGxZRVRNRkI?oc=5",
-        "image": "",
-        "published": "Thu, 03 Dec 2026 12:00:50 GMT"
-      },
-      {
-        "source": "Wisconsin News",
-        "headline": "Franklin ski hill delays opening due to warm Wisconsin weather - FOX6 News Milwaukee",
-        "summary": "Franklin ski hill delays opening due to warm Wisconsin weather FOX6 News Milwaukee",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdoTmplak01SlFtYVQxSEJXME1od2hvS3k2c0JkUGprVGJYQ2lFRGFXODRXazZNNTh3Z2RwZmUwbmtsSlgyXzE3TWpNRklyQm0wbEVUUFo0YkE4MW04Qi1JNGJieFdDT0JWZU5sTDBuSkpNOTNKVjVIdDNCakpNSjdjSnJRRFEyYW5nRg?oc=5",
-        "image": "",
-        "published": "Thu, 03 Dec 2026 11:25:52 GMT"
-      },
-      {
-        "source": "Madison Local",
-        "headline": "Dane County Dems flex their muscles - Isthmus | Madison, Wisconsin",
-        "summary": "Dane County Dems flex their muscles Isthmus | Madison, Wisconsin",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UVjdNZHRuR3ZGVXBkdndEQjdDbWNRNnRPLUlkbHdPVHRCVVdDYVg3Z21xYmc5ZTZvQjZYbWtiRThoakVrOXA2UnN1RnFMZlg5U1FOcHBJVVMyMnFpLV84blNiZjlDa3ppTk0ta3pTRWVQYlUz?oc=5",
-        "image": "",
-        "published": "Wed, 02 Dec 2026 17:30:00 GMT"
-      },
-      {
-        "source": "Madison365",
-        "headline": "Wisconsin immigrants detained in removal proceedings rarely win bond - Madison365",
-        "summary": "Wisconsin immigrants detained in removal proceedings rarely win bond Madison365",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlNnRDZfQzdWMVB6WXR1QmJIX1R0emVCeW9BbFp1U1JkQjI2WTViWTFMT2gxTDNIN19NNklOajNYUDFnTzlkQ2ZhdjlFdW9nd1M4aVpRM3BwaWEzTnZvZm5FVHZPZTNMS0xQM3hjcDBRbms5cENZa2V2YnVKQzBGMmxtZm5xZzVWRjVOWWh2bktOWTZqYUdj?oc=5",
-        "image": "",
-        "published": "Thu, 03 Dec 2026 11:53:29 GMT"
+        "published": "Fri, 04 Dec 2026 13:00:00 GMT"
       },
       {
         "source": "Isthmus",
-        "headline": "What to do in Madison this weekend: Dec. 3-6, 2026 - Isthmus | Madison, Wisconsin",
-        "summary": "What to do in Madison this weekend: Dec. 3-6, 2026 Isthmus | Madison, Wisconsin",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXM2xfanBMelAyQko0YXd3eUtWMjUyeERsZmlMbndBbExsRFBzVDdhS0JXaExzbExfQmd3VWc5VTQ2VU1McW1ZakxrYU82d205RlZad195UDRoZkJpaEkybXFJX1lnU3ctVGhwMHc0Unc?oc=5",
+        "headline": "Data from the state Forward Exam - Isthmus | Madison, Wisconsin",
+        "summary": "Data from the state Forward Exam Isthmus | Madison, Wisconsin",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wOWdoSHR0Zko5UVlQVEdHZEpCenZNV3ktUHdJeVZkVE4xeVh6SVRjTkt3N2VoMkJHM2x5VHM4T3NtbDIwcHRuVDBVemtRMnljZzgtYThYaE5DVnpSY1hqbw?oc=5",
         "image": "",
-        "published": "Thu, 03 Dec 2026 11:05:00 GMT"
+        "published": "Fri, 04 Dec 2026 11:42:49 GMT"
+      },
+      {
+        "source": "Madison365",
+        "headline": "Savion Castro seeks re-election to Madison School Board - Madison365",
+        "summary": "Savion Castro seeks re-election to Madison School Board Madison365",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWmh6MTFCVGNaNVVpbTJnR2NlbUhucHo1eEhuMnc4Q1RUNWJ6S0p0OWJCR3djY21rVzd4LXl2TVR1MGx5bjN1b0toZVRnb2lLNDNiZE4xdm5BZWV4aHhVdjVmdDJhWU1BNVRnNVNhTmlEUXBwSC1EVmQtT2RjMS1hUVMwQzVFQQ?oc=5",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 11:55:51 GMT"
+      },
+      {
+        "source": "Wisconsin News",
+        "headline": "Wisconsin DC Mike Tressel comes up short for Broyles Award - Yahoo Sports",
+        "summary": "Wisconsin DC Mike Tressel comes up short for Broyles Award Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTdyV0xOTy1KR2RKYW5FSUtDd2tIVTJHV0pVQ0tzMXBZZFZKeHVrcXBXZnY2SXM5X2trMF9sS2phUmtlMVpJRU9LeGRVXzlrejc2ZWR2R0tOdmxoVmZ4UjlxZUNFWS10cmNlMUttVUVDZnB2RVA4OC1QMmMwMDZqVmVQLXNoVXVDZ2o2aUVkNmtMN3pXUjRVNldhY3oyZw?oc=5",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 12:01:20 GMT"
+      },
+      {
+        "source": "Channel 3000",
+        "headline": "Gov.-elect Crowley asks Madison, Dane County leaders to help shape policy - Channel 3000",
+        "summary": "Gov.-elect Crowley asks Madison, Dane County leaders to help shape policy Channel 3000",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbmlyaFNCeGlVT1FTVzI4R093b0hXTUlYbDlhSjRYdU9fWDZxWEkyUDF0bUZIU29zTXB3WVBNdlZHVm5DQ1ZsVmNiZUFsX2Q1bm5meWM0bHN1SDZzT3NRM3o5RFgwTXJpMk5BVWU1clZYeVE4dmdSaUZ0R1hNam9iTXQyX2ZWcXV5dE90emJrbS12SWtIZnZ4akt2LTFPTE9lQ2ZJakh2RkJjYWpOSzRCLW1SWUw1SVJXVlFhRWk1eWdtdE5tcDBtT1p3eUl4Uk9UNWJISDdRZUNwQWg0MEpORzhUb0Z6aGphdkkw?oc=5",
+        "image": "",
+        "published": "Thu, 03 Dec 2026 14:07:00 GMT"
       },
       {
         "source": "Wisconsin Public Radio",
-        "headline": "Is this organ donation procedure ethical? Wisconsin doctors debate",
-        "summary": "Right now, there are around 1,500 people waiting for an organ transplant in Wisconsin. A procedure developed in the last several years helps get organs to more people on that list.",
-        "url": "https://www.wpr.org/news/organ-donation-procedure-ethical-wisconsin-doctors-debate",
+        "headline": "Wisconsin Democrats lay a foundation for trifecta control",
+        "summary": "Wisconsin Democrats lay a foundation for trifecta control Incoming Democratic majorities and Gov.-elect David Crowley are getting ready for 2027. Transcript Shawn Johnson: Boards, commissions, lawsuits, investigations — the little",
+        "url": "https://pbswisconsin.org/news-item/wisconsin-democrats-lay-a-foundation-for-trifecta-control/",
         "image": "",
-        "published": "Thu, 03 Dec 2026 11:00:00 +0000"
+        "published": "Thu, 03 Dec 2026 17:20:06 +0000"
+      },
+      {
+        "source": "Wisconsin Public Radio",
+        "headline": "Madison parents say new high school grading system could jeopardize students’ futures",
+        "summary": "Since 2024, the Madison Metropolitan School District has been on a multi-year transition to standards-based learning.",
+        "url": "https://www.wpr.org/news/madison-parents-say-new-high-school-grading-system-could-jeopardize-students-futures",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 11:00:00 +0000"
+      },
+      {
+        "source": "Madison Local",
+        "headline": "Voters around UW-Madison swung away from Republicans this fall - The Capital Times",
+        "summary": "Voters around UW-Madison swung away from Republicans this fall The Capital Times",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMERzLXlTVGlFQ0xZTFRxRHNQTGFxOTVHak0zUTFYajdOdFNGU1dWTjRMUEdMcmRwN3NEN2htQ0JIbk9wQVNGVzZjVXRTbTJYZHRwN2tPM3Q3NF9Wa3EwUXA0cHhRT3RZMHE1b0pST2g3aXZ2ZDBDa3Z3a1JySkVBX09QcHp2dTlqdTJmU3hWWjFEanpENWlSby1XYmYwbGV4c2RNQ3lJUl9KQVdWZGt5N1hRWVVKaHFSR245VHo4aThCMlppY2UxQ0VaQW8xb2NzdnRfSGstdUVicDczWUROUzlB?oc=5",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 11:00:00 GMT"
       }
     ],
     "must-know": [
       {
-        "source": "BBC US & Canada",
-        "headline": "Lawmakers react to Huang's closed door testimony",
-        "summary": "Lawmakers comments come after Jensen Huang spent hours answering congressional questions about whether his company's chips are ending up in China.",
-        "url": "https://www.bbc.co.uk/news/videos/c9kgmlj6ylzzo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cce3/live/3f747c60-eea1-11f1-99b6-a35a62fa4264.jpg",
-        "published": "Wed, 02 Dec 2026 22:50:40 GMT"
+        "source": "NPR",
+        "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+        "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 01:32:22 -0500"
       },
       {
         "source": "BBC World",
-        "headline": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-        "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-        "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
-        "published": "Thu, 03 Dec 2026 11:04:20 GMT"
+        "headline": "Exiled opposition leader Edmundo González returns to Venezuela",
+        "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+        "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+        "published": "Fri, 04 Dec 2026 04:22:31 GMT"
       },
       {
-        "source": "BBC US & Canada",
-        "headline": "Heavyweight great Louis given posthumous pardon by Trump",
-        "summary": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues.",
-        "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a821/live/6f79dbc0-eee3-11f1-bee9-df9e47157d3e.jpg",
-        "published": "Thu, 03 Dec 2026 07:57:17 GMT"
+        "source": "BBC World",
+        "headline": "Young Africans increasingly keen to study and work in China, report shows",
+        "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+        "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg",
+        "published": "Fri, 04 Dec 2026 09:59:28 GMT"
       },
       {
-        "source": "BBC US & Canada",
-        "headline": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
-        "summary": "It's unclear whether the Supreme Court court will weigh in on the execution, which is due to take place on Saturday.",
-        "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
-        "published": "Thu, 03 Dec 2026 04:03:34 GMT"
+        "source": "BBC World",
+        "headline": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+        "published": "Fri, 04 Dec 2026 04:38:48 GMT"
       },
       {
         "source": "NPR",
-        "headline": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-        "summary": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
-        "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+        "headline": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+        "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+        "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
         "image": "",
-        "published": "Thu, 03 Dec 2026 05:00:00 -0500"
-      },
-      {
-        "source": "BBC World",
-        "headline": "Record-breaking El Niño pushes global temperatures to new heights",
-        "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-        "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
-        "published": "Thu, 03 Dec 2026 09:49:12 GMT"
-      },
-      {
-        "source": "BBC World",
-        "headline": "Trump condemns decision to strip John Wayne's name from California airport",
-        "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-        "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
-        "published": "Thu, 03 Dec 2026 03:46:06 GMT"
+        "published": "Fri, 04 Dec 2026 06:40:42 -0500"
       },
       {
         "source": "Reuters",
-        "headline": "Analysis-In US Supreme Court 'Assault Weapons' Case, Justice Scalia's Legacy Endures - U.S. News & World Report",
-        "summary": "Analysis-In US Supreme Court 'Assault Weapons' Case, Justice Scalia's Legacy Endures U.S. News & World Report",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRVNHbVJadGJ4X0ZtbnczNmg1VmNfZmhBWTZ4aktJbVBacm81QXlQdXFwUlFjVVRJcjZ1Vy1MeWlVUGVGTEZ3dVdJeEV0SjJ6cFBYZHFoQVJZdE5ocWZpZm9kSVQzbTF0d3B5RVpna0w3VGQxcFVYQ3ljTUpnMHRobzB2MU5rdGozV2lqdFVIUzBxdWI5VTItaXdOWkd1X2I3RHpNcWZUX3FKcVhwVTB6TlJmdmN1azRDdEt4Q0RBclZjVl92V25nM0ZIemc2b2d0REFZ?oc=5",
+        "headline": "New surveillance footage shows ICE confrontation in NYC street before shooting - ABC News - Breaking News, Latest News and Videos",
+        "summary": "New surveillance footage shows ICE confrontation in NYC street before shooting ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObnpDR3hvNzBoNTR3TmFpUGF6eEdrX1d2aVc2SWtTeFJoVk9aSGpuVF9zSnpuZGZIQXhFRHdYRVhiOXVWVEhYbHRlejFGdUxEeTktYy03cWphTUVTWDBHRWFhV2VkbHlLUWtrYkZhMlN4Y2tReUJoNUpZZFplS2JFTUZ5Z0phaHpQOG90RUF6NS1iMFRNT1RkSTN30gGfAUFVX3lxTE9PQXo1TVNGOGNTeVhvYlFva29pLXhBbUVEd3E1RWRLWlNnc3lsdmtKQTVmWkhwZmNrZnZNekFTOFdoR1E3SWcwZUN5NWRUU0pCS3ZBLUowSEpfaGQ4eW9lUFlKNm1QdHljamVEVDRyRDE4Nmc3Rkp3YkVzUS1fT21LcnQzTzE4QWd5blVnSlk3dHEzN1ljOWc2OVVxeXdjbw?oc=5",
         "image": "",
-        "published": "Thu, 03 Dec 2026 11:27:19 GMT"
+        "published": "Fri, 04 Dec 2026 10:48:20 GMT"
+      },
+      {
+        "source": "Associated Press",
+        "headline": "Bryce Lindsay scores 16 as unbeaten No. 19 Indiana takes the easy rout past Western Illinois, 88-57 - ABC News - Breaking News, Latest News and Videos",
+        "summary": "Bryce Lindsay scores 16 as unbeaten No. 19 Indiana takes the easy rout past Western Illinois, 88-57 ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWJxdkpTVVl1cjVGM1Fud0VnTTg1anphNEJYSlZHYWE2dF9RVHB6d09SQzB3YUZJdzBseXpJWHFWUGdOcVE5ZENfMWtPNHZUNW84SVJSZUE0SXZWV21GUVpsWXV2TWlYd0F2NVdIM2Judk91cnZlYlJMWlNFZkpia3c3SVp4T1BxMVdPbmFYOHdQTU04NHJ5NmoxMzPSAaIBQVVfeXFMUGt4emxUdTF2QWhJTVl4amI0NkJlYU9sNWtnYzEtYTdIQ2tjdjcteUNyMzMzVVp5cGRNam55X3NQaHA5WFFMODBrdXBIQkF6YmpLc1ZzS1FleXVPMW1uWkhCQjJiemc5dGY0cDBWMzBFbklUNWNubEJxUDJWWGtGU29KTnBlS19KT0h3eWpWek4zbmdNbTZBMkNiX1FWNWRVY2tR?oc=5",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 10:22:35 GMT"
+      },
+      {
+        "source": "NPR",
+        "headline": "They left Iraq for a better life. They died on the front lines of Russia's war",
+        "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 05:00:00 -0500"
       }
     ],
     "ai-tech": [
       {
-        "source": "The Verge",
-        "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-        "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-        "image": "",
-        "published": "2026-12-03T05:28:30-05:00"
-      },
-      {
-        "source": "BBC World",
-        "headline": "Tech companies issue urgent call for advanced security over AI threat",
-        "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88f0/live/fa234780-ef0f-11f1-a094-5fdc692f3e33.jpg",
-        "published": "Thu, 03 Dec 2026 10:52:23 GMT"
+        "source": "BBC US & Canada",
+        "headline": "Why are tech firms worried about our online security?",
+        "summary": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
+        "url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128b/live/6f247f40-ef24-11f1-99a1-253766e7ad8b.jpg",
+        "published": "Thu, 03 Dec 2026 15:30:34 GMT"
       },
       {
         "source": "Ars Technica",
-        "headline": "Professor says West Point fired him for challenging climate science censorship",
-        "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/westpoint-1024x648.jpg",
-        "published": "Wed, 02 Dec 2026 14:01:21 +0000"
-      },
-      {
-        "source": "BBC Technology",
-        "headline": "Cyber security and quantum warning - how worried should we be?",
-        "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg",
-        "published": "Thu, 03 Dec 2026 12:48:28 GMT"
+        "headline": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+        "summary": "Help yourself to prizes by helping us raise money for good causes.",
+        "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+        "published": "Fri, 04 Dec 2026 12:00:10 +0000"
       },
       {
         "source": "Reuters",
-        "headline": "Meet the Congolese coders using AI to save school records from war - Reuters",
-        "summary": "Meet the Congolese coders using AI to save school records from war Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA1aWlfTHBOUUVBVXg1Y2RNZXRGMHA1Z2kybE9wSHlsc244YUFYcEdYNG91bkVCWWpXbV9RWVAwZl94ODhy?oc=5",
+        "headline": "PODCAST: Senators rebuke Huang, AI encryption warning and Catholic Church criticism - Reuters",
+        "summary": "PODCAST: Senators rebuke Huang, AI encryption warning and Catholic Church criticism Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdDVUQ29OYnNFSzhCV2VXaVlVbjNaUm00N05WaUhmZmFVNnRJR2hYVXR3TDZJVDV4VGpiWmlyQ195MHRQQXZ3bTdsejZEc1hSMTY2TXktQjhqLTNTbWNTNGR2a0xQTDZDZXp5dFRnbEpJLTFOOENzaFRVb2lWZU00LU5EbkJoMlBLUmFZUm9wZVUwYXdFa0FYR25lZVhKWmN6ZlRuU1NFT010RWlQd3hNVlk4MGw?oc=5",
         "image": "",
-        "published": "Thu, 03 Dec 2026 11:11:30 GMT"
+        "published": "Fri, 04 Dec 2026 13:48:48 GMT"
       },
       {
-        "source": "BBC Technology",
-        "headline": "'It used to be against my morals': The young defence entrepreneurs",
-        "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg",
-        "published": "Thu, 03 Dec 2026 00:08:05 GMT"
+        "source": "Ars Technica",
+        "headline": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+        "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+        "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
+        "published": "Thu, 03 Dec 2026 19:50:34 +0000"
       },
       {
-        "source": "BBC Technology",
-        "headline": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-        "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
-        "published": "Thu, 03 Dec 2026 09:48:56 GMT"
+        "source": "Ars Technica",
+        "headline": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+        "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-1152x648-1796323710.jpg",
+        "published": "Thu, 03 Dec 2026 19:17:46 +0000"
       },
       {
-        "source": "BBC Science",
-        "headline": "What footage is real and what's fake from the California floods?",
-        "summary": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
-        "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/755d/live/085ea8d0-eea2-11f1-a094-5fdc692f3e33.png",
-        "published": "Wed, 02 Dec 2026 23:02:26 GMT"
+        "source": "The Verge",
+        "headline": "9 big moments from Jensen Huang’s hearing",
+        "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was",
+        "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+        "image": "",
+        "published": "2026-12-03T16:47:18-05:00"
+      },
+      {
+        "source": "NPR",
+        "headline": "Morning news brief",
+        "summary": "Nvidia CEO Jensen Huang faced extensive questions during a contentious Senate hearing, NSA warns AI labs have discovered a potential threat to encryption, fears grow that U.S.-Iran war is expanding.",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6060041/morning-news-brief",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 04:42:53 -0500"
+      },
+      {
+        "source": "AI News",
+        "headline": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upgrade their foundational security systems in…",
+        "summary": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upgrade their foundational security systems in response to the accelerating capabilities of A.I. Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR1pNOUNDZy1HcUhsWmNsWHZFdjJJNW9ZS2cxRzFzTlJqVkR5dzhSVHlaUVRIa1NRc1lqa1BXX05vUmtFSVBQVGJaeVFvZVVBOXVnNXVqSE8tU0xnUlhUZzAwdUZoamFxWWdFNFcybzhGSWtoa0RiSGVnUlBvaWViR1Z0U0ZaU0tZMVA3NS1XQXQ0dzFYM2FoVTMtVzhDRXhtYllabzQ1OThCTDVoVElSNE9teGJvc2hzVVNlSjhsdDVEdXdzX195aVRNcVFwblhUeVpWaQ?oc=5",
+        "image": "",
+        "published": "Thu, 03 Dec 2026 19:01:23 GMT"
       }
     ],
     "work-marketing": [
       {
-        "source": "Smithsonian",
-        "headline": "Can Ambitious Public Art Turn Air Travel Into a Joy? This New York City Airport Is Betting $67 Million That It Can",
-        "summary": "John F. Kennedy Airport's brand-new Terminal 6 showcases dozens of site-specific works from internationally acclaimed artists, as well as contributions from some of New York City’s most iconic museums",
-        "url": "https://www.smithsonianmag.com/smart-news/can-ambitious-public-art-turn-air-travel-into-a-joy-this-new-york-city-airport-is-betting-67-million-that-it-can-180989973/",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/sjVUwZig2NtIDWRbFLC9BCIHySY=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/37/b437e9d5-6cc7-4b93-871c-612708917da8/05-haegueyang-0475-2048x1365.jpg",
-        "published": "Thu, 03 Dec 2026 13:10:00 +0000"
+        "source": "HubSpot Marketing",
+        "headline": "CRM with email automation for movers, explained",
+        "summary": "A CRM with email automation for a moving company records quote requests, tracks potential jobs, and sends emails when a contact or deal meets predefined conditions. It can acknowledge inquiries, follow up after estimates, remind booked customers how to prepare, and request reviews after moves are completed.",
+        "url": "https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company",
+        "image": "https://blog.hubspot.com/hubfs/blogbot/crm-with-email-automation-for-moving-company-featured-6262891.webp",
+        "published": "Fri, 04 Dec 2026 13:30:02 GMT"
       },
       {
-        "source": "MarTech",
-        "headline": "5 strategic decisions to track across channels",
-        "summary": "A consistent framework for tracking audience, message, creative, funnel stage, and product benefits helps turn campaign results into actionable customer insights.",
-        "url": "https://martech.org/5-strategic-decisions-to-track-across-channels/",
-        "image": "https://martech.org/wp-content/uploads/2026/04/marketer-viewing-inputs-across-channels-800x450.png",
-        "published": "Thu, 03 Dec 2026 13:01:00 +0000"
+        "source": "HubSpot Marketing",
+        "headline": "How to find keywords in Google Analytics 4 (GA4 guide)",
+        "summary": "Google Analytics 4 (GA4) doesn’t show the organic search queries people type into Google on its own. To find those keywords in Google Analytics, connect a verified Google Search Console property to a GA4 web data stream, then publish the Search Console report collection in GA4.",
+        "url": "https://blog.hubspot.com/marketing/find-keywords-google-analytics",
+        "image": "https://blog.hubspot.com/hubfs/blogbot/how-do-i-find-keywords-in-google-analytics-featured-8056253.webp",
+        "published": "Fri, 04 Dec 2026 13:30:01 GMT"
+      },
+      {
+        "source": "Marketing Brew",
+        "headline": "How Wrapped-style recaps became a brand phenomenon",
+        "summary": "Brands across categories are using the data-heavy format to boost engagement and awareness.",
+        "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola?utm_source=&utm_medium=syndication&utm_campaign=feed",
+        "image": "",
+        "published": "Thu, 03 Dec 2026 18:19:20 +0000"
       },
       {
         "source": "BBC Entertainment",
-        "headline": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-        "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
-        "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg",
-        "published": "Thu, 03 Dec 2026 00:01:33 GMT"
+        "headline": "Russell Brand lodges appeal after rape and sexual assault convictions",
+        "summary": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
+        "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aa4/live/c3507390-ef14-11f1-ac3d-8f9cc99cd63e.jpg",
+        "published": "Thu, 03 Dec 2026 22:10:56 GMT"
       },
       {
-        "source": "The Verge",
-        "headline": "2026 showed that Windows cannot be Xbox",
-        "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept dropping hints that they were the future of the entire Xbox",
-        "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+        "source": "HubSpot Marketing",
+        "headline": "How to install and use Claude Skills right away [2026]",
+        "summary": "Ever had too much to do, and someone did exactly what you needed help with without being asked? That proactive experience is what Claude Skills can deliver.",
+        "url": "https://blog.hubspot.com/marketing/use-claude-skills",
+        "image": "https://blog.hubspot.com/hubfs/blogbot/how-to-install-and-use-claude-skills-featured-1635508.webp",
+        "published": "Thu, 03 Dec 2026 13:30:01 GMT"
+      },
+      {
+        "source": "Marketing Ops",
+        "headline": "Perfusion Bioreactors Market Forecast (2026–2036) - Future Market Insights",
+        "summary": "Perfusion Bioreactors Market Forecast (2026–2036) Future Market Insights",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14clluVHNVMjlwYk5NS0FXRjdWVGFfTXc2NjJ1VW52T2NrRlJxU2VjWG42Zy1NSWN6U1EtS3BILUFNZWxfQjMwbUJ3cjJsTGdQUDNqaEFhLW5RSkhNcGhTZlJKbnFDV09sQno0bTNjZEM5aW55V00yME5QMnRBQQ?oc=5",
         "image": "",
-        "published": "2026-12-03T07:00:00-05:00"
+        "published": "Fri, 04 Dec 2026 13:10:30 GMT"
       },
       {
-        "source": "Adweek",
-        "headline": "The Late Warren Buffett Bought a Slew of Famous Brands—But Not Without Trying Them First - ADWEEK",
-        "summary": "The Late Warren Buffett Bought a Slew of Famous Brands—But Not Without Trying Them First ADWEEK",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkhoR2twRUIxM19sWUEzaVNHVC02UUs1c20zd2JqWDFUT21aU0ZOZkpnSG9wYVBOUVJrWnFLMDJ0SDNWVmtnUjM0cHBOUWFhQkU2TGVZT3pjal9ueE80Rzh1cUw4aWRxYUZCUExYdUI3VkFwWGdZUk9oc0NjU3F5LXd6dTBrSWVPSVFUaTY1a2x5Y0RvdndnZWhwTlZmZlFINGtRT0JXQWdxVW1XT1NBdlF5c2JEaFNNVmVjcFA2ZkU3dVk2QVE?oc=5",
+        "source": "Klaviyo",
+        "headline": "Make every message count: 12 Black Friday Cyber Monday email examples for 2026 - Klaviyo",
+        "summary": "Make every message count: 12 Black Friday Cyber Monday email examples for 2026 Klaviyo",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQi1sYk5yTUYwaFlpeEVlZkNFV0h3b1QtbU45ajRJMXI0Qk1XTXNHeWhoRC1jODdHeEw0SUotNm13QzJfdmk3S2p4eFNsTFQ4ZkJ6VEZRcVhxT1lKVTR5N0tDRmRZa1BnbkE?oc=5",
         "image": "",
-        "published": "Wed, 02 Dec 2026 09:23:47 GMT"
+        "published": "Fri, 04 Dec 2026 11:50:46 GMT"
       },
       {
-        "source": "MarTech",
-        "headline": "What it really costs to reach someone else’s audience",
-        "summary": "Influencers, PR, and native advertising can expand your reach, but access comes with trade-offs in credibility, control, and trust.",
-        "url": "https://martech.org/what-it-really-costs-to-reach-someone-elses-audience/",
-        "image": "https://martech.org/wp-content/uploads/2026/12/Reaching-someone-elses-audience-can-deliver-more-than-exposure.png",
-        "published": "Wed, 02 Dec 2026 13:49:00 +0000"
-      },
-      {
-        "source": "Adweek",
-        "headline": "ADWEEK TV Advantage: Disney Layoffs Amid Strong Results Are Sobering for TV; So Are Billionaire Election Fails - ADWEEK",
-        "summary": "ADWEEK TV Advantage: Disney Layoffs Amid Strong Results Are Sobering for TV; So Are Billionaire Election Fails ADWEEK",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWElJeXpMRjdEMDYzZ212a0FEazBpNnJPaWNJSU9icktRemNVSllRNzdzNEdvTTZrQUp4aGxLV0hWY3pYOXU4d2M4cUwyYUYyZWNTaXlBNUFiY3Fnc05pLWhBZnRVcG5Camt6b0d5MUZYQTdiQjZScWtFQ0lJRUVVSWFJMnc5blpJM0hkcGVnMHQ5S0tFVnVnTWJYU3JCeGUxdXhPTi1LU0VTdzFCbGI3azhTMS1QMlhIMVVySXNiQjBQWmtCTnItQnBaZUtCOW5pOGFITjdfOWhFYW15SFNz?oc=5",
+        "source": "Klaviyo",
+        "headline": "8 Best Email Marketing Tools & Features for 2026 - Klaviyo",
+        "summary": "8 Best Email Marketing Tools & Features for 2026 Klaviyo",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cVhBR3dtQmtsT1hDYUZhWll0MEU0WXBmT2ZhZENzMU1iSzY1c3lBYzNid0JvNWJiUy1iTEo5aExGMVNRak95WjEyVmVzUEREdi02TkZmMzNCYjNjSHFF?oc=5",
         "image": "",
-        "published": "Mon, 30 Nov 2026 11:00:00 GMT"
-      },
-      {
-        "source": "Adweek",
-        "headline": "Free Agents: Alicia Tillman on the One Word She Sees In Every CMO Job Spec - ADWEEK",
-        "summary": "Free Agents: Alicia Tillman on the One Word She Sees In Every CMO Job Spec ADWEEK",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3h5Z0xqZ1kxdXlGWTFuSUZFTTl4a3BscVdLZWd1VHhBS1NxQUJUWmlYT2FoUHlDRDRtWVl4czA3bVBlR1pCNDZMVlF1djlTSC1UTnFFRUNONi1LcE85TFdEdkxCdzZGLVZTa0dQNXpTR2s5N2c2dXNNaFlBbFQ1SWh1Z3RiaUFvRDl2VUJLYjhMU0xsZkk1WUQySS01MGRPeTBCS0l2QUNvQlpYRVV0WjFfYw?oc=5",
-        "image": "",
-        "published": "Thu, 03 Dec 2026 11:00:00 GMT"
+        "published": "Fri, 04 Dec 2026 08:48:29 GMT"
       }
     ],
     "wellbeing": [
       {
         "source": "BBC Health",
-        "headline": "Nurses begin industrial action over pay",
-        "summary": "The RCN say the action is the result of a failure to implement the 2026-27 pay award.",
-        "url": "https://www.bbc.co.uk/news/articles/c39w97xwk1vzo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4310/live/1c88c490-ee47-11f1-95b3-bff07e36c896.jpg",
-        "published": "Thu, 03 Dec 2026 09:37:54 GMT"
+        "headline": "What you eat could be making your hangovers worse - four meal swaps to try instead",
+        "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+        "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60da/live/e632b0b0-efca-11f1-a094-5fdc692f3e33.jpg",
+        "published": "Fri, 04 Dec 2026 14:15:13 GMT"
+      },
+      {
+        "source": "NIH News",
+        "headline": "NIH study finds exposure to fine particulate matter from wildfires may be associated with breast cancer risk - National Institutes of Health (NIH) | (.gov)",
+        "summary": "NIH study finds exposure to fine particulate matter from wildfires may be associated with breast cancer risk National Institutes of Health (NIH) | (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN0hDU1h1Rk80czNKYU9VQVBBSGctQk9Wb19NcUhXYVpvTnMwb0JEOVhDd2hnYWl4eHB5Y3BMTklLVGRqd1UybUxZTUdWYmt6M2VPVU1RVkJVM2E0MWNsU044NWtaNmxWVnZCWVFyUWRpbmlSdWtkaFpZSDlmM3VSMl84T1ZFZHp0VXdwbU4teUFQeXd5SW1HMEpCYU02VHR6S3dJMWVmQWl4MHFWWjdmbzdfOUZQWkN6bk8xV251MEMxUDFXWkJ1MEtnZVhuVlZxckJsZU5MRWo?oc=5",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 14:15:07 GMT"
+      },
+      {
+        "source": "BBC Entertainment",
+        "headline": "Celine Dion announces first UK concerts for eight years",
+        "summary": "The Canadian superstar recently made an acclaimed comeback after health problems.",
+        "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6724/live/68496190-efd8-11f1-a14b-41252eb5a417.jpg",
+        "published": "Fri, 04 Dec 2026 12:01:14 GMT"
       },
       {
         "source": "BBC Health",
-        "headline": "Health board reintroduces mandatory face masks as flu cases rise",
-        "summary": "The measures come as flu numbers rose by nearly 40% in the last week of November, according to the latest data from Public Health Scotland.",
-        "url": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21ea/live/c686c6c0-ef11-11f1-bd44-5519a705eaf5.jpg",
-        "published": "Thu, 03 Dec 2026 12:09:29 GMT"
+        "headline": "Hospital doors destroyed when car ploughed into them still broken 3 years on",
+        "summary": "A car crashed through the main entrance to the hospital in 2023 but the revolving door still has not been replaced.",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnw27k2yzo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e7/live/29784330-efc1-11f1-a094-5fdc692f3e33.jpg",
+        "published": "Fri, 04 Dec 2026 10:01:02 GMT"
       },
       {
         "source": "BBC Health",
-        "headline": "Got the winter itch? Here's why - and how to treat it",
-        "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
-        "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdc9/live/29d8f880-ef0b-11f1-bd44-5519a705eaf5.jpg",
-        "published": "Thu, 03 Dec 2026 11:22:38 GMT"
+        "headline": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
+        "summary": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
+        "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45ea/live/e5aac1d0-495f-11f1-8cde-350b393d70a2.png",
+        "published": "Fri, 04 Dec 2026 06:07:31 GMT"
       },
       {
-        "source": "Ars Technica",
-        "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-        "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-        "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-        "published": "Wed, 02 Dec 2026 19:21:36 +0000"
-      },
-      {
-        "source": "Associated Press",
-        "headline": "Haiti opens new public hospital in major triumph over violent gangs - AP News",
-        "summary": "Haiti opens new public hospital in major triumph over violent gangs AP News",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmI4T2QyaWR6eTVzcmtORUhLdHZQUm9mNFkxVno5Rm1pTzBIUDg5MnNHb2t1SDhSYlctTjEyZEhVLTBkRC1VWXV1YzN4XzI0WkNFaDBzekNiTHJOY1h3WTI2UWxmQk14by1lb0FydU42Q2ExQ1BVNUN5THFQWEcxQlVzQUQxT3d3dFY1WE5mbXhlZ0UxYmJPNmdGakQ?oc=5",
+        "source": "Wisconsin Public Radio",
+        "headline": "Sheboygan closes mental health drop-in center due to budget challenges",
+        "summary": "A county-funded drop-in center for people with mental health challenges and a lack of resources closed this week.",
+        "url": "https://www.wpr.org/news/sheboygan-closes-mental-health-drop-in-center-budget-challenges",
         "image": "",
-        "published": "Thu, 03 Dec 2026 05:53:00 GMT"
-      },
-      {
-        "source": "ScienceDaily Mind & Brain",
-        "headline": "Ultra-processed foods may change your brain in just two weeks",
-        "summary": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate more even when they weren't hungry. These effects were not observed in slightly older adults, despite the brain continuing to mature well into the 20s.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
-        "image": "",
-        "published": "Wed, 02 Dec 2026 07:13:08 EST"
+        "published": "Fri, 04 Dec 2026 11:00:00 +0000"
       },
       {
         "source": "Smithsonian",
-        "headline": "New Analyses Further Fuel Debate Over Whether a Common Weedkiller Can Cause Cancer, Which EPA Previously Said Poses No Health Risks",
-        "summary": "Researchers and government agencies continue to disagree over whether glyphosate—one of the most common herbicides in the United States—should be considered a carcinogen. The EPA is currently reassessing its classification of the chemical",
-        "url": "https://www.smithsonianmag.com/smart-news/new-analyses-further-fuel-debate-over-whether-a-common-weedkiller-can-cause-cancer-which-epa-previously-said-poses-no-health-risks-180989965/",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/C6yQ5_FrZB2rvlUMPJdaFCf291w=/420x240/filters:focal(1632x1228:1633x1229)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9f/53/9f53d6d7-b66b-434b-8792-d36d0a093bf9/for_weeding_choose_glyphosate.jpg",
-        "published": "Wed, 02 Dec 2026 17:07:28 +0000"
+        "headline": "Researchers Released 32 Million Lab-Bred Mosquitoes in Brazil, Which Helped Reduce Cases of Dengue and Other Diseases Among Kids",
+        "summary": "Mosquitoes spread several viruses, including those that cause dengue, chikungunya and Zika in humans. But infecting the insects with a special bacterium can lower disease transmission",
+        "url": "https://www.smithsonianmag.com/smart-news/researchers-released-32-million-lab-bred-mosquitoes-in-brazil-which-helped-reduce-cases-of-dengue-and-other-diseases-among-kids-180989975/",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/C90gtMdvwhjZdpdQI6-wISG0X4M=/420x240/filters:focal(2304x1733:2305x1734)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/93/9e/939e0f13-a67b-4b16-9fd0-9549adea3099/mosquito.jpg",
+        "published": "Thu, 03 Dec 2026 20:21:16 +0000"
       },
       {
-        "source": "ScienceDaily Mind & Brain",
-        "headline": "Memory loss may not be the first warning sign of Alzheimer’s",
-        "summary": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overactive brain circuit restored cognitive flexibility and reduced the buildup of Alzheimer’s-related amyloid-beta.",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+        "source": "NIH News",
+        "headline": "Patient-derived cancer models mirror drug response rates in human clinical trials - National Institutes of Health (NIH) | (.gov)",
+        "summary": "Patient-derived cancer models mirror drug response rates in human clinical trials National Institutes of Health (NIH) | (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTdyRnBmUW9Jcm0xNzJVQ0Q3NERPcndNeWtyeGgwd2I1ZUNWdUdIeDhpY0l6RG5GLVJOakhqRnQzcUFKMUh4cEY2d1hzZkRZNWR4YjN0b0Jrb3g3QzcyWF9ScVU5OFlQR3kzaUdhRFIwWkZmWWVCRXBMUHAxWE8zVXREZ1FXejhtQWpQSFBOSUluRE5aZmFyNEsyd1RXRklMeUZVQ19TZnpqcmJkWkw3TWVBVVRKVmQ3MzlnV3ZZZVU3QQ?oc=5",
         "image": "",
-        "published": "Sun, 29 Nov 2026 08:17:14 EST"
+        "published": "Fri, 04 Dec 2026 13:40:50 GMT"
       }
     ],
     "entertainment": [
       {
-        "source": "Taylor Fashion",
-        "headline": "Taylor Swift Is Putting Her Stamp on Awards Season Dressing - Vogue",
-        "summary": "Taylor Swift Is Putting Her Stamp on Awards Season Dressing Vogue",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbkZsWUVvZ3pXQnVpZFBXd01MeFk2bzhyTnpDUkFHYkdkc2UxeFA5UFRmdDhKMzZfRDc4Tko1Rll1V1l3ZXdBR05TQkFvbThTQ3ctS2loNXZrX2lLY010LTlRYUdJcThlN0RrX3JaWHR6U3Q0Z1NkZ1FIalBPbFYtVmk3WFlvSHpF?oc=5",
+        "source": "BBC US & Canada",
+        "headline": "Taylor Swift addresses why she has not released photos of her wedding dress",
+        "summary": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said.",
+        "url": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8206/live/eb394850-efcd-11f1-a094-5fdc692f3e33.jpg",
+        "published": "Fri, 04 Dec 2026 00:51:56 GMT"
+      },
+      {
+        "source": "BBC World",
+        "headline": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+        "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+        "published": "Fri, 04 Dec 2026 12:00:42 GMT"
+      },
+      {
+        "source": "MIT Technology Review",
+        "headline": "Here’s how AI is hijacking the drug industry from the inside",
+        "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
         "image": "",
-        "published": "Wed, 02 Dec 2026 18:42:58 GMT"
-      },
-      {
-        "source": "Taylor Fashion",
-        "headline": "Taylor Swift is glowing in pink mini dress with sparkling wedding rings on display - HELLO!",
-        "summary": "Taylor Swift is glowing in pink mini dress with sparkling wedding rings on display HELLO!",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZENGUzZRekVRU2RhVFU0WGNoekRTVnA3dURISm9QTlhwcTFFbGVfLXVqWWJVMmtTTGRLODVBRVk1eDBTT1BDRndWb0tVbWp1c1JZLWhGdEFlLVV6OWRXNjdobkE4aXNMYm0wLUwxLWc3TExMY3dzM2dKRW04RjlLTkFJQzBIRnFqUE1JM1VrYzdLN3phX290a1ZHTGd4d0V3Y3E3SzhnSHNSZk5WN1dmWWFWdkVKY0ZoQVJOTzBPdTc?oc=5",
-        "image": "",
-        "published": "Thu, 03 Dec 2026 05:16:02 GMT"
-      },
-      {
-        "source": "NPR Music",
-        "headline": "Paul McCartney looks back: 'These little memories, I do love them'",
-        "summary": "McCartney looks back on his early life in post-war Liverpool, bonding with John Lennon over the loss of their moms and, later, breaking up with The Beatles. His new album is The Boys of Dungeon Lane.",
-        "url": "https://www.npr.org/2026/12/03/nx-s1-6054030/paul-mccartney-beatles",
-        "image": "",
-        "published": "Thu, 03 Dec 2026 05:00:00 -0500"
-      },
-      {
-        "source": "BBC Entertainment",
-        "headline": "Brit Awards spotlights next big stars with Critics' Choice nominees",
-        "summary": "Three artists have been shortlisted for the award which showcases up-and-coming talent.",
-        "url": "https://www.bbc.co.uk/news/articles/cvde164y7ypjo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ffe/live/e03059a0-ee77-11f1-b90e-97940d1d4fba.jpg",
-        "published": "Wed, 02 Dec 2026 18:51:26 GMT"
-      },
-      {
-        "source": "Taylor Alert",
-        "headline": "Taylor Swift Award Speech at THR's Women in Entertainment Brunch: Read - Billboard",
-        "summary": "Taylor Swift Award Speech at THR's Women in Entertainment Brunch: Read Billboard",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObmVnRzN2OFZuVkFPVjdZY0RtSTdHSWNYdm42cUJqSnJWYXVkd3ZBU3BYcWhoUVZnM3RNcUloUWxyZGxuRHVlSFZ1RTA4WDdsa0dITUZ5NlEyWlpnQ3ZRUFNBRl9FRnM4RmFMVzNxZlJQMzFobzNyZC1yUFFjaVVpVFdZX0xROUtnU1pmMDY1RXZ0ZUxRZHlvN3VaaDFmejN3cl9tWVlPVWUzOVhadU9J?oc=5",
-        "image": "",
-        "published": "Wed, 02 Dec 2026 21:11:13 GMT"
-      },
-      {
-        "source": "BBC Entertainment",
-        "headline": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
-        "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
-        "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61e0/live/633b8b00-ee35-11f1-9d3a-1beaa81e5006.jpg",
-        "published": "Wed, 02 Dec 2026 12:59:18 GMT"
+        "published": "Fri, 04 Dec 2026 10:00:00 +0000"
       },
       {
         "source": "Variety",
-        "headline": "‘November 1963’ Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It",
-        "summary": "If the conspiracy laid out by \"November 1963\" were true, and the Warren Commission had affirmed the scenario the movie presents, then the Warren Report would only be about 15 pages long. Because that’s how sketchy and basic and grade-Z-thriller slipshod \"November 1963\" is.",
-        "url": "https://variety.com/2026/film/reviews/november-1963-review-john-travolta-1236963268/",
-        "image": "https://variety.com/wp-content/uploads/2026/11/MixCollage-26-Nov-2026-11-06-AM-9602.jpg",
-        "published": "Thu, 03 Dec 2026 13:00:00 +0000"
+        "headline": "BuzzFeed TV Is Coming: Here’s Byron Allen’s Plan to Reinvent Struggling Company as Free Streaming Platform",
+        "summary": "Byron Allen earlier this year snapped up BuzzFeed, a once high-flying digital media company, for a song and soon afterward laid off more than one-third of its employees. Now he’s rebranding Allen Media Group’s existing Local Now news, weather and entertainment streaming service as “BuzzFeed TV” — stirring original BuzzFeed video content into the mix,",
+        "url": "https://variety.com/2026/tv/news/buzzfeed-tv-launch-free-streaming-byron-allen-localnow-1236965638/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/BuzzFeed-TV.png",
+        "published": "Fri, 04 Dec 2026 14:00:00 +0000"
       },
       {
-        "source": "Ars Technica",
-        "headline": "Our 24 favorite Michael Caine performances",
-        "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-        "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg",
-        "published": "Wed, 02 Dec 2026 21:59:12 +0000"
+        "source": "BBC Entertainment",
+        "headline": "Designer Sir Paul Smith pledges estate to foundation",
+        "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+        "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg",
+        "published": "Fri, 04 Dec 2026 12:37:44 GMT"
+      },
+      {
+        "source": "BBC Entertainment",
+        "headline": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+        "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
+        "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/841e/live/48028b60-efc8-11f1-99a1-253766e7ad8b.jpg",
+        "published": "Fri, 04 Dec 2026 11:44:26 GMT"
+      },
+      {
+        "source": "BBC Entertainment",
+        "headline": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+        "summary": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
+        "url": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e4/live/7c8a9520-ef38-11f1-8877-c55f6d31b950.jpg",
+        "published": "Thu, 03 Dec 2026 18:44:02 GMT"
+      },
+      {
+        "source": "Pitchfork",
+        "headline": "Kruder & Dorfmeister Return With First-Ever Album of New Music",
+        "summary": "Listen to the Austrian dance titans’ “Play With Me”",
+        "url": "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music/",
+        "image": "https://media.pitchfork.com/photos/6b12bea086aecf8f3346057d/master/pass/kruder-dorfmeister.jpg",
+        "published": "Fri, 04 Dec 2026 14:39:54 +0000"
       }
     ],
     "animals": [
       {
-        "source": "BBC World",
-        "headline": "Botswana investigates deaths of over 40 elephants after water pump failure",
-        "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-        "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg",
-        "published": "Thu, 03 Dec 2026 11:58:17 GMT"
+        "source": "Variety",
+        "headline": "‘The Tiger Who Came to Tea’ Returns to London’s West End in August",
+        "summary": "“The Tiger Who Came to Tea” is returning to London’s West End next summer. The Olivier Award-nominated production is based on Judith Kerr’s iconic children’s book of the same name. Adapted and directed by David Wood, Kerr’s tea-guzzling tiger comes to life at Theatre Royal Haymarket in London with sing-a-long songs, magic moments and interactive",
+        "url": "https://variety.com/2026/theater/global/the-tiger-who-came-to-tea-london-west-end-1236965607/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Tiger-Who-Came-to-Tea-London.jpg",
+        "published": "Fri, 04 Dec 2026 12:21:33 +0000"
+      },
+      {
+        "source": "BBC US & Canada",
+        "headline": "Watch: World's largest wildlife crossing opens in California",
+        "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+        "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ef4b/live/48c685d0-ef53-11f1-99b6-a35a62fa4264.jpg",
+        "published": "Thu, 03 Dec 2026 20:03:29 GMT"
       },
       {
         "source": "BBC Science",
-        "headline": "Surfers, sinkholes and rescue missions - California battered by storms",
-        "summary": "A slow-moving winter storm brought life-threatening flash flooding to parts of southern California.",
-        "url": "https://www.bbc.co.uk/news/videos/c61wr92rdpnjo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed52/live/403834a0-ee6c-11f1-99b6-a35a62fa4264.jpg",
-        "published": "Wed, 02 Dec 2026 16:27:36 GMT"
+        "headline": "Two people and dog rescued from fast moving floodwaters in Arizona",
+        "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
+        "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
+        "published": "Fri, 04 Dec 2026 14:52:51 GMT"
       },
       {
-        "source": "Mental Health",
-        "headline": "UCT study explores how psychiatric service dogs support people living with mental illness - Cape Town ETC",
-        "summary": "UCT study explores how psychiatric service dogs support people living with mental illness Cape Town ETC",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmdtSXpPRGhiTmNnQlJBSUxMTGZtOTUzbThYcmIyLWhhSlV5dTFnT3drVk5yTkNSdEpGbDJTVWFaQlBxaFlwR0Y4Smpudjhza0FlLU8wTFVjcXRLaklEOFl6QzVVZHNqRWREb1NSRF9XVzItWHkwMVNCZzljMW1MWWRMV2drZHFhZ0RGQ211TTFZOHZucE11YWJRbDBpQWliU19lR3AxWDkweUVqNnhSQWZESE5uZGVYNUd6aWF6NzI?oc=5",
-        "image": "",
-        "published": "Thu, 03 Dec 2026 08:00:44 GMT"
+        "source": "BBC Science",
+        "headline": "Dolphin sightings off west coast of Scotland reach record levels",
+        "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
+        "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4985/live/4cab60f0-ef2e-11f1-be88-69bb4f9f977b.jpg",
+        "published": "Fri, 04 Dec 2026 11:56:19 GMT"
       },
       {
-        "source": "Animals",
-        "headline": "200+ animals found dead after storm hits Camarillo - NBC Los Angeles",
-        "summary": "200+ animals found dead after storm hits Camarillo NBC Los Angeles",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVU1CUk43SUk5R1Z5elExRVQ5bms2R3NYeDJGTEVWZ3JMWXRfRG1tcWtsTUVGdC11dUtyVUUxdjlaZHMyLWNjZ1VpazlCb1ZBOFNzbUpscUhDd2o2a2lZeW84N2t0WFZjbXpXUm85V05Ybk9CZTROQ2hzWDZTdXNkX3N0aHVwek85UHpuOTQzcTI4ZFJ4REVnWmlVNmNza3R50gGoAUFVX3lxTE9SbnFWM2xzeC1YRHJ5S1hjamtteXlvWlBzeTJfWWs2X25WOGlLbGJkcGRuYy1YV2pYQ2pVYW9oeWFDMFUtM1dINy15R2dTTFVJWjcwQktEb2hqLUJWc0FIRzN6cHFGMXNlQzhSbWVVXzh0NXd2emRnQnVTVXFsSDhuREMxNzdmc09YU0N2bVFEWUNyNmtHbVV5NDdvMENyS2wtbThhdlZpTQ?oc=5",
+        "source": "NPR",
+        "headline": "Frozen bits of bats could harbor hints about the next spillover virus",
+        "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
         "image": "",
-        "published": "Thu, 03 Dec 2026 05:25:11 GMT"
-      },
-      {
-        "source": "Channel 3000",
-        "headline": "Over a freeway near Los Angeles, animals can roam safely thanks to world's largest wildlife crossing - Channel 3000",
-        "summary": "Over a freeway near Los Angeles, animals can roam safely thanks to world's largest wildlife crossing Channel 3000",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGJPT1YxVmlxbGpoRVRNMTljaVBwS016Nk1jSWh4bnRkMGJCaDRDZjNuYy1pWnh1LUUxVmpfbUl6dEpHS2lycmI3MVVRYlBVc2VkblRYR0tMcEhmSVhqRUkxWjdvcVhYLXE5YUNPYjZZblJLcUxUaDJvSWt1aU5qQVV2R1Z0ak1oT2tzUXgyeVhYeWhtRXBnNmdrQ0FydVJPckJxOE5XZUpaT0FqaHBvLTRFSWVXRmprV3htQ2VMS1lQaWdGX0UxV0pPY1RPWk5fc19lRWNrYmZKRERTQVRlSU4wVDF1bUtBTTB1Wi1peC03ZmR0ZXpuLVkzQ0hlYjZ1S1E?oc=5",
-        "image": "",
-        "published": "Thu, 03 Dec 2026 01:22:00 GMT"
-      },
-      {
-        "source": "Mongabay",
-        "headline": "Americas’ largest monkey faces sharp decline in the Brazilian mountains - news - Mongabay",
-        "summary": "Americas’ largest monkey faces sharp decline in the Brazilian mountains news - Mongabay",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2ZmYUJSUmNvdmV3dEZ0blMwRl9yVWdVTVljOExkS2FoNnBRZXpCWmtHa3FCZlowTjZQLUhUNVZ5VlpodFo4Vjl5dE9nMHMzaFRodHpxdnZFRVFmc1VPNjRfb2VXcmE1b1c1NDhJRm9sR191T2RSNFFhUDFtT2lPNnh5RmtYMlJGQ0FRUnhnakFYS2VnaENrRmRGZGFNNFhadDdOSzFMSVHSAa4BQVVfeXFMTzgzaFcxLVZRZE5PSEtvRFVfRE9pSDUyMGdfY2ZmbXh4S1h2Y05ka2o5MzdfU1BrTmZqUmdiY3BXYmFwV1RnSEhObEJFTTRfNUtvQ3g3cXJPLWhmaVk4bnBXY2xDWXhGS1hybjBXSnRRQ3VEZy1VNWtKejgwb2p3dUtTc2FGN1BBQjBJUDNpUXVuVnNGemlKUGliZG82VGNYQmo2QmU2cjNXX3NzZ2hB?oc=5",
-        "image": "",
-        "published": "Wed, 02 Dec 2026 23:07:41 GMT"
+        "published": "Fri, 04 Dec 2026 05:58:32 -0500"
       },
       {
         "source": "Animals",
-        "headline": "Big Dog Ranch Rescue launches hotline for animal abuse - Florida Weekly",
-        "summary": "Big Dog Ranch Rescue launches hotline for animal abuse Florida Weekly",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFQ5VkROUUtscUtvaDZPakQ2RXdvTThQWkN2aTVuTmNxbzBkNWN6SGxYcGpuWGx5X2JpSldQZjlrdEFremdjNnlHemJzcTFieXNZWURCVTU0Q3RfeHE5Z2lhTmozZHN2UmJUU0dDWlVTdFZSczROLVFJTU9VMHVmaGpYMl9XMnZKQ1RlQmxYUUFsYXRIeVhPR3R3SXB5RlV2amJGZVFKaW5WTzFCekZDSjZ3X0RIX0ROclRONl82RlRlMlZBUUtPZ2FSMVMtQXpCM3BsWUl1V1FiZXBOMTV2cFhNb3oxQQ?oc=5",
+        "headline": "308 Animal Protection Organizations Urge Democratic Leaders to Sideline Deeply Flawed Farm Bill - Center For A Humane Economy",
+        "summary": "308 Animal Protection Organizations Urge Democratic Leaders to Sideline Deeply Flawed Farm Bill Center For A Humane Economy",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNclp5c2tnOXRwbDJ4aTl3Mkx4QklHLXNYT1NiZmZDMEluRC01TXduV2dEXzUxN25CZjVVRVQ0aGg5dnhqVmh6LXc5bEJqNHVyd0FkWDFKWDhBam92a1FrdnNJbEJaZGlmemNiR3o3Sm5ZejExNkVGNjd5RzFHMXdOQ0s1a3RLVEdnaGw3NV9SaHRSQ28wdFQ4amViaXFiMVBUSThqVUQxQ2xpWTFEOVJWVWpMdjZlZkFETF9fWXMzdUtrMkxHekJtRERfYnI?oc=5",
         "image": "",
-        "published": "Wed, 02 Dec 2026 22:30:00 GMT"
+        "published": "Wed, 02 Dec 2026 20:31:27 GMT"
       },
       {
         "source": "Animals",
-        "headline": "Owner of controversial Yukon animal sanctuary in legal trouble again - CBC",
-        "summary": "Owner of controversial Yukon animal sanctuary in legal trouble again CBC",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNak5lcmdWcEJmV0NiMlp1Qnl1WmZHVEJma3J3WGs2TFhvNkhTOWlvQk45ZFV4a3NaeTBRRld6dWR0ZEhubVRMcmJ4NEU4c2ZHUEotSGswS2diaEkzM0dzSXItMkpFclBRVmF2RTZaZDF6TlZjLV9DTmVfeEVjb3ZnZFVtQy1ycXR4WnRRbWtLcGp3RDN2TFVfdElIZFlVd1k?oc=5",
+        "headline": "Victoria Authorities Seize Wombat During Wildlife Shelter Raid - www.suaralandak.co.id",
+        "summary": "Victoria Authorities Seize Wombat During Wildlife Shelter Raid www.suaralandak.co.id",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaeG9OVVVPc1htaXA3aUs5UUhCMlloSGlSMWV3WmFGZERMZFVyZVFLMDNDb0JZQzFCal94YlpWQkhQOUFIZFBZb25BQXIzYkw0aGZHd1hQLUdMcnJZUG9KeWlVc3o1TldnVkhORWJn?oc=5",
         "image": "",
-        "published": "Wed, 02 Dec 2026 21:56:50 GMT"
+        "published": "Fri, 04 Dec 2026 04:02:41 GMT"
+      },
+      {
+        "source": "Animals",
+        "headline": "Wildlife carer shocked as authorities raid her home and seize wombat - ABC News & Headlines – Australian Broadcasting Corporation",
+        "summary": "Wildlife carer shocked as authorities raid her home and seize wombat ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVUpwbllCc0xJeWFvN3V0Z2RpemxZb3hWYzJjMmV4bzFSdWFWQ0REcHZZZmYxS3FwUXZzTm5UU3BwR1VTZGZTeFoybzFEOWRNM3lKaktVWVM1Y3BWempfUGpaajZGOE80b2ZZVDVrZ3RCN1V0Z1ZPSFpjb01PWDNXcVVLdlNFSjBUTUtGYXhBZlNRVDMwaGNKRzIydlVyTnBPMjYtYm96alhiclpicVRLdm1n?oc=5",
+        "image": "",
+        "published": "Fri, 04 Dec 2026 01:51:41 GMT"
       }
     ],
-    "wonderful": [
-      {
-        "source": "Good News Network",
-        "headline": "Hundreds Show Up to Honor Army Veteran Who Died Without Relatives (WATCH)",
-        "summary": "An Army veteran who died at 94 was given a remarkable send-off by hundreds of strangers, many of them fellow veterans, who showed up in the cold to make sure he wasn’t laid to rest alone. “I just started crying when I pulled in,” to the cemetery, said the funeral’s organizer Kimberly Ware, who estimated",
-        "url": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/",
-        "image": "",
-        "published": "Wed, 02 Dec 2026 16:30:17 +0000"
-      },
-      {
-        "source": "Good News Network",
-        "headline": "The Boys and the Bees Finds Joy, Wonder and a Little Bravery on a Georgia Farm",
-        "summary": "JoyDrops champions awards-eligible documentary shorts about joy, a counterweight to a category often dominated by tragedy. Good News Network has partnered with JoyDrops to spotlight these films and talk with the filmmakers behind them. “I really wanted to make something that centered just the beauty of a family that is healthy and whole and full",
-        "url": "https://www.goodnewsnetwork.org/the-boys-and-the-bees-finds-joy-wonder-and-a-little-bravery-on-a-georgia-farm/",
-        "image": "",
-        "published": "Wed, 02 Dec 2026 15:10:07 +0000"
-      },
-      {
-        "source": "Good News Network",
-        "headline": "Charities Set to Receive Billions as Warren Buffett (‘the People’s Billionaire’) Makes Good on Promise",
-        "summary": "While the world remembers Warren Buffett as one of history’s most successful stock pickers, and the man who transformed a struggling textile company into a trillion-dollar business conglomerate—his final decades were defined by a quieter and more radical ambition: giving nearly all of it away with his persistent philanthropy. Upon his death Tuesday, nearly all",
-        "url": "https://www.goodnewsnetwork.org/warren-buffett-philanthropy/",
-        "image": "",
-        "published": "Wed, 02 Dec 2026 14:01:30 +0000"
-      }
-    ]
+    "wonderful": []
   },
-  "wonderful": {
-    "source": "Good News Network",
-    "headline": "Hundreds Show Up to Honor Army Veteran Who Died Without Relatives (WATCH)",
-    "summary": "An Army veteran who died at 94 was given a remarkable send-off by hundreds of strangers, many of them fellow veterans, who showed up in the cold to make sure he wasn’t laid to rest alone. “I just started crying when I pulled in,” to the cemetery, said the funeral’s organizer Kimberly Ware, who estimated",
-    "url": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/",
-    "image": "",
-    "published": "Wed, 02 Dec 2026 16:30:17 +0000"
-  },
-  "capybara_message": "There is no prize for answering every question before anyone else has tried thinking.",
+  "wonderful": null,
+  "capybara_message": "If the plan depends on you never getting tired, the plan is garbage.",
   "personalization": {
     "active_feedback_signals": 248,
     "profile_updated_at": "2026-08-17T12:10:17.367Z"

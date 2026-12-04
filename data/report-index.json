@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-03.json",
-  "report_date": "2026-12-03",
-  "generated_at": "2026-12-03T13:32:09.224409+00:00",
-  "edition_count": 141,
+  "latest": "data/archive/2026-12-04.json",
+  "report_date": "2026-12-04",
+  "generated_at": "2026-12-04T14:57:07.015178+00:00",
+  "edition_count": 142,
   "editions": [
+    {
+      "report_date": "2026-12-04",
+      "generated_at": "2026-12-04T14:57:07.015178+00:00",
+      "path": "data/archive/2026-12-04.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
+      },
+      "story_count": 65,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 0
+      }
+    },
     {
       "report_date": "2026-12-03",
       "generated_at": "2026-12-03T13:32:09.224409+00:00",
