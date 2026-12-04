@@ -1,21 +1,21 @@
 {
   "latest": "data/archive/2026-12-04.json",
   "report_date": "2026-12-04",
-  "generated_at": "2026-12-04T16:25:31.461382+00:00",
+  "generated_at": "2026-12-04T18:01:46.564836+00:00",
   "edition_count": 142,
   "editions": [
     {
       "report_date": "2026-12-04",
-      "generated_at": "2026-12-04T16:25:31.461382+00:00",
+      "generated_at": "2026-12-04T18:01:46.564836+00:00",
       "path": "data/archive/2026-12-04.json",
       "top_story": {
-        "source": "BBC World",
-        "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
+        "source": "NPR",
+        "headline": "Planes drop leaflets over Havana calling for free Cuban elections",
+        "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+        "image": "assets/images/clementine-madison-morning.webp"
       },
-      "story_count": 65,
+      "story_count": 68,
       "section_counts": {
         "local": 8,
         "must-know": 8,
@@ -24,7 +24,7 @@
         "wellbeing": 8,
         "entertainment": 8,
         "animals": 8,
-        "wonderful": 0
+        "wonderful": 3
       }
     },
     {
