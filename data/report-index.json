@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-04.json",
-  "report_date": "2026-12-04",
-  "generated_at": "2026-12-04T19:44:24.007189+00:00",
-  "edition_count": 142,
+  "latest": "data/archive/2026-12-05.json",
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05T15:43:03.244911+00:00",
+  "edition_count": 143,
   "editions": [
+    {
+      "report_date": "2026-12-05",
+      "generated_at": "2026-12-05T15:43:03.244911+00:00",
+      "path": "data/archive/2026-12-05.json",
+      "top_story": {
+        "source": "Reuters",
+        "headline": "Hegseth says War Powers deadline doesn't apply because of ceasefire with Iran - ABC News - Breaking News, Latest News and Videos",
+        "summary": "Hegseth says War Powers deadline doesn't apply because of ceasefire with Iran ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZElKVHNBaXdxX0NidU5zQ2haanZfZTVsakdEQ19MdEVuUjdzTkcyZkpwRjlzWnF6dHkteFRMV3AyVDJXWmhZbG9JUWlqV1pfX3dlZmNjaFQ3MUlNeVVXa2ZWY1VtU2g3SEE0RlZpVDhSSHRnX254QVg5cGM0VzBQT1ktb0ZsTE84blBad3NGdFB3ejY2UmNmYUs2cVo5NkJrci1kWUJTM195RktOTFo1UNIBtgFBVV95cUxNaUdKVmtvZTNaTms5eHpiSl9yUElmWUtsSFl5cTBwUEs2T2dvempUOGZBZFhkOUU0c2lqeDdtcF9LSFpZZ0NmeklUZmpKRU10YU1wbnVxY2JFc3dmLUE3c2ItZF8yWHlhcU1SZjNSMnZER29nUldiR2R3RVhIb2llcXM1dFVQNmNoWU5FMG0zZDMxSkExUnM2Mmh3eFdJazB1em1GaEV6cmJYc0poTXVLY2xya2paZw?oc=5",
+        "image": "assets/images/clementine-madison-morning.webp"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-04",
       "generated_at": "2026-12-04T19:44:24.007189+00:00",
