@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-05.json",
-  "report_date": "2026-12-05",
-  "generated_at": "2026-12-05T19:20:18.509529+00:00",
-  "edition_count": 143,
+  "latest": "data/archive/2026-12-06.json",
+  "report_date": "2026-12-06",
+  "generated_at": "2026-12-06T15:44:30.309433+00:00",
+  "edition_count": 144,
   "editions": [
+    {
+      "report_date": "2026-12-06",
+      "generated_at": "2026-12-06T15:44:30.309433+00:00",
+      "path": "data/archive/2026-12-06.json",
+      "top_story": {
+        "source": "BBC US & Canada",
+        "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d908/live/4c44dbf0-f168-11f1-b77b-cf755c7e0b43.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-05",
       "generated_at": "2026-12-05T19:20:18.509529+00:00",
