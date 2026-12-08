@@ -1,12 +1,12 @@
 {
   "latest": "data/archive/2026-12-08.json",
   "report_date": "2026-12-08",
-  "generated_at": "2026-12-08T21:24:13.339935+00:00",
+  "generated_at": "2026-12-08T22:26:38.492000+00:00",
   "edition_count": 146,
   "editions": [
     {
       "report_date": "2026-12-08",
-      "generated_at": "2026-12-08T21:24:13.339935+00:00",
+      "generated_at": "2026-12-08T22:26:38.492000+00:00",
       "path": "data/archive/2026-12-08.json",
       "top_story": {
         "source": "BBC US & Canada",
@@ -15,7 +15,7 @@
         "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg"
       },
-      "story_count": 68,
+      "story_count": 65,
       "section_counts": {
         "local": 8,
         "must-know": 8,
@@ -24,7 +24,7 @@
         "wellbeing": 8,
         "entertainment": 8,
         "animals": 8,
-        "wonderful": 3
+        "wonderful": 0
       }
     },
     {
