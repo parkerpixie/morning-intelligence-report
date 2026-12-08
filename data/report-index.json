@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-07.json",
-  "report_date": "2026-12-07",
-  "generated_at": "2026-12-08T00:33:26.854610+00:00",
-  "edition_count": 145,
+  "latest": "data/archive/2026-12-08.json",
+  "report_date": "2026-12-08",
+  "generated_at": "2026-12-08T18:39:02.610435+00:00",
+  "edition_count": 146,
   "editions": [
+    {
+      "report_date": "2026-12-08",
+      "generated_at": "2026-12-08T18:39:02.610435+00:00",
+      "path": "data/archive/2026-12-08.json",
+      "top_story": {
+        "source": "BBC US & Canada",
+        "headline": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+        "summary": "Mark Carney said he accepted a key defeat of his party in Montreal with \"humility\" after losing a seat to the left-leaning NDP in Monday's special election.",
+        "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg"
+      },
+      "story_count": 65,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 0
+      }
+    },
     {
       "report_date": "2026-12-07",
       "generated_at": "2026-12-08T00:33:26.854610+00:00",
