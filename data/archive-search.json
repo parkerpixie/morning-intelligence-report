@@ -1,60 +1,20 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T21:14:05.444199+00:00",
+  "generated_at": "2026-12-09T22:47:33.330736+00:00",
   "edition_count": 147,
-  "story_count": 9121,
+  "story_count": 9124,
   "stories": [
     {
-      "id": "f914bf3918cd1e0e",
-      "source": "BBC World",
-      "headline": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg",
-      "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "id": "b91ef9d022686f9e",
+      "source": "Variety",
+      "headline": "‘Dune: Part Three’ Review: Colossal Spectacle Enthralls in Denis Villeneuve’s Trilogy Closer, Even When the Story Ices Us Out",
+      "summary": "“Dune: Part Two” ended not on a cliffhanger, exactly, but on a note of baleful pause: Paul Atreides, long-prophesied messiah of the Fremen people, defeats the Padishah Emperor of the Known Universe, pledges to marry Irulan, daughter of said emperor, for political gain, and triggers a holy war in the process. You didn’t need to",
+      "url": "https://variety.com/2026/film/reviews/dune-part-three-review-1236969859/",
+      "canonical_url": "https://variety.com/2026/film/reviews/dune-part-three-review-1236969859",
+      "image": "https://variety.com/wp-content/uploads/2026/12/DUN3-14127-1.jpg",
+      "published": "Wed, 09 Dec 2026 22:00:00 +0000",
       "sections": [
-        "ai-tech",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-09",
-        "2026-12-08"
-      ],
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "appearances": 2
-    },
-    {
-      "id": "0b52197eaf6876ec",
-      "source": "Wisconsin News",
-      "headline": "Wisconsin Outdoor Economy Tops $12 Billion - Seehafer News",
-      "summary": "Wisconsin Outdoor Economy Tops $12 Billion Seehafer News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkhTT3ByMl9mcTlTWDVQLVV6bzJ2YlJWbTB3ZVFkV1k4di1zdlFvOG1NcmlRSUlkZWZNSXdvODhBVGtaSDZVQjVBaHJFOEpNLS00SmJLS05LZFNDOXNnUFFXNTdmbVhUZldLSi1ieU4zT3NNT1cyeTQwRDlTekkza293aEYtTFFhUFE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkhTT3ByMl9mcTlTWDVQLVV6bzJ2YlJWbTB3ZVFkV1k4di1zdlFvOG1NcmlRSUlkZWZNSXdvODhBVGtaSDZVQjVBaHJFOEpNLS00SmJLS05LZFNDOXNnUFFXNTdmbVhUZldLSi1ieU4zT3NNT1cyeTQwRDlTekkza293aEYtTFFhUFE",
-      "image": "",
-      "published": "Wed, 09 Dec 2026 17:48:39 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-09"
-      ],
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "appearances": 1
-    },
-    {
-      "id": "a43bdfb6d85e05aa",
-      "source": "Wisconsin News",
-      "headline": "Will Wisconsin lawmakers act to protect disability rights? - Civic Media",
-      "summary": "Will Wisconsin lawmakers act to protect disability rights? Civic Media",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZNd2pkU0JFcWJ5Z0RkT0hteDRpc3lxamdQS0tsWkhpNHV0RVI1ZG1CcXZtN3NsWGVrckpWTV9renhnZVVwTEhVVm54am0yLXN2Rlp4V2pmV19WX3R0RjRUVGNqX3dnd082UDAyalZvM1B4aG9CdGpFZ0s3bWVlQmRTeDJUS0I5ZnlEeDFOeWlnZlNReXo3VGpkcw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZNd2pkU0JFcWJ5Z0RkT0hteDRpc3lxamdQS0tsWkhpNHV0RVI1ZG1CcXZtN3NsWGVrckpWTV9renhnZVVwTEhVVm54am0yLXN2Rlp4V2pmV19WX3R0RjRUVGNqX3dnd082UDAyalZvM1B4aG9CdGpFZ0s3bWVlQmRTeDJUS0I5ZnlEeDFOeWlnZlNReXo3VGpkcw",
-      "image": "",
-      "published": "Wed, 09 Dec 2026 18:02:00 GMT",
-      "sections": [
-        "local"
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-09"
@@ -104,6 +64,25 @@
       "appearances": 2
     },
     {
+      "id": "ba3a90d8839283fd",
+      "source": "Wisconsin News",
+      "headline": "Warmest December in 25 years brings mixed news for Wisconsin farmers - NBC26",
+      "summary": "Warmest December in 25 years brings mixed news for Wisconsin farmers NBC26",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTW1JUGNaZmVaQWN0dHlsOERMWVkxcHRhajlsT3NTSGIzOVFpZzFFeS1vXzZtajZRUGZiNjNWU25ZWDNxQlBzazVTemY4ZXJjXzV0ZWk2aW9BNW5pWV85bXlJQWtvRks1ZXBKQWZHUGRLWVVXSGtubDJYWXBCOTFrSjRFWGJSMWpOb19PWFVRdGE3Zmg2LW1IRGFwczVCOXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTW1JUGNaZmVaQWN0dHlsOERMWVkxcHRhajlsT3NTSGIzOVFpZzFFeS1vXzZtajZRUGZiNjNWU25ZWDNxQlBzazVTemY4ZXJjXzV0ZWk2aW9BNW5pWV85bXlJQWtvRks1ZXBKQWZHUGRLWVVXSGtubDJYWXBCOTFrSjRFWGJSMWpOb19PWFVRdGE3Zmg2LW1IRGFwczVCOXc",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 19:21:46 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
       "id": "a7add5f7d04eb4bd",
       "source": "Ars Technica",
       "headline": "Vinyl in 2026: The state of an unlikely music-industry survivor",
@@ -114,44 +93,6 @@
       "published": "Wed, 09 Dec 2026 12:00:04 +0000",
       "sections": [
         "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-09"
-      ],
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "appearances": 1
-    },
-    {
-      "id": "94c427c433ccadce",
-      "source": "Variety",
-      "headline": "UFC CEO Dana White Called Barack Obama and Got a ‘Presidential Slapping’ After Fighter Said ‘Michelle Obama Is a Man’",
-      "summary": "UFC CEO Dana White made a personal mea culpa to former President Barack Obama the day after a UFC fighter insulted former first lady Michelle Obama as “a man” during the Freedom 250 match at the White House, White revealed during a podcast interview. “I called the president, and I said, ‘I’d like to apologize",
-      "url": "https://variety.com/2026/digital/news/ufc-dana-white-president-obama-reaction-michelle-obama-man-1236970308/",
-      "canonical_url": "https://variety.com/2026/digital/news/ufc-dana-white-president-obama-reaction-michelle-obama-man-1236970308",
-      "image": "https://variety.com/wp-content/uploads/2026/04/GettyImages-2222532072.jpg",
-      "published": "Wed, 09 Dec 2026 19:19:43 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-09"
-      ],
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "appearances": 1
-    },
-    {
-      "id": "9a6bb3b18c2802f6",
-      "source": "Medical Xpress",
-      "headline": "Tiny ion clouds help neurons grow and fire together - Medical Xpress",
-      "summary": "Tiny ion clouds help neurons grow and fire together Medical Xpress",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxWjcwTE55bnR6M1BaU2hWanIyNlI2TEhpSmN1VU1tSU1sN2t6VWJTengxdll6WktFQ0hkVmtyclFtT1F0dFdjcHNlQlhhd1dRTkVRXzI5anpRSUZQckY5VVd3ZDJsbFA1ZFZjVldETUo3NTl2Y1E?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxWjcwTE55bnR6M1BaU2hWanIyNlI2TEhpSmN1VU1tSU1sN2t6VWJTengxdll6WktFQ0hkVmtyclFtT1F0dFdjcHNlQlhhd1dRTkVRXzI5anpRSUZQckY5VVd3ZDJsbFA1ZFZjVldETUo3NTl2Y1E",
-      "image": "",
-      "published": "Wed, 09 Dec 2026 10:00:12 GMT",
-      "sections": [
-        "wellbeing"
       ],
       "report_dates": [
         "2026-12-09"
@@ -180,25 +121,6 @@
       "appearances": 1
     },
     {
-      "id": "1f2ea0a741bf901a",
-      "source": "Associated Press",
-      "headline": "The Latest: Supreme Court seems unlikely to block deportations to third countries - The Journal",
-      "summary": "The Latest: Supreme Court seems unlikely to block deportations to third countries The Journal",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORlJuaWFJOHdjdmdCX2FsNjVsZVdPU0x0V0o3M1VKczVuUm96SHFZSElpOHd2ZTJJdzRETWhQNll3OHVJQVpaVzMweFo1dmxlb1BZaEFiaUZZRnhpY1hwN0pybjgzOV93V1pBcXdTSzZYcDE0U04tUEJuYVM3ZkM2azJtRkpPVHl5V01zUVhNZnZXNXgzY21GUWlGc2lxalZ2R2E1WHRYRWk1NHAydFNrV2pUUlZTU3ljYXFkQzZaUThuZUI2cENPYXpoa2F1S2s4dUZjRERJYjFmLU5yUXc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORlJuaWFJOHdjdmdCX2FsNjVsZVdPU0x0V0o3M1VKczVuUm96SHFZSElpOHd2ZTJJdzRETWhQNll3OHVJQVpaVzMweFo1dmxlb1BZaEFiaUZZRnhpY1hwN0pybjgzOV93V1pBcXdTSzZYcDE0U04tUEJuYVM3ZkM2azJtRkpPVHl5V01zUVhNZnZXNXgzY21GUWlGc2lxalZ2R2E1WHRYRWk1NHAydFNrV2pUUlZTU3ljYXFkQzZaUThuZUI2cENPYXpoa2F1S2s4dUZjRERJYjFmLU5yUXc",
-      "image": "",
-      "published": "Wed, 09 Dec 2026 17:21:00 GMT",
-      "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-09"
-      ],
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "appearances": 1
-    },
-    {
       "id": "891fbb560beb8395",
       "source": "NPR",
       "headline": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
@@ -218,14 +140,14 @@
       "appearances": 1
     },
     {
-      "id": "b0e55734abe47759",
+      "id": "a23c8ea465f4e891",
       "source": "Taylor Fashion",
-      "headline": "Taylor Swift Switches Up Her Hairstyle, Revives Signature Look From 6 Years Ago - E! News",
-      "summary": "Taylor Swift Switches Up Her Hairstyle, Revives Signature Look From 6 Years Ago E! News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTzJmeGJ4SnZlVEFwNGJHZm1mdHM0eDQyc05Rd090WkFMcFZMY2pORUM0NkpRRjlXT2dsUU5EYUt5VXhIbWZOZ2h5VWtSOW81cXR3N3J0RmlrVTU4cjcwMkFLU0h2cE85VjhzTExidlo2VDR0S1Zpa21tRlB3WE9YMEJsUVg4dzRlUExxMjZMNnRfeDA3TExHQXBhcw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTzJmeGJ4SnZlVEFwNGJHZm1mdHM0eDQyc05Rd090WkFMcFZMY2pORUM0NkpRRjlXT2dsUU5EYUt5VXhIbWZOZ2h5VWtSOW81cXR3N3J0RmlrVTU4cjcwMkFLU0h2cE85VjhzTExidlo2VDR0S1Zpa21tRlB3WE9YMEJsUVg4dzRlUExxMjZMNnRfeDA3TExHQXBhcw",
+      "headline": "Taylor Swift’s Surprise Academy Appearance in Black Dress Has Everyone Saying the Same Thing - Yahoo",
+      "summary": "Taylor Swift’s Surprise Academy Appearance in Black Dress Has Everyone Saying the Same Thing Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGRJNDhHVC1Ydm1FRmxnTXNzd3ZZODNBYVY4cUlRa2dwaUxJWUJkYk5TTHlHcTBVM2VSMG45Y19lTlBnenRZdlRodWhadXZpaTZ5N28tRElkUW44Zk1VdWU1dEkwUkFiMjd5TUxTMDJZcnVsalJPbG53U2F5SWVjQ3kwa3BiVk10b0JJMkpNV1RGYk1nSmc5UEVFT1Awb3ltTXNhd1FoN09oV1RmbGxtcHh1NWhmeHJGUXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGRJNDhHVC1Ydm1FRmxnTXNzd3ZZODNBYVY4cUlRa2dwaUxJWUJkYk5TTHlHcTBVM2VSMG45Y19lTlBnenRZdlRodWhadXZpaTZ5N28tRElkUW44Zk1VdWU1dEkwUkFiMjd5TUxTMDJZcnVsalJPbG53U2F5SWVjQ3kwa3BiVk10b0JJMkpNV1RGYk1nSmc5UEVFT1Awb3ltTXNhd1FoN09oV1RmbGxtcHh1NWhmeHJGUXc",
       "image": "",
-      "published": "Wed, 09 Dec 2026 03:39:00 GMT",
+      "published": "Wed, 09 Dec 2026 11:51:43 GMT",
       "sections": [
         "entertainment"
       ],
@@ -256,25 +178,6 @@
       "appearances": 1
     },
     {
-      "id": "3414e2d22cd778c9",
-      "source": "B2B Marketing Ops",
-      "headline": "SurveyMonkey Brings Human Feedback into Google Gemini - Demand Gen Report",
-      "summary": "SurveyMonkey Brings Human Feedback into Google Gemini Demand Gen Report",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQWNFWF9PZ2lrTlU5cGFNVHBsNHlVX3ltWVBWbVFSamtZVGI2SXdGd0REVFdwaDU2ekloc0NmLThHNWtjQlMwbld5am85dDR4aTZKekZFeS1rTXF2UkJmOS00aHlXRTc5c3JUOGQyNDVGekI5ZlNvSTZ5OW5keXI1QTloZzZaOThpOHVoVXhXOHNISVRkcGVCTERVa3lpT1RBY2NUWXpyZk1KTGZfd3NaZFdqMFAyeXhP?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQWNFWF9PZ2lrTlU5cGFNVHBsNHlVX3ltWVBWbVFSamtZVGI2SXdGd0REVFdwaDU2ekloc0NmLThHNWtjQlMwbld5am85dDR4aTZKekZFeS1rTXF2UkJmOS00aHlXRTc5c3JUOGQyNDVGekI5ZlNvSTZ5OW5keXI1QTloZzZaOThpOHVoVXhXOHNISVRkcGVCTERVa3lpT1RBY2NUWXpyZk1KTGZfd3NaZFdqMFAyeXhP",
-      "image": "",
-      "published": "Wed, 09 Dec 2026 17:03:17 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-09"
-      ],
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "appearances": 1
-    },
-    {
       "id": "63ba732fc1667de0",
       "source": "Ars Technica",
       "headline": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
@@ -294,16 +197,16 @@
       "appearances": 1
     },
     {
-      "id": "61c6b7294c974b80",
-      "source": "Mental Health",
-      "headline": "Study finds no increased developmental disorder risk in children exposed to ADHD medication in pregnancy - The Eastleigh Voice",
-      "summary": "Study finds no increased developmental disorder risk in children exposed to ADHD medication in pregnancy The Eastleigh Voice",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdTJkVEdiaF9SSmZ5TmpyOEpSMllIVHRMSzZraFpfcUxSSXgyaXpFbk5YazNTNjRvZTRzMHMzMzlUQ2o2S2dRRXhibmVHcGhhdllrWlRyQTNMeHdja3FwMWtkZTI1OVZ5ZGlUOHN3MG5sRFgzdlNGUTBOeWRDc3VYT21ZaHBfZkZCd1hFMTlISllObGRIVFp5dDFpM1ZFaGVmeDBwSV9hNWhmRmlNYm5rbTkzRTJvVUY2ZXJRRVpILUg1VS1lUlM2em1ZdzNzY1hhMHhNZDg0QTZ3RWVVNHZicw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdTJkVEdiaF9SSmZ5TmpyOEpSMllIVHRMSzZraFpfcUxSSXgyaXpFbk5YazNTNjRvZTRzMHMzMzlUQ2o2S2dRRXhibmVHcGhhdllrWlRyQTNMeHdja3FwMWtkZTI1OVZ5ZGlUOHN3MG5sRFgzdlNGUTBOeWRDc3VYT21ZaHBfZkZCd1hFMTlISllObGRIVFp5dDFpM1ZFaGVmeDBwSV9hNWhmRmlNYm5rbTkzRTJvVUY2ZXJRRVpILUg1VS1lUlM2em1ZdzNzY1hhMHhNZDg0QTZ3RWVVNHZicw",
-      "image": "",
-      "published": "Wed, 09 Dec 2026 03:11:59 GMT",
+      "id": "4320f48f04ca08d8",
+      "source": "Ars Technica",
+      "headline": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
+      "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "canonical_url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spaceballs6-1152x648.jpg",
+      "published": "Wed, 09 Dec 2026 21:29:30 +0000",
       "sections": [
-        "wellbeing"
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-09"
@@ -323,25 +226,6 @@
       "published": "Wed, 09 Dec 2026 19:25:51 GMT",
       "sections": [
         "must-know"
-      ],
-      "report_dates": [
-        "2026-12-09"
-      ],
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "appearances": 1
-    },
-    {
-      "id": "7fe7b21405f4bd1e",
-      "source": "The Verge",
-      "headline": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
-      "summary": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs' models - OpenAI's GPT-Live voice model and Anthropic's Claude - into its Rivian Intelligence software platform. Drivers will be able to",
-      "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
-      "canonical_url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
-      "image": "",
-      "published": "2026-12-09T13:15:00-05:00",
-      "sections": [
-        "ai-tech"
       ],
       "report_dates": [
         "2026-12-09"
@@ -389,6 +273,63 @@
       "appearances": 1
     },
     {
+      "id": "e3289d9771fd1e04",
+      "source": "BBC Health",
+      "headline": "Named midwife for every woman in maternity overhaul",
+      "summary": "After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81c5/live/aa60bc10-f3e6-11f1-bdba-ebb1423ae681.jpg",
+      "published": "Wed, 09 Dec 2026 22:30:33 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
+      "id": "49c7635299bbbb65",
+      "source": "Customer Data",
+      "headline": "Move Fast, Pay Later: The Hidden Bill for Irresponsible Martech - CMSWire",
+      "summary": "Move Fast, Pay Later: The Hidden Bill for Irresponsible Martech CMSWire",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmVjdlNYT2tDRDZPWmpOWHg0V2t1X3F1b09PZ0MtUzNLcXBKVjhMT2Nqc1ZFY18xUUdjZW52aWNJODZuM29fRkhHWjFGNnA2THV3aFJPTTlyeUZ6aTYybGdqOXh6SG1MWXNQTERqUVFSNmlTN3cwN1kxRWVsakcxRVZQZ1VhcEVjd1Z6VE1rcjdXSDBzeTdVOUt2M0lzaWRzZW82Ukd6Zw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmVjdlNYT2tDRDZPWmpOWHg0V2t1X3F1b09PZ0MtUzNLcXBKVjhMT2Nqc1ZFY18xUUdjZW52aWNJODZuM29fRkhHWjFGNnA2THV3aFJPTTlyeUZ6aTYybGdqOXh6SG1MWXNQTERqUVFSNmlTN3cwN1kxRWVsakcxRVZQZ1VhcEVjd1Z6VE1rcjdXSDBzeTdVOUt2M0lzaWRzZW82Ukd6Zw",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 21:36:36 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
+      "id": "44d2867677884e72",
+      "source": "BBC US & Canada",
+      "headline": "Mitch McConnell makes first Senate speech since medical leave",
+      "summary": "The longtime senator's extended absence earlier this year provoked rampant speculation about his health.",
+      "url": "https://www.bbc.co.uk/news/videos/c3pw4p4e8wwdo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/c3pw4p4e8wwdo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4db6/live/2982d020-f417-11f1-a177-cdd300155b36.jpg",
+      "published": "Wed, 09 Dec 2026 21:29:31 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
       "id": "7bdc01314d45a002",
       "source": "Wisconsin Public Radio",
       "headline": "Microsoft plans to ‘retrofit’ Sturtevant warehouse to data center",
@@ -418,6 +359,25 @@
       "published": "Wed, 09 Dec 2026 19:27:00 GMT",
       "sections": [
         "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
+      "id": "5660c954e9d56d25",
+      "source": "Dane County",
+      "headline": "Medical examiner releases name of Ixonia woman killed Dec. 4 in wrong-way I-94 crash - hngnews.com",
+      "summary": "Medical examiner releases name of Ixonia woman killed Dec. 4 in wrong-way I-94 crash hngnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQY1lBOFNEaUR6MlBwb1c5STVEa1B3NGsxNWFuWFo5UmFUWXowV290SXFtTkdGQXdiTXlJWEVIeTB3ODI2QU1lMW55VzhlVERTZnNUS3dSNmJlbWhpWTFQR25YQUQxLW1HNUsyc3Z6cnVXVXNYN1RPMjdFVFN3U0lodmdDbk9HYVYzcmE3Uk43NFpWcTJHZUl2X3NGaEZ5RGthdElHb0tYMWZLTWdBQ3B6WWhrTDZ5emliWkJxZVVrc1lya1c2eG5xWU14RFRYby1xRkhGRmhuNFBpOXhwYjI1UW1XZzlBQU9iUkx1dEstZ0dubUw4S29yMmd3WURsVEsxb2ZSRUFIc3hEU0V2WGc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQY1lBOFNEaUR6MlBwb1c5STVEa1B3NGsxNWFuWFo5UmFUWXowV290SXFtTkdGQXdiTXlJWEVIeTB3ODI2QU1lMW55VzhlVERTZnNUS3dSNmJlbWhpWTFQR25YQUQxLW1HNUsyc3Z6cnVXVXNYN1RPMjdFVFN3U0lodmdDbk9HYVYzcmE3Uk43NFpWcTJHZUl2X3NGaEZ5RGthdElHb0tYMWZLTWdBQ3B6WWhrTDZ5emliWkJxZVVrc1lya1c2eG5xWU14RFRYby1xRkhGRmhuNFBpOXhwYjI1UW1XZzlBQU9iUkx1dEstZ0dubUw4S29yMmd3WURsVEsxb2ZSRUFIc3hEU0V2WGc",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 21:57:43 GMT",
+      "sections": [
+        "wellbeing"
       ],
       "report_dates": [
         "2026-12-09"
@@ -465,6 +425,25 @@
       "appearances": 1
     },
     {
+      "id": "78df5ca4c2edacfb",
+      "source": "Channel 3000",
+      "headline": "Lyndsey Brunette ends Wisconsin Supreme Court campaign, endorses Pedro Colón - Channel 3000",
+      "summary": "Lyndsey Brunette ends Wisconsin Supreme Court campaign, endorses Pedro Colón Channel 3000",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNamRSS3J5SXVmX044bXRKM0lISW43MXVWb3FhODdwclg2NndScXlKNmR0SFFpQ3RCUDN0RG1IcVBoeHZwTmVNZ1pMSU9oQXFMaUlua19CX0FEU1RrY24tbEUwb0RuRHl5V2ZNVVprV0laY0d0VVhkcW1RMHFkX2xGa000RGpPNEtVNE9wdGItVUlwLXRnSHhObklkZHRpNTh2Wm5Ua2Z2VGlEZ0JPUmMxRGFobUZlTExkSVAzYUpwSWRVdG1IcVdydnVQRV8yTE8tR19aVXNYSDJ1ZXpZZkE3X0o1MkZfVnhrcW9pY1dXNA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNamRSS3J5SXVmX044bXRKM0lISW43MXVWb3FhODdwclg2NndScXlKNmR0SFFpQ3RCUDN0RG1IcVBoeHZwTmVNZ1pMSU9oQXFMaUlua19CX0FEU1RrY24tbEUwb0RuRHl5V2ZNVVprV0laY0d0VVhkcW1RMHFkX2xGa000RGpPNEtVNE9wdGItVUlwLXRnSHhObklkZHRpNTh2Wm5Ua2Z2VGlEZ0JPUmMxRGFobUZlTExkSVAzYUpwSWRVdG1IcVdydnVQRV8yTE8tR19aVXNYSDJ1ZXpZZkE3X0o1MkZfVnhrcW9pY1dXNA",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 17:15:00 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
       "id": "4413b700d7438124",
       "source": "Wisconsin Public Radio",
       "headline": "Lawsuit: Man spent 8 days in jail after wrongful arrest by Madison police",
@@ -484,33 +463,14 @@
       "appearances": 1
     },
     {
-      "id": "f276f4893355f8d2",
+      "id": "b8a7fcb3b2bcaa6a",
       "source": "Variety",
-      "headline": "Javier Pons Will Become President of Telemundo as Chairman Luis Fernández Readies Exit",
-      "summary": "Javier Pons, chief content officer at Telemundo, will be elevated to president of the NBCUniversal Spanish-language media division in January as Luis Fernández, the unit’s chairman, prepared to retire by the summer of 2027. Pons joined Telemundo in 2024 to lead Telemundo Studios and was named chief content officer in 2025/ “Javier has strengthened our",
-      "url": "https://variety.com/2026/tv/news/javier-pons-telemundo-presdient-luis-fernandez-readies-exit-1236970542/",
-      "canonical_url": "https://variety.com/2026/tv/news/javier-pons-telemundo-presdient-luis-fernandez-readies-exit-1236970542",
-      "image": "https://variety.com/wp-content/uploads/2020/07/nbcuniversal-telemundo-enterprises.jpg",
-      "published": "Wed, 09 Dec 2026 21:05:00 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-09"
-      ],
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "appearances": 1
-    },
-    {
-      "id": "af121226936aa435",
-      "source": "BBC Entertainment",
-      "headline": "Jamie Miller says he made up viral Babydoll dance 'in five minutes'",
-      "summary": "Babydoll singer Jamie Miller says he \"just wanted to show people that I could move\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklp4ymp58o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c9gklp4ymp58o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df27/live/4270d890-f3e8-11f1-bdba-ebb1423ae681.jpg",
-      "published": "Wed, 09 Dec 2026 18:01:49 GMT",
+      "headline": "John Leguizamo Slams Elon Musk as an ‘Unlearned Man’ for Attacking ‘The Odyssey’ Casting: That He ‘Comments on Art Is Pretty Crazy’",
+      "summary": "John Leguizamo slammed Elon Musk as “an unlearned man” in an IndieWire digital cover story as part of the actor’s continued press tour for “The Odyssey,” which has already earned him best supporting actor nominations from the Golden Globes and Critics’ Choice Awards this season. X owner and SpaceX founder Musk routinely spoke out against",
+      "url": "https://variety.com/2026/film/news/john-leguizamo-elon-musk-the-odyssey-casting-attacks-1236970577/",
+      "canonical_url": "https://variety.com/2026/film/news/john-leguizamo-elon-musk-the-odyssey-casting-attacks-1236970577",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDODYS-UV013-President-Trump-Speaks-At-Golden-Age-Of-American-Innovation-Summit-1000.jpg",
+      "published": "Wed, 09 Dec 2026 22:11:11 +0000",
       "sections": [
         "entertainment"
       ],
@@ -579,27 +539,6 @@
       "appearances": 1
     },
     {
-      "id": "3ff8ffa82ea0194c",
-      "source": "BBC US & Canada",
-      "headline": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-      "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
-      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg",
-      "published": "Tue, 08 Dec 2026 22:09:55 GMT",
-      "sections": [
-        "ai-tech",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-09",
-        "2026-12-08"
-      ],
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "appearances": 2
-    },
-    {
       "id": "4b3d9303c844f4d3",
       "source": "BBC World",
       "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
@@ -609,7 +548,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
       "published": "Wed, 09 Dec 2026 10:33:42 GMT",
       "sections": [
-        "must-know"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-09"
@@ -619,25 +558,23 @@
       "appearances": 1
     },
     {
-      "id": "00bf33190746e4e8",
-      "source": "BBC Health",
-      "headline": "Heart surgeon linked to seven patient deaths sacked by NHS",
-      "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png",
-      "published": "Sat, 05 Dec 2026 08:53:14 GMT",
+      "id": "28014eeef51f9281",
+      "source": "Variety",
+      "headline": "Harris Faulkner, Fox News Mainstay, Will Launch Indie YouTube Show Focused on Faith",
+      "summary": "Harris Faulkner has launched many different efforts for Fox News, but her next venture will be all her own. The Fox News daytime mainstay plans to launch “Harris Faulkner: Kingdom Edition,” a new weekly YouTube series that explores faith and religion and is produced by Faulkner’s independent production company, A Real Mother Faulkner Production Corp.",
+      "url": "https://variety.com/2026/tv/news/harris-faulkner-fox-news-indie-youtube-show-faith-1236970684/",
+      "canonical_url": "https://variety.com/2026/tv/news/harris-faulkner-fox-news-indie-youtube-show-faith-1236970684",
+      "image": "https://variety.com/wp-content/uploads/2018/10/rexfeatures_9913778m.jpg",
+      "published": "Wed, 09 Dec 2026 21:19:13 +0000",
       "sections": [
-        "quick-scan",
-        "wellbeing"
+        "animals"
       ],
       "report_dates": [
-        "2026-12-09",
-        "2026-12-05"
+        "2026-12-09"
       ],
-      "first_seen": "2026-12-05",
+      "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "appearances": 2
+      "appearances": 1
     },
     {
       "id": "4a0110c8ce27fb04",
@@ -650,6 +587,25 @@
       "published": "Wed, 09 Dec 2026 17:18:17 GMT",
       "sections": [
         "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
+      "id": "187835f0d316a1b5",
+      "source": "Wisconsin Watch",
+      "headline": "Guest opinion: Will Wisconsin lawmakers act to protect disability rights? - Wisconsin Watch",
+      "summary": "Guest opinion: Will Wisconsin lawmakers act to protect disability rights? Wisconsin Watch",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjh3LUVTa015OHZWWDZsX0R2NWRGMnhVTDE4Y0pZRTNaSVQ4dGM2ZC1IUkJTNmItdElzdnIwQXRRRzZubjc3R2hrMndzdV9uaDBLRzlFY08wUnZvdF96cEpSVjN2dUR6NFp5bU9tRFF3RnV4T0tQR3FLT0FSQUp5dGNwUnI5UmJDcTIyc1BoSFN5cmFtbFpoM1NTdVUzdWFzemJn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjh3LUVTa015OHZWWDZsX0R2NWRGMnhVTDE4Y0pZRTNaSVQ4dGM2ZC1IUkJTNmItdElzdnIwQXRRRzZubjc3R2hrMndzdV9uaDBLRzlFY08wUnZvdF96cEpSVjN2dUR6NFp5bU9tRFF3RnV4T0tQR3FLT0FSQUp5dGNwUnI5UmJDcTIyc1BoSFN5cmFtbFpoM1NTdVUzdWFzemJn",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 15:00:00 GMT",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-09"
@@ -688,6 +644,25 @@
       "published": "Wed, 09 Dec 2026 14:57:18 GMT",
       "sections": [
         "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
+      "id": "8b7dc9f57413aa66",
+      "source": "Variety",
+      "headline": "Game Awards 2026 Preview: Every Record ‘GTA 6’ Could Break on Its Way to Becoming the ‘Titanic’ of Gaming",
+      "summary": "Every awards body eventually gets its juggernaut. The Oscars have “Ben-Hur,” “Titanic” and “The Lord of the Rings: The Return of the King.” The Emmys have FX’s “Shōgun” and Apple TV’s “The Studio.” The Grammys have Michael Jackson and Santana, and the Tonys have the 2001 production of “The Producers.” This year, The Game Awards",
+      "url": "https://variety.com/2026/gaming/awards/gta-6-records-game-awards-preview-2026-1236969033/",
+      "canonical_url": "https://variety.com/2026/gaming/awards/gta-6-records-game-awards-preview-2026-1236969033",
+      "image": "https://variety.com/wp-content/uploads/2026/11/GTA-6-5.jpg",
+      "published": "Wed, 09 Dec 2026 21:18:11 +0000",
+      "sections": [
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-09"
@@ -737,14 +712,14 @@
       "appearances": 1
     },
     {
-      "id": "3a1a5401338e95df",
-      "source": "BBC US & Canada",
-      "headline": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
-      "published": "Wed, 09 Dec 2026 21:05:59 GMT",
+      "id": "83677bd9f462f7fd",
+      "source": "BBC World",
+      "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+      "published": "Wed, 09 Dec 2026 21:02:37 GMT",
       "sections": [
         "must-know"
       ],
@@ -794,6 +769,25 @@
       "appearances": 1
     },
     {
+      "id": "d4eac63b4034fc43",
+      "source": "Channel 3000",
+      "headline": "Duplex fire displaces 2 families in Town of Dunn, cat remains missing - Channel 3000",
+      "summary": "Duplex fire displaces 2 families in Town of Dunn, cat remains missing Channel 3000",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS09kMDZGOWtBWjVwTjRXcmo0NGNDNVUyc0kzSmcyQXNRWm5NWm50OE5YVFhjWE8zdmFxYzdhVTFQaWFadjVDLXNCS3FZSWx5b0lYakU2YXBZWkk4d19TOGtkV0kwS290R2ZMOHphM2hrdmk0R3U5SncyaGZ5M1ZmT090UlhqZHk4LUJaZ0tUdzU5SmFtVnpOUm0yc2hiQzFJY29rWFdIV1o0RU9IRUlZZmZrZjFQNlJBNHVxZlUxU2o0QjVyM3YwTmlzb0FlZ3Y1dXA3RF9hNUZKVVNjQ0dfSkNDc3daUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS09kMDZGOWtBWjVwTjRXcmo0NGNDNVUyc0kzSmcyQXNRWm5NWm50OE5YVFhjWE8zdmFxYzdhVTFQaWFadjVDLXNCS3FZSWx5b0lYakU2YXBZWkk4d19TOGtkV0kwS290R2ZMOHphM2hrdmk0R3U5SncyaGZ5M1ZmT090UlhqZHk4LUJaZ0tUdzU5SmFtVnpOUm0yc2hiQzFJY29rWFdIV1o0RU9IRUlZZmZrZjFQNlJBNHVxZlUxU2o0QjVyM3YwTmlzb0FlZ3Y1dXA3RF9hNUZKVVNjQ0dfSkNDc3daUQ",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 18:12:00 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
       "id": "41e1b3e3ad283d9c",
       "source": "BBC Health",
       "headline": "Doctors say I'm 'too young' for a hysterectomy to treat endometriosis - but I don't want kids",
@@ -803,7 +797,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf36/live/a225ad80-efea-11f1-94e8-f5fc2bd6120d.jpg",
       "published": "Wed, 09 Dec 2026 06:10:37 GMT",
       "sections": [
-        "wellbeing"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-09"
@@ -860,7 +854,7 @@
       "image": "",
       "published": "Wed, 09 Dec 2026 19:07:47 GMT",
       "sections": [
-        "local"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-09"
@@ -965,27 +959,6 @@
       "appearances": 1
     },
     {
-      "id": "784cf56bc060af58",
-      "source": "BBC US & Canada",
-      "headline": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
-      "summary": "Mark Carney said he accepted a key defeat of his party in Montreal with \"humility\" after losing a seat to the left-leaning NDP in Monday's special election.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg",
-      "published": "Tue, 08 Dec 2026 18:04:33 GMT",
-      "sections": [
-        "big-story",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-09",
-        "2026-12-08"
-      ],
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "appearances": 2
-    },
-    {
       "id": "b132dc02aa7219a7",
       "source": "BBC Technology",
       "headline": "Businesses told to patch systems over vulnerability in Microsoft software",
@@ -1062,25 +1035,6 @@
       "appearances": 1
     },
     {
-      "id": "f6fc4faa8ff56083",
-      "source": "Audubon",
-      "headline": "Bloom Ranch Earns Audubon’s Bird-Friendly Land Certification - National Audubon Society",
-      "summary": "Bloom Ranch Earns Audubon’s Bird-Friendly Land Certification National Audubon Society",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEtFRkdtMnB5SGVBVmpLdGoyN1JRdXRLRkJPd1hKSjdSelJfaW5Ea0N4V0RkRmRYMXZFbHhILXBTUmJlN1EzVDlKcG84VUNKZWpQUUhxSGRhWnJWanZBT3JuV3ZZaGdNcjZsUE5TVGc0cXdKZ1ZQOHdkLWp1NGFRQnMwVklkV1JBY2FDTGl6OWJmdw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEtFRkdtMnB5SGVBVmpLdGoyN1JRdXRLRkJPd1hKSjdSelJfaW5Ea0N4V0RkRmRYMXZFbHhILXBTUmJlN1EzVDlKcG84VUNKZWpQUUhxSGRhWnJWanZBT3JuV3ZZaGdNcjZsUE5TVGc0cXdKZ1ZQOHdkLWp1NGFRQnMwVklkV1JBY2FDTGl6OWJmdw",
-      "image": "",
-      "published": "Wed, 09 Dec 2026 17:08:57 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-09"
-      ],
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "appearances": 1
-    },
-    {
       "id": "75c5195df79cb972",
       "source": "Mongabay",
       "headline": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation - news - Mongabay",
@@ -1107,7 +1061,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee9/live/20605a60-f3e2-11f1-8195-9b194497d3ab.jpg",
-      "published": "Wed, 09 Dec 2026 20:02:32 GMT",
+      "published": "Wed, 09 Dec 2026 22:27:25 GMT",
       "sections": [
         "entertainment"
       ],
@@ -1252,6 +1206,45 @@
       "appearances": 1
     },
     {
+      "id": "2da0241654ec9039",
+      "source": "Associated Press",
+      "headline": "2026 Texas Midterm Election Results - AP News",
+      "summary": "2026 Texas Midterm Election Results AP News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 20:12:51 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-09",
+        "2026-12-05"
+      ],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-09",
+      "appearances": 2
+    },
+    {
+      "id": "3975b9ad58ca2cc8",
+      "source": "NPR",
+      "headline": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+      "summary": "The Supreme Court will weigh the legality of the Trump administration's policy on deporting migrants to countries where they have no prior ties; immigration advocates warn of torture and abuse.",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+      "canonical_url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 05:00:00 -0500",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "appearances": 1
+    },
+    {
       "id": "c04a6b1dc205ce9d",
       "source": "Variety",
       "headline": "‘Never Stop Chasing’ Director and Star on Filming Intense Storm Chasing Doc: It’s the ‘Closest Anyone’s Ever Been’ to a Tornado",
@@ -1281,6 +1274,25 @@
       "published": "Mon, 07 Dec 2026 00:04:43 GMT",
       "sections": [
         "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "appearances": 1
+    },
+    {
+      "id": "f914bf3918cd1e0e",
+      "source": "BBC World",
+      "headline": "World on borrowed time with AI safety, Microsoft warns",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg",
+      "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "sections": [
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-08"
@@ -2064,6 +2076,25 @@
       "appearances": 2
     },
     {
+      "id": "3ff8ffa82ea0194c",
+      "source": "BBC US & Canada",
+      "headline": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg",
+      "published": "Tue, 08 Dec 2026 22:09:55 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "appearances": 1
+    },
+    {
       "id": "378c652b1034e050",
       "source": "BBC US & Canada",
       "headline": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
@@ -2188,6 +2219,25 @@
       "published": "Tue, 08 Dec 2026 11:43:07 GMT",
       "sections": [
         "must-know"
+      ],
+      "report_dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "appearances": 1
+    },
+    {
+      "id": "784cf56bc060af58",
+      "source": "BBC US & Canada",
+      "headline": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+      "summary": "Mark Carney said he accepted a key defeat of his party in Montreal with \"humility\" after losing a seat to the left-leaning NDP in Monday's special election.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg",
+      "published": "Tue, 08 Dec 2026 18:04:33 GMT",
+      "sections": [
+        "big-story"
       ],
       "report_dates": [
         "2026-12-08"
@@ -5695,6 +5745,25 @@
       "appearances": 1
     },
     {
+      "id": "00bf33190746e4e8",
+      "source": "BBC Health",
+      "headline": "Heart surgeon linked to seven patient deaths sacked by NHS",
+      "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png",
+      "published": "Sat, 05 Dec 2026 08:53:14 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-05"
+      ],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "appearances": 1
+    },
+    {
       "id": "97348e2471231f58",
       "source": "NPR Music",
       "headline": "Hanukkah Lights 2026",
@@ -5977,25 +6046,6 @@
       "published": "Fri, 04 Dec 2026 14:00:00 GMT",
       "sections": [
         "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-05"
-      ],
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "appearances": 1
-    },
-    {
-      "id": "2da0241654ec9039",
-      "source": "Associated Press",
-      "headline": "2026 Texas Midterm Election Results - AP News",
-      "summary": "2026 Texas Midterm Election Results AP News",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O",
-      "image": "",
-      "published": "Sat, 05 Dec 2026 09:13:30 GMT",
-      "sections": [
-        "must-know"
       ],
       "report_dates": [
         "2026-12-05"
