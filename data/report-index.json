@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-08.json",
-  "report_date": "2026-12-08",
-  "generated_at": "2026-12-08T22:26:38.492000+00:00",
-  "edition_count": 146,
+  "latest": "data/archive/2026-12-09.json",
+  "report_date": "2026-12-09",
+  "generated_at": "2026-12-09T21:12:41.414278+00:00",
+  "edition_count": 147,
   "editions": [
+    {
+      "report_date": "2026-12-09",
+      "generated_at": "2026-12-09T21:12:41.414278+00:00",
+      "path": "data/archive/2026-12-09.json",
+      "top_story": {
+        "source": "BBC US & Canada",
+        "headline": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+        "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+        "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg"
+      },
+      "story_count": 65,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 0
+      }
+    },
     {
       "report_date": "2026-12-08",
       "generated_at": "2026-12-08T22:26:38.492000+00:00",
