@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-09.json",
-  "report_date": "2026-12-09",
-  "generated_at": "2026-12-10T01:32:14.429224+00:00",
-  "edition_count": 147,
+  "latest": "data/archive/2026-12-10.json",
+  "report_date": "2026-12-10",
+  "generated_at": "2026-12-10T22:55:54.973806+00:00",
+  "edition_count": 148,
   "editions": [
+    {
+      "report_date": "2026-12-10",
+      "generated_at": "2026-12-10T22:55:54.973806+00:00",
+      "path": "data/archive/2026-12-10.json",
+      "top_story": {
+        "source": "Wisconsin Public Radio",
+        "headline": "US Rep. Bryan Steil’s insider trading ban passes House",
+        "summary": "The U.S. House has passed a bill authored by Wisconsin U.S. Rep. Bryan Steil aimed at banning members of Congress, the U.S. Supreme Court and the president from insider stock trading.",
+        "url": "https://www.wpr.org/news/us-rep-bryan-steils-insider-trading-ban-passes-house",
+        "image": "assets/images/clementine-madison-morning.webp"
+      },
+      "story_count": 65,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 0
+      }
+    },
     {
       "report_date": "2026-12-09",
       "generated_at": "2026-12-10T01:32:14.429224+00:00",
