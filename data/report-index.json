@@ -1,12 +1,12 @@
 {
   "latest": "data/archive/2026-12-10.json",
   "report_date": "2026-12-10",
-  "generated_at": "2026-12-10T22:55:54.973806+00:00",
+  "generated_at": "2026-12-11T00:42:20.943528+00:00",
   "edition_count": 148,
   "editions": [
     {
       "report_date": "2026-12-10",
-      "generated_at": "2026-12-10T22:55:54.973806+00:00",
+      "generated_at": "2026-12-11T00:42:20.943528+00:00",
       "path": "data/archive/2026-12-10.json",
       "top_story": {
         "source": "Wisconsin Public Radio",
@@ -15,7 +15,7 @@
         "url": "https://www.wpr.org/news/us-rep-bryan-steils-insider-trading-ban-passes-house",
         "image": "assets/images/clementine-madison-morning.webp"
       },
-      "story_count": 65,
+      "story_count": 68,
       "section_counts": {
         "local": 8,
         "must-know": 8,
@@ -24,7 +24,7 @@
         "wellbeing": 8,
         "entertainment": 8,
         "animals": 8,
-        "wonderful": 0
+        "wonderful": 3
       }
     },
     {
