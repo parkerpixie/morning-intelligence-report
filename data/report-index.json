@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-10.json",
-  "report_date": "2026-12-10",
-  "generated_at": "2026-12-11T04:27:19.496822+00:00",
-  "edition_count": 148,
+  "latest": "data/archive/2026-12-11.json",
+  "report_date": "2026-12-11",
+  "generated_at": "2026-12-11T23:39:10.086232+00:00",
+  "edition_count": 149,
   "editions": [
+    {
+      "report_date": "2026-12-11",
+      "generated_at": "2026-12-11T23:39:10.086232+00:00",
+      "path": "data/archive/2026-12-11.json",
+      "top_story": {
+        "source": "NPR",
+        "headline": "Public Square: How a story about an election became a series about community",
+        "summary": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
+        "url": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+        "image": "assets/images/clementine-madison-morning.webp"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-10",
       "generated_at": "2026-12-11T04:27:19.496822+00:00",
