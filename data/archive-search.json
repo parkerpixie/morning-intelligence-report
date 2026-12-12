@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T02:32:10.563735+00:00",
+  "generated_at": "2026-12-12T04:18:07.854290+00:00",
   "edition_count": 149,
-  "story_count": 9253,
+  "story_count": 9251,
   "stories": [
     {
       "id": "29c46bad2c4feb28",
@@ -81,25 +81,6 @@
       "appearances": 1
     },
     {
-      "id": "739bd68c9dc63acd",
-      "source": "NPR",
-      "headline": "Will this law lower your electricity bill?",
-      "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-      "canonical_url": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 07:00:00 -0500",
-      "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
       "id": "5d5fd55aa6a81ec4",
       "source": "Animals",
       "headline": "Wildlife officials dart an escaped tiger in India but it evades capture again - ABC News - Breaking News, Latest News and Videos",
@@ -147,7 +128,7 @@
       "image": "",
       "published": "Fri, 11 Dec 2026 18:23:07 +0000",
       "sections": [
-        "ai-tech"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-11"
@@ -176,25 +157,6 @@
       "appearances": 1
     },
     {
-      "id": "14898f8bb0a89bab",
-      "source": "National Geographic Wildlife",
-      "headline": "What We Know About Punch the Monkey’s Death - National Geographic",
-      "summary": "What We Know About Punch the Monkey’s Death National Geographic",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXN2TVJNVzdLLXptbDdEdEZSbWNzc0k4SnJmclcyU1NuWGF4TXkyNFJWenZ5YjVSSUdYcUp1YkdqSU1WejJxc0tWbXBQR3B6MjBHXy1VeGNEMmxTVXEzN3E5enZOcEhzVC1kdHRQY1p1cndDaHo5SC1lWVg4ZUQ0RmRQajVHenpkU0NZ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXN2TVJNVzdLLXptbDdEdEZSbWNzc0k4SnJmclcyU1NuWGF4TXkyNFJWenZ5YjVSSUdYcUp1YkdqSU1WejJxc0tWbXBQR3B6MjBHXy1VeGNEMmxTVXEzN3E5enZOcEhzVC1kdHRQY1p1cndDaHo5SC1lWVg4ZUQ0RmRQajVHenpkU0NZ",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 21:10:39 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
       "id": "42055b0b92b96a30",
       "source": "BBC US & Canada",
       "headline": "What does Israel's new leader mean for the US and Trump?",
@@ -205,25 +167,6 @@
       "published": "Fri, 11 Dec 2026 21:52:18 GMT",
       "sections": [
         "must-know"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
-      "id": "4a208cf83792b6ad",
-      "source": "BBC World",
-      "headline": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce22/live/b3ba4080-f551-11f1-a11e-7d1d67700488.jpg",
-      "published": "Fri, 11 Dec 2026 09:45:23 GMT",
-      "sections": [
-        "quick-scan"
       ],
       "report_dates": [
         "2026-12-11"
@@ -252,6 +195,27 @@
       "appearances": 1
     },
     {
+      "id": "3cbfdae9b79c1f93",
+      "source": "Wisconsin Public Radio",
+      "headline": "US Rep. Bryan Steil’s insider trading ban passes House",
+      "summary": "The U.S. House has passed a bill authored by Wisconsin U.S. Rep. Bryan Steil aimed at banning members of Congress, the U.S. Supreme Court and the president from insider stock trading.",
+      "url": "https://www.wpr.org/news/us-rep-bryan-steils-insider-trading-ban-passes-house",
+      "canonical_url": "https://www.wpr.org/news/us-rep-bryan-steils-insider-trading-ban-passes-house",
+      "image": "assets/images/clementine-madison-morning.webp",
+      "published": "Thu, 10 Dec 2026 22:22:35 +0000",
+      "sections": [
+        "big-story",
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-11",
+        "2026-12-10"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
+      "appearances": 2
+    },
+    {
       "id": "620ce8dfad0156fa",
       "source": "BBC World",
       "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
@@ -262,25 +226,6 @@
       "published": "Fri, 11 Dec 2026 22:08:16 GMT",
       "sections": [
         "must-know"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
-      "id": "071fb01a726d5faf",
-      "source": "NIH News",
-      "headline": "U.S. Teens Continue to Abstain From Drug Use at Historically High Levels, Annual Survey Finds - National Institutes of Health (NIH) | (.gov)",
-      "summary": "U.S. Teens Continue to Abstain From Drug Use at Historically High Levels, Annual Survey Finds National Institutes of Health (NIH) | (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2lzOWVUeHFNcnhqS2xsMExVREhtaGY0Y0tfdTQxRTR4Mkk5c0dUaV9wSWRVcFlxNEhuSEJzTzVCRDdKZHlWYjNLZjRYX040VEhMejRZZ0Z6NF9VSzZhZWpZdkI1SXphR1R2emt1amFvb1EwZ3I2ZFcyVUdrZ1l4NEtWX1pfd1JzQXpTN0x0eWFhRlQ1MEFQNUVIOFpMc2RZSDFHUnFFamVIVDBrUmp2eE9qRy02ODFDallhSmxhYTlXcUE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2lzOWVUeHFNcnhqS2xsMExVREhtaGY0Y0tfdTQxRTR4Mkk5c0dUaV9wSWRVcFlxNEhuSEJzTzVCRDdKZHlWYjNLZjRYX040VEhMejRZZ0Z6NF9VSzZhZWpZdkI1SXphR1R2emt1amFvb1EwZ3I2ZFcyVUdrZ1l4NEtWX1pfd1JzQXpTN0x0eWFhRlQ1MEFQNUVIOFpMc2RZSDFHUnFFamVIVDBrUmp2eE9qRy02ODFDallhSmxhYTlXcUE",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 15:17:54 GMT",
-      "sections": [
-        "wellbeing"
       ],
       "report_dates": [
         "2026-12-11"
@@ -347,6 +292,25 @@
       "appearances": 1
     },
     {
+      "id": "77790eb386a90bd6",
+      "source": "Associated Press",
+      "headline": "Supreme Court to weigh Trump bid to keep US attorneys in power without Senate approval - news8000.com",
+      "summary": "Supreme Court to weigh Trump bid to keep US attorneys in power without Senate approval news8000.com",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOZklkUG93SGh0UFZfWWlYWk93b1UwRTZEaGpJRTk0aUxWb2xWNmtxczdlanduTUxNUEVCYXpraTQzU3E0c1JrYkt5MVU3TDZwT0tZWUlSeHVrQU5vdGpsQlJjWk1CQVdSb2dYUkhlakpFc1lSUU8zemxZNkExcExOY3ZlcnpPMkRSLWotbHFNamQ0dThrcFprdUVVLXVBX2ZJa0p2X0pTYjJMMWlXY1E0UXo4X2ppbGFwODdjdmRwZ2EtZjFxMGkyZUh0S3ZILWxWbkc2a1psWjQwN3lJTDd0eG9RWVdnT1JIcFVDWm41Qm10VFFWOER4eVlZQlROQ3BOaFFIdTR6N0g3eTlIYlZINVZxYVE3TUplU25haEVn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOZklkUG93SGh0UFZfWWlYWk93b1UwRTZEaGpJRTk0aUxWb2xWNmtxczdlanduTUxNUEVCYXpraTQzU3E0c1JrYkt5MVU3TDZwT0tZWUlSeHVrQU5vdGpsQlJjWk1CQVdSb2dYUkhlakpFc1lSUU8zemxZNkExcExOY3ZlcnpPMkRSLWotbHFNamQ0dThrcFprdUVVLXVBX2ZJa0p2X0pTYjJMMWlXY1E0UXo4X2ppbGFwODdjdmRwZ2EtZjFxMGkyZUh0S3ZILWxWbkc2a1psWjQwN3lJTDd0eG9RWVdnT1JIcFVDWm41Qm10VFFWOER4eVlZQlROQ3BOaFFIdTR6N0g3eTlIYlZINVZxYVE3TUplU25haEVn",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 21:26:00 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
       "id": "53c0a0ac87124aeb",
       "source": "HubSpot Marketing",
       "headline": "SMS marketing strategy: From consent to conversion [2026]",
@@ -367,13 +331,13 @@
     },
     {
       "id": "5eaccf4616465f9f",
-      "source": "BBC US & Canada",
+      "source": "BBC World",
       "headline": "Senate passes funding bill to avert US government shutdown",
       "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
-      "published": "Sat, 12 Dec 2026 02:16:56 GMT",
+      "published": "Sat, 12 Dec 2026 03:54:14 GMT",
       "sections": [
         "must-know"
       ],
@@ -423,6 +387,25 @@
       "appearances": 1
     },
     {
+      "id": "c6c30f4aa6076fd2",
+      "source": "Reuters",
+      "headline": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
+      "summary": "Russia's Putin agrees to a holiday ceasefire in Ukraine Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 22:30:06 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
       "id": "c0cc967659e0dc29",
       "source": "Ars Technica",
       "headline": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
@@ -452,6 +435,25 @@
       "published": "Fri, 11 Dec 2026 13:10:00 +0000",
       "sections": [
         "animals"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
+      "id": "689bedc6ce9e26f4",
+      "source": "Madison Local",
+      "headline": "Record warmth before much cooler temperatures | Latest Weather Forecast - Channel 3000",
+      "summary": "Record warmth before much cooler temperatures | Latest Weather Forecast Channel 3000",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQXEwcHlpUWFwa0tEYS1oVEk0UDJFcUlQN0xpS29oRGliakZ4U1hXNlFUQXNuMmY3ZUVHRmlFSjY0WUhQRzROSjhsUkxpWldXbHgyNW5vY1ZsN1dhb09kSWZ5RUl0UUd2MnRBNlUyUEdmdEJURjY3QTYxWWMxbi1rT29kVnpQZ2JlLVpTVmJvUGV6Q3VLYzlvNW4zdVVHXzhRR05PSEg2amJUOTZhMFgzZkJRdXMxM2RqV3M5RzFidTlERFhvZ3RpakJJNWJsQVpmd1c4U3ZPQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQXEwcHlpUWFwa0tEYS1oVEk0UDJFcUlQN0xpS29oRGliakZ4U1hXNlFUQXNuMmY3ZUVHRmlFSjY0WUhQRzROSjhsUkxpWldXbHgyNW5vY1ZsN1dhb09kSWZ5RUl0UUd2MnRBNlUyUEdmdEJURjY3QTYxWWMxbi1rT29kVnpQZ2JlLVpTVmJvUGV6Q3VLYzlvNW4zdVVHXzhRR05PSEg2amJUOTZhMFgzZkJRdXMxM2RqV3M5RzFidTlERFhvZ3RpakJJNWJsQVpmd1c4U3ZPQQ",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 22:30:00 GMT",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-11"
@@ -537,25 +539,6 @@
       "appearances": 1
     },
     {
-      "id": "4435dd7ce1e676d6",
-      "source": "Wisconsin Public Radio",
-      "headline": "Over 100 years after ‘Christmas Tree Ship’ sank in Wisconsin waters, its legacy lives on",
-      "summary": "In the early 1900s, roughly two dozen sailing ships traveled the Great Lakes delivering Christmas trees from Michigan’s Upper Peninsula and Wisconsin’s Northwoods.",
-      "url": "https://www.wpr.org/news/100-years-christmas-tree-ship-sank-wisconsin-utopia-simmons",
-      "canonical_url": "https://www.wpr.org/news/100-years-christmas-tree-ship-sank-wisconsin-utopia-simmons",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 11:03:00 +0000",
-      "sections": [
-        "local"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
       "id": "7e414b3717425969",
       "source": "BBC Health",
       "headline": "Outdated 'no water' advice for surgery patients scrapped by NHS",
@@ -566,6 +549,44 @@
       "published": "Sat, 12 Dec 2026 00:11:39 GMT",
       "sections": [
         "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
+      "id": "517b38e68cdada53",
+      "source": "AI News",
+      "headline": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - The Indian Express",
+      "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMEp2WVYtYVMwbWFhNjl0d2xaSDlFVjJUOElUcTAxT2taZlJJOW9PaEVFMjhwSG82Y2RpUmxrLVVxSGRWYXpSUXliNkFoM0NNWnVQWXc5c2FheWtHNlk4Uld3SFZBY2s0YjRWRGd4cDkzMlpYQ0lVT0RFa3ZlZnpBV1U4eThSR3NDUExkRk90aURYRkdHNURzdmdfU1djTE1lUy1qelJndWJqcXBFXzU0a3dpbk5Lb0lQOU1zOTdPLVZkVHJ1MktEU0psajZnOG5KNThWelg0aU5KRG56N1FCdtIB5wFBVV95cUxPVGU0M1N0ME5kc2ZQblVnekFXWlRldTJJTnNOYU01TVBtYzB1UGxKV1NHYXFUdl95bHdCN3pNVS1fWndwZnhjdGFqeVhIdVhOa09seDFfblV2bWZqXzVZU0JaZmxhRjJSYTRxTDg1djR0UUV0VWxOS012WE5wZ3I2VnF1WVFTUUctOUpNM3M0ajB0V2lIVnppTzNIcWgyOTZGaWo1Yk91eUpGZUZHS1dseXp1dTZ1djNES2M3ZXF0aUJ1ekVTVDR4Q0VIWWhzQ1Y0SEZsbHNzZXo0SHhhY09fbTVqemx2WG8?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMEp2WVYtYVMwbWFhNjl0d2xaSDlFVjJUOElUcTAxT2taZlJJOW9PaEVFMjhwSG82Y2RpUmxrLVVxSGRWYXpSUXliNkFoM0NNWnVQWXc5c2FheWtHNlk4Uld3SFZBY2s0YjRWRGd4cDkzMlpYQ0lVT0RFa3ZlZnpBV1U4eThSR3NDUExkRk90aURYRkdHNURzdmdfU1djTE1lUy1qelJndWJqcXBFXzU0a3dpbk5Lb0lQOU1zOTdPLVZkVHJ1MktEU0psajZnOG5KNThWelg0aU5KRG56N1FCdtIB5wFBVV95cUxPVGU0M1N0ME5kc2ZQblVnekFXWlRldTJJTnNOYU01TVBtYzB1UGxKV1NHYXFUdl95bHdCN3pNVS1fWndwZnhjdGFqeVhIdVhOa09seDFfblV2bWZqXzVZU0JaZmxhRjJSYTRxTDg1djR0UUV0VWxOS012WE5wZ3I2VnF1WVFTUUctOUpNM3M0ajB0V2lIVnppTzNIcWgyOTZGaWo1Yk91eUpGZUZHS1dseXp1dTZ1djNES2M3ZXF0aUJ1ekVTVDR4Q0VIWWhzQ1Y0SEZsbHNzZXo0SHhhY09fbTVqemx2WG8",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 02:55:12 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
+      "id": "424ebb26d8a0e2a3",
+      "source": "Dane County",
+      "headline": "One way the Dane County Sheriff’s Office coordinates with ICE - Isthmus | Madison, Wisconsin",
+      "summary": "One way the Dane County Sheriff’s Office coordinates with ICE Isthmus | Madison, Wisconsin",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGNDX3RObldLNWcyLTRkeHJCUTB6VmpuWE5IWklnMUM4V19ITDlfNHBuVzhNRlljb0I0SDVodU9IT3lhRl9BMmN2QVdkeXNNS19CWnpZQUR4VHZUN09OOUhpblZNcDhiTWFmUkFhUUFtcHR2MHExXzl5X0RjNE9KMFZiUHBJN0g0M19zOVVWRUdDSGdWX0E?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGNDX3RObldLNWcyLTRkeHJCUTB6VmpuWE5IWklnMUM4V19ITDlfNHBuVzhNRlljb0I0SDVodU9IT3lhRl9BMmN2QVdkeXNNS19CWnpZQUR4VHZUN09OOUhpblZNcDhiTWFmUkFhUUFtcHR2MHExXzl5X0RjNE9KMFZiUHBJN0g0M19zOVVWRUdDSGdWX0E",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 20:45:00 GMT",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-11"
@@ -613,25 +634,6 @@
       "appearances": 1
     },
     {
-      "id": "af1173e93002c09c",
-      "source": "Wisconsin News",
-      "headline": "No. 2 Wisconsin Uses Third Period Comeback to Defeat No. 10 Bulldogs 2-1 - UMD Bulldogs",
-      "summary": "No. 2 Wisconsin Uses Third Period Comeback to Defeat No. 10 Bulldogs 2-1 UMD Bulldogs",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMEJUNUgzR293UXU4cEZKQ0VUaUptd3hzLWVFUV9BTXNRXzI5MnNiM3JKRFhPSF9WYVJTTkhGeUdGRHMtaXlYNndHZlJvajBsUG1hN3puVFlOREVpdGVFZXhxWHNzYzlmazA1RHBFSmhwa2J1MVFGWE5pQmN2Rk54RFpqeUhqWUx0eXpwN3NwTWdvM2lVdWw5a0hyN3ZwZlMzTnpJZVUwYU9qNVlvYmJqV3JsOXJGdUtrb3d3X0hiU1pJNDZkVzlPUw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMEJUNUgzR293UXU4cEZKQ0VUaUptd3hzLWVFUV9BTXNRXzI5MnNiM3JKRFhPSF9WYVJTTkhGeUdGRHMtaXlYNndHZlJvajBsUG1hN3puVFlOREVpdGVFZXhxWHNzYzlmazA1RHBFSmhwa2J1MVFGWE5pQmN2Rk54RFpqeUhqWUx0eXpwN3NwTWdvM2lVdWw5a0hyN3ZwZlMzTnpJZVUwYU9qNVlvYmJqV3JsOXJGdUtrb3d3X0hiU1pJNDZkVzlPUw",
-      "image": "",
-      "published": "Sat, 12 Dec 2026 02:27:34 GMT",
-      "sections": [
-        "local"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
       "id": "5ae3b23e0bd65c95",
       "source": "NIH News",
       "headline": "New Frontiers in Cellular and Molecular Neuroscience - Session 2 - National Institute of Neurological Disorders and Stroke (.gov)",
@@ -642,6 +644,25 @@
       "published": "Fri, 11 Dec 2026 17:33:46 GMT",
       "sections": [
         "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
+      "id": "ef1f3d453788fb7e",
+      "source": "Associated Press",
+      "headline": "Netflix wins US broadcast rights to the 2030 and 2034 men's World Cups, AP sources say - ABC7 Bay Area",
+      "summary": "Netflix wins US broadcast rights to the 2030 and 2034 men's World Cups, AP sources say ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ01CNTNmaXREMW9aME1fWDMybmhKdFEzR1ZOb2ZMOVRDR296Z0htaEhMRkQ1akFFSTNTR1pjWEhfcFNnYUFhdkJjVzNzWHFLS0xWUTRncHVzdmFZSEMxdmZOck0zWEZORjdkVWNqNC1MQVF1Y2k5R1REWkNndUVKaXJLaTlzcjFFOG1kUHdEZ05aUHJyd0ZJTXM5eE5nRDRkLVBmQUVKekoxSVU4d0Fn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ01CNTNmaXREMW9aME1fWDMybmhKdFEzR1ZOb2ZMOVRDR296Z0htaEhMRkQ1akFFSTNTR1pjWEhfcFNnYUFhdkJjVzNzWHFLS0xWUTRncHVzdmFZSEMxdmZOck0zWEZORjdkVWNqNC1MQVF1Y2k5R1REWkNndUVKaXJLaTlzcjFFOG1kUHdEZ05aUHJyd0ZJTXM5eE5nRDRkLVBmQUVKekoxSVU4d0Fn",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 00:11:07 GMT",
+      "sections": [
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-11"
@@ -689,16 +710,16 @@
       "appearances": 1
     },
     {
-      "id": "ae6bf3b6e4e9de2d",
-      "source": "BBC US & Canada",
-      "headline": "Move over, James Bond: Canada finally gets its own real-life spies",
-      "summary": "Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.",
-      "url": "https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbad/live/86f9a9a0-f5c4-11f1-8bbc-79c0a06177e5.jpg",
-      "published": "Sat, 12 Dec 2026 00:50:33 GMT",
+      "id": "1ad323cc075d56e4",
+      "source": "Reuters",
+      "headline": "Maryland Governor Declares State of Emergency Amid Cyberattacks on Unemployment Insurance System - U.S. News & World Report",
+      "summary": "Maryland Governor Declares State of Emergency Amid Cyberattacks on Unemployment Insurance System U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTEdMQkxhYXNtRndWWTFnMEstVWtEQlpmR3FZTkwwWDVLMWlibkhiRGhFM1g0WTh4MmszUjNaakdWRmNIaFJ5dGNOanREbG91VFdQc0dackR5SVNkWjh6Nk5TdVpCYWVwb2VaSndFeG1mOF9xSHNRRHlXNmhiLWt6ZnN4N2x6V29mUWltQjJiMVFJSk5TUnlHQXU1MThFTHV0RXM2UzMxWEpPZWd3NUlGWUZQdU0waGFYZWtDZ3FGWnhwVW1jeE9IaG90M1VySk5uMENSSDJPZTRDY3FvNmUzb25tNXNESEcw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTEdMQkxhYXNtRndWWTFnMEstVWtEQlpmR3FZTkwwWDVLMWlibkhiRGhFM1g0WTh4MmszUjNaakdWRmNIaFJ5dGNOanREbG91VFdQc0dackR5SVNkWjh6Nk5TdVpCYWVwb2VaSndFeG1mOF9xSHNRRHlXNmhiLWt6ZnN4N2x6V29mUWltQjJiMVFJSk5TUnlHQXU1MThFTHV0RXM2UzMxWEpPZWd3NUlGWUZQdU0waGFYZWtDZ3FGWnhwVW1jeE9IaG90M1VySk5uMENSSDJPZTRDY3FvNmUzb25tNXNESEcw",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 23:40:00 GMT",
       "sections": [
-        "quick-scan"
+        "must-know"
       ],
       "report_dates": [
         "2026-12-11"
@@ -708,35 +729,16 @@
       "appearances": 1
     },
     {
-      "id": "67e3e018f039933d",
-      "source": "NPR",
-      "headline": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
-      "summary": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene.",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
-      "canonical_url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+      "id": "cc3e4fdc3bb9e763",
+      "source": "Animals",
+      "headline": "Leaving a Dog in a Car in North Dakota: The Law, Penalties, and Rescue Rules Explained - NewsBreak: Local News & Alerts",
+      "summary": "Leaving a Dog in a Car in North Dakota: The Law, Penalties, and Rescue Rules Explained NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUZLWnRucXhXdkNIY21JZ0lRZktkS0dCdTVjZWpUZFBaUjNVYWFWeDNkVGFudUVGMmkyanE0Z2JQMU9iT3piY3NOUXlHX05scFlTcXlqYkxCaDdOSGRORnpJWDZuRHpsNUZ0c3ZHT0l2Z09lY2Z5S0w0NHBvcjVRT1Jjb3VuRG04VHlFNFg0dm1MTG9zaXdKM21BRnlETGpVX3Vhb0ZXM3RMXzg5SmNDYjBoRloyandRS0U1emlHOVY5QVZkOWFGSXp2X21jUlNocmFDeDdRT292NTJlS0s3WnVpUG4?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUZLWnRucXhXdkNIY21JZ0lRZktkS0dCdTVjZWpUZFBaUjNVYWFWeDNkVGFudUVGMmkyanE0Z2JQMU9iT3piY3NOUXlHX05scFlTcXlqYkxCaDdOSGRORnpJWDZuRHpsNUZ0c3ZHT0l2Z09lY2Z5S0w0NHBvcjVRT1Jjb3VuRG04VHlFNFg0dm1MTG9zaXdKM21BRnlETGpVX3Vhb0ZXM3RMXzg5SmNDYjBoRloyandRS0U1emlHOVY5QVZkOWFGSXp2X21jUlNocmFDeDdRT292NTJlS0s3WnVpUG4",
       "image": "",
-      "published": "Fri, 11 Dec 2026 15:51:10 -0500",
+      "published": "Fri, 11 Dec 2026 10:53:26 GMT",
       "sections": [
-        "local"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
-      "id": "cc312f69ac7b87b4",
-      "source": "B2B Marketing Ops",
-      "headline": "Katie Chisam - yespress.io",
-      "summary": "Katie Chisam yespress.io",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBUTZWTllFTVdHc2tfWWMyQ1lhY0RoeGYwaWpnOEVId2hLR3BZTkJHdEVyMUQ0Mkd6a0lfYjNYVXY5ak1jdzlz?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBUTZWTllFTVdHc2tfWWMyQ1lhY0RoeGYwaWpnOEVId2hLR3BZTkJHdEVyMUQ0Mkd6a0lfYjNYVXY5ak1jdzlz",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 23:30:56 GMT",
-      "sections": [
-        "work-marketing"
+        "animals"
       ],
       "report_dates": [
         "2026-12-11"
@@ -756,6 +758,25 @@
       "published": "Fri, 11 Dec 2026 21:49:15 GMT",
       "sections": [
         "must-know"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
+      "id": "74814e0e2bdb421e",
+      "source": "Mental Health",
+      "headline": "Is Autism Becoming Neurodiversity? - Psychology Today",
+      "summary": "Is Autism Becoming Neurodiversity? Psychology Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGtZa3FnaGtDXzYtcll3Y0lwZGNQTUJDdzFPRUVQQVpGUTVMMkZ2QlA0U2Nfam1UVzc4QkFqTEE5dEtpLWJkWUQySlV2cjhSc0lQX1RHUEVpLU1OZEtHdURQakFzZkE5cEpsam1yM3dkbGNVQWxwT3REVU9pTm5DS1NfYjRVMWt4QzRUYUFpV1hFZFg5QlllcFVTakRPZVZEazNLUWF3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGtZa3FnaGtDXzYtcll3Y0lwZGNQTUJDdzFPRUVQQVpGUTVMMkZ2QlA0U2Nfam1UVzc4QkFqTEE5dEtpLWJkWUQySlV2cjhSc0lQX1RHUEVpLU1OZEtHdURQakFzZkE5cEpsam1yM3dkbGNVQWxwT3REVU9pTm5DS1NfYjRVMWt4QzRUYUFpV1hFZFg5QlllcFVTakRPZVZEazNLUWF3",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 01:01:19 GMT",
+      "sections": [
+        "wellbeing"
       ],
       "report_dates": [
         "2026-12-11"
@@ -803,25 +824,6 @@
       "appearances": 1
     },
     {
-      "id": "a08c6b365a308ae0",
-      "source": "NPR",
-      "headline": "Indonesia elects new vice president as authorities probe alleged plot",
-      "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-      "canonical_url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 08:55:39 -0500",
-      "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
       "id": "1d33d441b036d0cc",
       "source": "BBC Health",
       "headline": "I watched my son suffocate in a hospital bed as a tumour blocked his airway - the NHS needs to change",
@@ -860,16 +862,16 @@
       "appearances": 1
     },
     {
-      "id": "00ecb58f98e7295d",
-      "source": "Audubon",
-      "headline": "How Detroit Youth Are Becoming the Next Generation of Conservation Leaders - National Audubon Society",
-      "summary": "How Detroit Youth Are Becoming the Next Generation of Conservation Leaders National Audubon Society",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0tpNVUxUXl1bm5RTHNLcnotbnlvZkhPVnRKMGRtNFFSamRTTzRxMmNhWVhHWVc4MkpBb0xkMWlhN244dDlhVkVKdFdNd0pURHJSeWVDbk9BNlR1amZQWnZBclQxTlVtaTNYQlNxNW5XN3BOamhSajNvVTZpVTQyUXlKTjFFc1AzcENXRTdQcUxpWW1ITzhjRzkzNUJRV1VxU0NITHZJbkF5ZUd1cE9Kag?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0tpNVUxUXl1bm5RTHNLcnotbnlvZkhPVnRKMGRtNFFSamRTTzRxMmNhWVhHWVc4MkpBb0xkMWlhN244dDlhVkVKdFdNd0pURHJSeWVDbk9BNlR1amZQWnZBclQxTlVtaTNYQlNxNW5XN3BOamhSajNvVTZpVTQyUXlKTjFFc1AzcENXRTdQcUxpWW1ITzhjRzkzNUJRV1VxU0NITHZJbkF5ZUd1cE9Kag",
+      "id": "9b0be7ab73f2c42c",
+      "source": "Marketing Ops",
+      "headline": "HRtech Skill Liquidity: Turning Employee Capabilities Into a Flexible Internal Talent Economy - HRTech Series",
+      "summary": "HRtech Skill Liquidity: Turning Employee Capabilities Into a Flexible Internal Talent Economy HRTech Series",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTljTGtVLWZ5MkozOHR6UmNtQWxIbDRFcVJBN0N5RGVmMDI1OEVpWHZJNS0zQk1aYUVKekRZQWRydFBhRzgxWG55QWRDeElaRzhFVlE3SWVlaTZWNnZjbHhXVVhiZ3Q5SnVLNG90c2J0ZDFHSXlZTUNRMDRjUXJCWm1vTFA0U0EyQzRIbUpOaHpSWlE5bGluUm5fUkYyNUNuV0dsaERQaFExbUhHTEVJX3VPNFRSMDlWTFc5ZkNsa3VOU3V1?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTljTGtVLWZ5MkozOHR6UmNtQWxIbDRFcVJBN0N5RGVmMDI1OEVpWHZJNS0zQk1aYUVKekRZQWRydFBhRzgxWG55QWRDeElaRzhFVlE3SWVlaTZWNnZjbHhXVVhiZ3Q5SnVLNG90c2J0ZDFHSXlZTUNRMDRjUXJCWm1vTFA0U0EyQzRIbUpOaHpSWlE5bGluUm5fUkYyNUNuV0dsaERQaFExbUhHTEVJX3VPNFRSMDlWTFc5ZkNsa3VOU3V1",
       "image": "",
-      "published": "Fri, 11 Dec 2026 21:37:19 GMT",
+      "published": "Fri, 11 Dec 2026 07:17:12 GMT",
       "sections": [
-        "animals"
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-11"
@@ -955,44 +957,6 @@
       "appearances": 1
     },
     {
-      "id": "58f2bd61cccdfebd",
-      "source": "BBC Entertainment",
-      "headline": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-      "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60b2/live/6df26030-f56c-11f1-9d6e-911d62292df9.jpg",
-      "published": "Fri, 11 Dec 2026 14:55:06 GMT",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
-      "id": "7f00cb24c582a134",
-      "source": "BBC Technology",
-      "headline": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d18/live/83573150-f57e-11f1-9aeb-93c1e64a38f2.png",
-      "published": "Fri, 11 Dec 2026 16:21:44 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
       "id": "1f9800f86bff707c",
       "source": "BBC Entertainment",
       "headline": "First look at Ruth Jones and Steve Speirs comedy '35 years in the making'",
@@ -1003,44 +967,6 @@
       "published": "Fri, 11 Dec 2026 18:08:17 GMT",
       "sections": [
         "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
-      "id": "f9491f426abcb4c2",
-      "source": "Madison365",
-      "headline": "Finding their voice: IYT-Wisconsin students get firsthand lesson in government and civic engagement - Madison365",
-      "summary": "Finding their voice: IYT-Wisconsin students get firsthand lesson in government and civic engagement Madison365",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU0lKdE1xSjdpX0RsM2U2OUlHNHh6RUVia2Y2T0NzQmZsQzUxWFppcXd3SHlaMHFXMVRmSC1oSGxlS3ltWVVaRFFtVXl4N3JPaGhmV0g5ZFByb3AzMVBTbU01WFZsVWk5SVNpekoyVUtSV0xIUnRoYTNZWGdLUzNVaVJSVW5CVkgzellZdEc4eHlGa1lvdkxNZEpYbVdJWld2YXUwajd2dWpxbWFPTS1JOTI0alFLSC1NZFdLSlpYRQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU0lKdE1xSjdpX0RsM2U2OUlHNHh6RUVia2Y2T0NzQmZsQzUxWFppcXd3SHlaMHFXMVRmSC1oSGxlS3ltWVVaRFFtVXl4N3JPaGhmV0g5ZFByb3AzMVBTbU01WFZsVWk5SVNpekoyVUtSV0xIUnRoYTNZWGdLUzNVaVJSVW5CVkgzellZdEc4eHlGa1lvdkxNZEpYbVdJWld2YXUwajd2dWpxbWFPTS1JOTI0alFLSC1NZFdLSlpYRQ",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 12:00:28 GMT",
-      "sections": [
-        "local"
-      ],
-      "report_dates": [
-        "2026-12-11"
-      ],
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "appearances": 1
-    },
-    {
-      "id": "6a3b0d96c5dc13f2",
-      "source": "B2B Marketing Ops",
-      "headline": "Erin Marks - Global Chief Marketing Officer, Protecht - yespress.io",
-      "summary": "Erin Marks - Global Chief Marketing Officer, Protecht yespress.io",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xNmRwWDBtcEc1TVIwcG8wUFplRGl5Vk1kTVFBZGZoMFVScld1NW0yM3ViWmhpN2FmTHRsQjE4bkRyZXRR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xNmRwWDBtcEc1TVIwcG8wUFplRGl5Vk1kTVFBZGZoMFVScld1NW0yM3ViWmhpN2FmTHRsQjE4bkRyZXRR",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 18:14:19 GMT",
-      "sections": [
-        "work-marketing"
       ],
       "report_dates": [
         "2026-12-11"
@@ -1097,7 +1023,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
       "published": "Fri, 11 Dec 2026 17:03:26 GMT",
       "sections": [
-        "must-know"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-11"
@@ -1145,6 +1071,44 @@
       "appearances": 1
     },
     {
+      "id": "0e389be1ac75148f",
+      "source": "Madison Local",
+      "headline": "Candidate tracker: Madison mayor's race 2027 - Isthmus | Madison, Wisconsin",
+      "summary": "Candidate tracker: Madison mayor's race 2027 Isthmus | Madison, Wisconsin",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WcVJTMU9pLVF2U3plZ2pfWmppT2hUbnVCc0FleUMwMGNUX3Q5MVdMa1N4MWlLRkdQS0NZS0tpWHphVDlXNW55TjJfV3VxaFBJZk1kX281NzRQekZaV1hVclFCSmNTMnEyUDYzN1FyclV0WHktZ2c?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WcVJTMU9pLVF2U3plZ2pfWmppT2hUbnVCc0FleUMwMGNUX3Q5MVdMa1N4MWlLRkdQS0NZS0tpWHphVDlXNW55TjJfV3VxaFBJZk1kX281NzRQekZaV1hVclFCSmNTMnEyUDYzN1FyclV0WHktZ2c",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 16:15:00 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
+      "id": "c4c6e097d484886f",
+      "source": "Dane County",
+      "headline": "Business of the Year Awards recognize excellence of local companies and nonprofits - In Business Madison",
+      "summary": "Business of the Year Awards recognize excellence of local companies and nonprofits In Business Madison",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wTDV1c2ZKSXVZLWRmT3JfWFhyTTBIS2t0TEJaRFV2QzlsMlNlTk5iR3Q1ZzdSOFAyZi0zaG9YTTRvOXZ5RUJWLWlzT1dFZGI0UkY2Y1JBT1djZEtpRVJmX2l2S0xRc1BMMmhscFp3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wTDV1c2ZKSXVZLWRmT3JfWFhyTTBIS2t0TEJaRFV2QzlsMlNlTk5iR3Q1ZzdSOFAyZi0zaG9YTTRvOXZ5RUJWLWlzT1dFZGI0UkY2Y1JBT1djZEtpRVJmX2l2S0xRc1BMMmhscFp3",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 20:16:13 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
       "id": "5ddcf5105d48ad7d",
       "source": "Wisconsin Public Radio",
       "headline": "Bird lovers prepare for the Christmas Bird Count",
@@ -1183,6 +1147,25 @@
       "appearances": 1
     },
     {
+      "id": "618a254ff3313188",
+      "source": "Klaviyo",
+      "headline": "7 April Fools’ Day Marketing Ideas for 2026 - Klaviyo",
+      "summary": "7 April Fools’ Day Marketing Ideas for 2026 Klaviyo",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50SW0yMjZkQ3hnc05ZdXg2MHVvZURRdzdFMDJfVDY1ZmhGNDdyNzVxSGctSHJLMDNKQ3VJZXA0bnNVa1A3c1EwMnliT3pmUWE2SGRteS1HNGRRdVF5M2ZRSUln?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50SW0yMjZkQ3hnc05ZdXg2MHVvZURRdzdFMDJfVDY1ZmhGNDdyNzVxSGctSHJLMDNKQ3VJZXA0bnNVa1A3c1EwMnliT3pmUWE2SGRteS1HNGRRdVF5M2ZRSUln",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 22:08:11 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "appearances": 1
+    },
+    {
       "id": "9a245a1252c67689",
       "source": "Salesforce Marketing",
       "headline": "212 Squads. Five Days. Here’s What We Learned. - Salesforce",
@@ -1200,6 +1183,27 @@
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "appearances": 1
+    },
+    {
+      "id": "d8f43f0e41e69513",
+      "source": "BBC World",
+      "headline": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd17/live/b8a09d70-f479-11f1-a84a-317f12e8f123.jpg",
+      "published": "Thu, 10 Dec 2026 23:43:05 GMT",
+      "sections": [
+        "must-know",
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-11",
+        "2026-12-10"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
+      "appearances": 2
     },
     {
       "id": "0c7b63a8cac7ccb7",
@@ -1345,25 +1349,6 @@
       "published": "Thu, 10 Dec 2026 23:24:28 +0000",
       "sections": [
         "local"
-      ],
-      "report_dates": [
-        "2026-12-10"
-      ],
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "appearances": 1
-    },
-    {
-      "id": "3cbfdae9b79c1f93",
-      "source": "Wisconsin Public Radio",
-      "headline": "US Rep. Bryan Steil’s insider trading ban passes House",
-      "summary": "The U.S. House has passed a bill authored by Wisconsin U.S. Rep. Bryan Steil aimed at banning members of Congress, the U.S. Supreme Court and the president from insider stock trading.",
-      "url": "https://www.wpr.org/news/us-rep-bryan-steils-insider-trading-ban-passes-house",
-      "canonical_url": "https://www.wpr.org/news/us-rep-bryan-steils-insider-trading-ban-passes-house",
-      "image": "assets/images/clementine-madison-morning.webp",
-      "published": "Thu, 10 Dec 2026 22:22:35 +0000",
-      "sections": [
-        "big-story"
       ],
       "report_dates": [
         "2026-12-10"
@@ -2517,25 +2502,6 @@
       "published": "Thu, 10 Dec 2026 18:19:39 GMT",
       "sections": [
         "local"
-      ],
-      "report_dates": [
-        "2026-12-10"
-      ],
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "appearances": 1
-    },
-    {
-      "id": "d8f43f0e41e69513",
-      "source": "BBC World",
-      "headline": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd17/live/b8a09d70-f479-11f1-a84a-317f12e8f123.jpg",
-      "published": "Thu, 10 Dec 2026 23:43:05 GMT",
-      "sections": [
-        "must-know"
       ],
       "report_dates": [
         "2026-12-10"
