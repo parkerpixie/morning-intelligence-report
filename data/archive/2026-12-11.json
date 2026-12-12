@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T23:39:10.086232+00:00",
-  "generated_at_local": "2026-12-11T17:39:10.086232-06:00",
+  "generated_at": "2026-12-12T00:49:48.210671+00:00",
+  "generated_at_local": "2026-12-11T18:49:48.210671-06:00",
   "report_date": "2026-12-11",
   "top_story": {
     "source": "NPR",
@@ -12,20 +12,28 @@
   },
   "quick_scan": [
     {
-      "source": "BBC World",
-      "headline": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce22/live/b3ba4080-f551-11f1-a11e-7d1d67700488.jpg",
-      "published": "Fri, 11 Dec 2026 09:45:23 GMT"
-    },
-    {
       "source": "Ars Technica",
       "headline": "The passport data of world leaders was exposed by flaws in border systems",
       "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
       "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
       "published": "Fri, 11 Dec 2026 11:00:59 +0000"
+    },
+    {
+      "source": "BBC Technology",
+      "headline": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d18/live/83573150-f57e-11f1-9aeb-93c1e64a38f2.png",
+      "published": "Fri, 11 Dec 2026 16:21:44 GMT"
+    },
+    {
+      "source": "BBC Health",
+      "headline": "'Supply disruptions' to some HRT products",
+      "summary": "The Department of Health said it understands \"the impact medicine shortages can have on patients but wants to assure patients affected that a wide range of HRT medications remain available\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d139/live/6d96ab70-f547-11f1-a11e-7d1d67700488.jpg",
+      "published": "Fri, 11 Dec 2026 15:31:53 GMT"
     },
     {
       "source": "BBC Health",
@@ -44,20 +52,12 @@
       "published": "Fri, 11 Dec 2026 06:25:09 GMT"
     },
     {
-      "source": "BBC Health",
-      "headline": "I was in excruciating pain for years but doctors asked if it was all in my head",
-      "summary": "Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/145d/live/36175830-f4ba-11f1-a177-cdd300155b36.jpg",
-      "published": "Fri, 11 Dec 2026 01:21:52 GMT"
-    },
-    {
-      "source": "Mongabay",
-      "headline": "Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ - Mongabay",
-      "summary": "Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM1g2MlpleDJwdm9JYXZKS3NoTWZ3SmNXal85RHlXYVA2UDBwQnhRX3ZJM3N2djdSQ2pnclpOeDc2N2ZWdGJOYmNoVTBRYnRjcnNuc1FJcHJfbkNmWEszb014cGpIQVRiRFI4cUExNml1WVEtVFR4ajVMUmtnLUJXUjFfa29sWXJLSDdpejAzTkFUTHBTdmZyc0VmSXRycGQ4WDd3bEc4VmNWZmJZLU5DTDB0Q181OE9vTVo4MnBGTU1HUjlXclNFT9IBzgFBVV95cUxNZ0dJRjFFc19fYmsta3cwaENYWWdaMjBwazh1ZU9SVEdZVG8yWUVqeHhXc3RxMnNaeVV6OEI3VkZXRy1ONkp6MkpaYURXRXhZbDBpS29Pd2c4MnNGUmN5WDRrWUVsNE9vT1U1UHR1YzdDNDBNVEg0b29FWTVFVnY3NVdMVEtMazM3WkJDT2VrV0o3R1lyUXJXMUk2cW5ldjMxVjhVZmpFZUNZMy11cmp0RVlYMDVYTC1FX0VLOUJmd1AtZHhRaWhqUUd3V0x2dw?oc=5",
+      "source": "National Geographic Wildlife",
+      "headline": "What We Know About Punch the Monkey’s Death - National Geographic",
+      "summary": "What We Know About Punch the Monkey’s Death National Geographic",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXN2TVJNVzdLLXptbDdEdEZSbWNzc0k4SnJmclcyU1NuWGF4TXkyNFJWenZ5YjVSSUdYcUp1YkdqSU1WejJxc0tWbXBQR3B6MjBHXy1VeGNEMmxTVXEzN3E5enZOcEhzVC1kdHRQY1p1cndDaHo5SC1lWVg4ZUQ0RmRQajVHenpkU0NZ?oc=5",
       "image": "",
-      "published": "Wed, 09 Dec 2026 13:11:54 GMT"
+      "published": "Fri, 11 Dec 2026 21:10:39 GMT"
     },
     {
       "source": "Good News Network",
@@ -79,7 +79,7 @@
   "sections": {
     "local": [
       {
-        "source": "Madison Local",
+        "source": "Dane County",
         "headline": "One way the Dane County Sheriff’s Office coordinates with ICE - Isthmus | Madison, Wisconsin",
         "summary": "One way the Dane County Sheriff’s Office coordinates with ICE Isthmus | Madison, Wisconsin",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGNDX3RObldLNWcyLTRkeHJCUTB6VmpuWE5IWklnMUM4V19ITDlfNHBuVzhNRlljb0I0SDVodU9IT3lhRl9BMmN2QVdkeXNNS19CWnpZQUR4VHZUN09OOUhpblZNcDhiTWFmUkFhUUFtcHR2MHExXzl5X0RjNE9KMFZiUHBJN0g0M19zOVVWRUdDSGdWX0E?oc=5",
@@ -93,6 +93,14 @@
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wTDV1c2ZKSXVZLWRmT3JfWFhyTTBIS2t0TEJaRFV2QzlsMlNlTk5iR3Q1ZzdSOFAyZi0zaG9YTTRvOXZ5RUJWLWlzT1dFZGI0UkY2Y1JBT1djZEtpRVJmX2l2S0xRc1BMMmhscFp3?oc=5",
         "image": "",
         "published": "Fri, 11 Dec 2026 20:16:13 GMT"
+      },
+      {
+        "source": "BBC World",
+        "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+        "published": "Fri, 11 Dec 2026 23:53:09 GMT"
       },
       {
         "source": "Wisconsin Public Radio",
@@ -111,6 +119,14 @@
         "published": "Fri, 11 Dec 2026 17:49:05 +0000"
       },
       {
+        "source": "Madison Local",
+        "headline": "Record warmth before much cooler temperatures | Latest Weather Forecast - Channel 3000",
+        "summary": "Record warmth before much cooler temperatures | Latest Weather Forecast Channel 3000",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQXEwcHlpUWFwa0tEYS1oVEk0UDJFcUlQN0xpS29oRGliakZ4U1hXNlFUQXNuMmY3ZUVHRmlFSjY0WUhQRzROSjhsUkxpWldXbHgyNW5vY1ZsN1dhb09kSWZ5RUl0UUd2MnRBNlUyUEdmdEJURjY3QTYxWWMxbi1rT29kVnpQZ2JlLVpTVmJvUGV6Q3VLYzlvNW4zdVVHXzhRR05PSEg2amJUOTZhMFgzZkJRdXMxM2RqV3M5RzFidTlERFhvZ3RpakJJNWJsQVpmd1c4U3ZPQQ?oc=5",
+        "image": "",
+        "published": "Fri, 11 Dec 2026 22:30:00 GMT"
+      },
+      {
         "source": "Madison365",
         "headline": "Finding their voice: IYT-Wisconsin students get firsthand lesson in government and civic engagement - Madison365",
         "summary": "Finding their voice: IYT-Wisconsin students get firsthand lesson in government and civic engagement Madison365",
@@ -119,28 +135,12 @@
         "published": "Fri, 11 Dec 2026 12:00:28 GMT"
       },
       {
-        "source": "Wisconsin Public Radio",
-        "headline": "Over 100 years after ‘Christmas Tree Ship’ sank in Wisconsin waters, its legacy lives on",
-        "summary": "In the early 1900s, roughly two dozen sailing ships traveled the Great Lakes delivering Christmas trees from Michigan’s Upper Peninsula and Wisconsin’s Northwoods.",
-        "url": "https://www.wpr.org/news/100-years-christmas-tree-ship-sank-wisconsin-utopia-simmons",
+        "source": "Reuters",
+        "headline": "Two dead as gunman bearing a swastika opens fire at Milwaukee Islamic center, police say - Reuters",
+        "summary": "Two dead as gunman bearing a swastika opens fire at Milwaukee Islamic center, police say Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
         "image": "",
-        "published": "Fri, 11 Dec 2026 11:03:00 +0000"
-      },
-      {
-        "source": "Associated Press",
-        "headline": "At least 1 dead following Islamic Dawah Center shooting in Milwaukee - WKOW",
-        "summary": "At least 1 dead following Islamic Dawah Center shooting in Milwaukee WKOW",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOelFlM2JzU0JaOTRqMlI5UlN2YnBzQUtvS2tDamktZ0ZuWlRZMWF4TkpSUmhpQXFuUV9Bdkh6QUlWcDdZYVUtT1JLUUxhMGc4RlhIa0xpYzh4amJaWUIweDhNT1VFUVFSTWdtbE5yc3YxNWpaZ3pCZWJKTXFOOGFQUHIyV2xTNWZxQVo4cFRaZUQ4Q2JmRGtVWXEwT0V0T0Vmd2FzaHJaOFlhZnJHS1lzZkMyZFhVaHE5LUxmOWRiM1hFWDlZb0xJWmc4cy1MUFBZNzRBbDBrS1lScXFzb3RIaS0ybDRuTUFtVm5iNg?oc=5",
-        "image": "",
-        "published": "Fri, 11 Dec 2026 22:21:59 GMT"
-      },
-      {
-        "source": "Associated Press",
-        "headline": "2 dead, including suspected shooter, after shooting at Milwaukee mosque, AP source says - WPXI",
-        "summary": "2 dead, including suspected shooter, after shooting at Milwaukee mosque, AP source says WPXI",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSjVrOGw2TGlLRGVlZGxDaGIweWF4ZDU1TGx3YW9JZ3B1V3Jzcm00SVZMWlhkbVZtVENMeE9aQWRaRGIzT0x6WjAwWjNlMDctNHZwT3oyN19YTlZ2V2VxTmx3aGxfeFZQUzJyT1VRSXZqNWJ5a2pHX3l4SThVRy1RZDRfNmRhRlZXUlIyR21uLXpHd2ZDczFwN09wN2RYYmk3eWNOZi13X09oRkRxYU05MmI3WkVsekdFUlJzOW4zaThRMHEtY05ZQ1h5N2ktTXFwcjJxV1p4U0lCVkIx0gHwAUFVX3lxTE1EejVLYWZiTk42NllOWWRwYlRPZG9LYnJyVWFKTGVnRDVqdGY1bHkyc3prc0FEQXY1T1gwLWF6aml3MzYxNzAyeUxHUlYxYXBHdnozaERkbmNJSXdtZVFrV1FKNnRicUhnMTQ1RGFOZG5obDdKMG1pSHJOQktfN1NzMjVsSDkxeTNDVGlldExlRHFBdEo0UTZmVkl1d1RaZXhsaXd3TDNMWVZuQkZwNzVENkl5MWI4SF9mY1RNbERPbm02UFg2SjNLc0NlT3g0eENiQ2RETlpHSHpyclNlemw5TmI3b3VQSHQwTTV4bkpCaw?oc=5",
-        "image": "",
-        "published": "Fri, 11 Dec 2026 21:23:46 GMT"
+        "published": "Fri, 11 Dec 2026 23:56:16 GMT"
       }
     ],
     "must-know": [
@@ -177,6 +177,14 @@
         "published": "Fri, 11 Dec 2026 17:03:26 GMT"
       },
       {
+        "source": "Associated Press",
+        "headline": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details - WBAL-TV",
+        "summary": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details WBAL-TV",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXItbGk5d1NyWFJMeFZWb1VWRTBvdU5jV1B5Zmw5NkZoQlY5eFlHcUFja3ZJWkwxb0V1TF9jVmRKbFV4Z0k2clRnS3hKMWhXMllfcUxHbFc0MU1vZkdnT0JaUXl5dGtNNWp1ZVpQX3dKQ0JZUHRRMWdPcGxxd3ZRaGVHMlg?oc=5",
+        "image": "",
+        "published": "Fri, 11 Dec 2026 10:09:00 GMT"
+      },
+      {
         "source": "BBC US & Canada",
         "headline": "Jensen Huang was unsure if he had security clearance. How is that possible?",
         "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
@@ -186,27 +194,19 @@
       },
       {
         "source": "Reuters",
+        "headline": "Maryland Governor Declares State of Emergency Amid Cyberattacks on Unemployment Insurance System - U.S. News & World Report",
+        "summary": "Maryland Governor Declares State of Emergency Amid Cyberattacks on Unemployment Insurance System U.S. News & World Report",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTEdMQkxhYXNtRndWWTFnMEstVWtEQlpmR3FZTkwwWDVLMWlibkhiRGhFM1g0WTh4MmszUjNaakdWRmNIaFJ5dGNOanREbG91VFdQc0dackR5SVNkWjh6Nk5TdVpCYWVwb2VaSndFeG1mOF9xSHNRRHlXNmhiLWt6ZnN4N2x6V29mUWltQjJiMVFJSk5TUnlHQXU1MThFTHV0RXM2UzMxWEpPZWd3NUlGWUZQdU0waGFYZWtDZ3FGWnhwVW1jeE9IaG90M1VySk5uMENSSDJPZTRDY3FvNmUzb25tNXNESEcw?oc=5",
+        "image": "",
+        "published": "Fri, 11 Dec 2026 23:40:00 GMT"
+      },
+      {
+        "source": "Reuters",
         "headline": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
         "summary": "Russia's Putin agrees to a holiday ceasefire in Ukraine Reuters",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
         "image": "",
         "published": "Fri, 11 Dec 2026 22:30:06 GMT"
-      },
-      {
-        "source": "Reuters",
-        "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-        "summary": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-        "image": "",
-        "published": "Fri, 11 Dec 2026 22:01:44 GMT"
-      },
-      {
-        "source": "Associated Press",
-        "headline": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK - KSAT",
-        "summary": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK KSAT",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdi05bG9BdEJoa3RqZ3lqeGlhLU4zZlNBNFNnT0VmTW4wUE04LUxxcVhoU1FrUlJockhCRFFudzhoMER5WkdhMFNPVkdxQWJrbWhUUmY1U2d0cnEyelhFdXp3emRLUmEyd01mWXNRRDhRUlZqdEtxWmFfLU1ZcjdXLWE2NHoxSXYxVkVOaGpLTjV5bzBwbExUZUotdkJUZzhRLUxqTDJMdHEzQWFUbElNVkxtWS1DaWhpV3IyUklKSmh4TGtveWVqX244cHZQd2lxYjVZSVpuX3A4ZlpyVUE?oc=5",
-        "image": "",
-        "published": "Fri, 11 Dec 2026 21:11:27 GMT"
       }
     ],
     "ai-tech": [
@@ -248,7 +248,7 @@
         "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
         "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-        "published": "Fri, 11 Dec 2026 21:22:27 GMT"
+        "published": "Sat, 12 Dec 2026 00:28:04 GMT"
       },
       {
         "source": "BBC Technology",
@@ -301,6 +301,14 @@
         "published": "Fri, 11 Dec 2026 07:17:12 GMT"
       },
       {
+        "source": "Salesforce Marketing",
+        "headline": "212 Squads. Five Days. Here’s What We Learned. - Salesforce",
+        "summary": "212 Squads. Five Days. Here’s What We Learned. Salesforce",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qWkZPV3lHNVMtMXdiS3dUYVBHWWNBdUdZY2otUWpDSFB0eGlsYVRZN0diUUFwWWlSXzR4WjdPVnBwUVZDY1J5Y0JLOFdjeG9fZFJpSVNkVXp3QU1NS2pRbWhKNzJuclhjVFZNR3V4cW10WmFSQUl1blVwV0VkQQ?oc=5",
+        "image": "",
+        "published": "Sat, 12 Dec 2026 00:28:31 GMT"
+      },
+      {
         "source": "Marketing Brew",
         "headline": "Inside Ritual’s push into perimenopause products",
         "summary": "The brand estimates that 40% of the brand’s customers are going through perimenopause and is looking to address that with new supplements.",
@@ -331,14 +339,6 @@
         "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption?utm_source=&utm_medium=syndication&utm_campaign=feed",
         "image": "",
         "published": "Fri, 11 Dec 2026 15:45:52 +0000"
-      },
-      {
-        "source": "Customer Data",
-        "headline": "Oracle Named a Leader in the 2026 Gartner® Magic Quadrant™ for the CRM Customer Engagement Center - Yahoo Finance Singapore",
-        "summary": "Oracle Named a Leader in the 2026 Gartner® Magic Quadrant™ for the CRM Customer Engagement Center Yahoo Finance Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSlNFVzRnR0xYQUl1OFhUQ3Z1bGdUdGlvU3RFSUFZX0RCaWQza3I0cGhNcU0xckFYTXA5OHk5NERCVGh0YUNTemxVcDhTTVhCWVkwUVJWUkxfeXhOZkFZeWh0SU4xVXpMcHcyZjdMeTE0ZmxnVjFKY3Nfb0Y2bmVuOVVtR0s4bTct?oc=5",
-        "image": "",
-        "published": "Fri, 11 Dec 2026 14:37:00 GMT"
       }
     ],
     "wellbeing": [
@@ -364,7 +364,15 @@
         "summary": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths Centers for Disease Control and Prevention | CDC (.gov)",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnBZcjgzTXNKeWtiTThlZkRJQks4WUM4Q0o5M0R2SFRWQlgzeUpYdURqSHYzVG1QcUNtdGd4WlUzaDlyUENEMEhqR2FMZ0RVQ2tpMTdtYkRwVDVHRktYTlZSVVFGODVBZlFuQXNud0hUbko5anJ5TnZ1WjlNTVpBSmZuRkdyRXdwa3NQelp2Zk5iV0xiamp0MFBtdUNXOGFweU1WUFdjWTUxZEJjWEdlOUhwMi1OZFJUUnd3X3lnUDZmSWZXLVFoeE9CczY?oc=5",
         "image": "",
-        "published": "Fri, 11 Dec 2026 20:03:45 GMT"
+        "published": "Fri, 11 Dec 2026 20:53:32 GMT"
+      },
+      {
+        "source": "BBC Health",
+        "headline": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+        "summary": "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11eb/live/570f6140-f55f-11f1-a67a-55122d942ca0.jpg",
+        "published": "Sat, 12 Dec 2026 00:11:39 GMT"
       },
       {
         "source": "BBC Health",
@@ -373,14 +381,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8567/live/2bc46d50-f578-11f1-bfbb-f7af3aca34ba.jpg",
         "published": "Fri, 11 Dec 2026 23:00:08 GMT"
-      },
-      {
-        "source": "BBC Health",
-        "headline": "'Supply disruptions' to some HRT products",
-        "summary": "The Department of Health said it understands \"the impact medicine shortages can have on patients but wants to assure patients affected that a wide range of HRT medications remain available\".",
-        "url": "https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d139/live/6d96ab70-f547-11f1-a11e-7d1d67700488.jpg",
-        "published": "Fri, 11 Dec 2026 15:31:53 GMT"
       },
       {
         "source": "Medical Xpress",
@@ -434,11 +434,19 @@
       },
       {
         "source": "Associated Press",
-        "headline": "Netflix wins US broadcast rights to the 2030 and 2034 Men's World Cups, AP sources say - WKOW",
-        "summary": "Netflix wins US broadcast rights to the 2030 and 2034 Men's World Cups, AP sources say WKOW",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNEgtQzRKcVZ5ZllOSTh5a185bmFtMllkV1ZpVldPLWNIU3AyemxNMlJxOVpJeEMxMzU2Y2x2Y1VwSGNTU0loaTRReS1aLS1aNjZncW5PSE5STXAwQ2JaT0UxdnRzcG9DME16dzJobnRoQmRVajBBS3Z1eFZFWG1KWnFlaTJ5bkk4bFB6d1RMeUFncmk5MDlheDFWLUdKb1U4UTVfUG1jdm16d19SdTY0UHg4Qy1BWWJlSW9fOERmMXM2YU9ydDA4RHBESTVCRkFXRUtrNEVNYkFnaTlJeVVpZ2I5d3BUczJaVzNXQl93NnB2SXF1ME55cFZPZnM?oc=5",
+        "headline": "Netflix wins US broadcast rights to the 2030 and 2034 men's World Cups, AP sources say - ABC30 Fresno",
+        "summary": "Netflix wins US broadcast rights to the 2030 and 2034 men's World Cups, AP sources say ABC30 Fresno",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkpEcDZXQ2dvQ0Zwb2t5ZWFtdkt6ZjZqSFN3d0dId1RFWU5YTHM2WHo1VGlQVDhtY0ZXQnpBQ3pvdjNjbTdta2RTY2NNbFdmRzhxaHhDcUduSGpJYWRDYjMtY0UzZ2ZlMnVoc1dxLVNGaXJrS3JBWW9GUHJ1TFBJZ0UyaUJPUzdjTjRvamNjM0FZY1JyVWpUbXAyQkttUkw1U1VfZU42WlVMY0k?oc=5",
         "image": "",
-        "published": "Fri, 11 Dec 2026 17:23:00 GMT"
+        "published": "Sat, 12 Dec 2026 00:23:21 GMT"
+      },
+      {
+        "source": "Variety",
+        "headline": "Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’",
+        "summary": "Denis Villeneuve’s own mother has an opinion about James Bond. So do his brothers. And, he suspects, probably even the Pope. “Everybody has an opinion about Bond,” Villeneuve tells Variety. “Your president has an opinion about who should be Bond.” The debate quieted, at least officially, on Nov. 16, when Amazon MGM Studios named Robert",
+        "url": "https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/P1091NJA.jpg",
+        "published": "Sat, 12 Dec 2026 00:25:15 +0000"
       },
       {
         "source": "Pitchfork",
@@ -463,14 +471,6 @@
         "url": "https://www.bbc.co.uk/news/articles/crpdwp031jn5o?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/221a/live/a1458f50-f41f-11f1-b8bd-d3908260e3b1.jpg",
         "published": "Fri, 11 Dec 2026 18:08:17 GMT"
-      },
-      {
-        "source": "Variety",
-        "headline": "Hollywood Tax Credit Backers Look to 2027 as Time Runs Out on Lame Duck Session",
-        "summary": "Backers of a federal film incentive won’t officially give up on passing the bill this session until Congress adjourns next week. But with the Senate poised to pass a government funding resolution on Friday, and no other bill emerging that could serve as a vehicle for a Hollywood tax credit, supporters now recognize that it",
-        "url": "https://variety.com/2026/film/news/hollywood-tax-credit-2027-lame-duck-congress-1236972646/",
-        "image": "https://variety.com/wp-content/uploads/2026/10/Capitol-Hill-Federal-Tax-Incentive-Watch.jpg",
-        "published": "Fri, 11 Dec 2026 19:27:09 +0000"
       }
     ],
     "animals": [
@@ -507,14 +507,6 @@
         "published": "Fri, 11 Dec 2026 21:53:29 +0000"
       },
       {
-        "source": "Associated Press",
-        "headline": "Michigan signs Jake Dickert to 6-year, $64M deal and Wake Forest turns him loose before CFP game - FOX 56 News",
-        "summary": "Michigan signs Jake Dickert to 6-year, $64M deal and Wake Forest turns him loose before CFP game FOX 56 News",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWFBEaWs4Zkl3YlVrMXNJbktfVE51d2h1OGVqMldjTVlFU0RzY1UybWVEQmRzcFl5NHpqMTRWUUI2ajNLbTV6ampnOFU2NEx4bm5BbV8ySmtmVnJwSFVsck5GTHRJRVUzYnhaT2ZWM3J6RFg4RmdXT2pVZFdIWWlVTmoxOUktZ1BBaUdEVTdzMjYzY1hUS2poS0s1TTR3NlNva1NqMVBPWFp2c2dabjJFZWtfZ2Jnc3VQUUpZVXJ3UXBvdTl4VlNHMmd0bVBEVUJzUUQ2RjNrem5nY1HSAeABQVVfeXFMT2FmbDVYWXRWbnpHeVBKUXJOVVMzQjhGa3BzV1A1YjlBQzVkQ2c2MlFvalZjNlAyYlhwMVhVYWFXTnI3R2NMNkN6NGl1SDhGQVNyd1Q4TGRZeWV5aWZKNU00T2pRdjhtM2NZb3l2RVh6R1BhZVJHbVh0d0swaEgwWUNxbHV1VkRSMjRZMVh2S1p1d2pLMFZiMnZaU05pcEVUSEdkT3hEMk1Uckx6bkpydUZXZGlfYXJuT0Y4S0haZFhBNGJqS1AyZTJZS2UtVDhnb2xoUmZUakZIV1hsbDluVTk?oc=5",
-        "image": "",
-        "published": "Fri, 11 Dec 2026 19:15:52 GMT"
-      },
-      {
         "source": "Animals",
         "headline": "Wildlife officials dart an escaped tiger in India but it evades capture again - ABC News - Breaking News, Latest News and Videos",
         "summary": "Wildlife officials dart an escaped tiger in India but it evades capture again ABC News - Breaking News, Latest News and Videos",
@@ -531,12 +523,20 @@
         "published": "Fri, 11 Dec 2026 13:10:00 +0000"
       },
       {
-        "source": "Animals",
-        "headline": "Dominical Wildlife Sanctuary Where Tours Fund Animal Rescue Wins Award - The Tico Times",
-        "summary": "Dominical Wildlife Sanctuary Where Tours Fund Animal Rescue Wins Award The Tico Times",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGdYMGZvM2s3QjI1X09xQmV3OWtTeHlvQnhuNl9UVzhHNlZvbFFCLWhfX0VBSjRlQ2RrbFFFc1JSZW5QSXBEWTJ4TS16S1Q4VWhiSEZ2eUdSMGhGSkFtclJQOW5HT3M5THhHSUQ1NGVlNXdqYTZ4VlNZLVp3S3FGaQ?oc=5",
+        "source": "Mongabay",
+        "headline": "Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ - Mongabay",
+        "summary": "Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ Mongabay",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM1g2MlpleDJwdm9JYXZKS3NoTWZ3SmNXal85RHlXYVA2UDBwQnhRX3ZJM3N2djdSQ2pnclpOeDc2N2ZWdGJOYmNoVTBRYnRjcnNuc1FJcHJfbkNmWEszb014cGpIQVRiRFI4cUExNml1WVEtVFR4ajVMUmtnLUJXUjFfa29sWXJLSDdpejAzTkFUTHBTdmZyc0VmSXRycGQ4WDd3bEc4VmNWZmJZLU5DTDB0Q181OE9vTVo4MnBGTU1HUjlXclNFT9IBzgFBVV95cUxNZ0dJRjFFc19fYmsta3cwaENYWWdaMjBwazh1ZU9SVEdZVG8yWUVqeHhXc3RxMnNaeVV6OEI3VkZXRy1ONkp6MkpaYURXRXhZbDBpS29Pd2c4MnNGUmN5WDRrWUVsNE9vT1U1UHR1YzdDNDBNVEg0b29FWTVFVnY3NVdMVEtMazM3WkJDT2VrV0o3R1lyUXJXMUk2cW5ldjMxVjhVZmpFZUNZMy11cmp0RVlYMDVYTC1FX0VLOUJmd1AtZHhRaWhqUUd3V0x2dw?oc=5",
         "image": "",
-        "published": "Wed, 09 Dec 2026 15:00:00 GMT"
+        "published": "Wed, 09 Dec 2026 13:11:54 GMT"
+      },
+      {
+        "source": "Audubon",
+        "headline": "How Detroit Youth Are Becoming the Next Generation of Conservation Leaders - National Audubon Society",
+        "summary": "How Detroit Youth Are Becoming the Next Generation of Conservation Leaders National Audubon Society",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0tpNVUxUXl1bm5RTHNLcnotbnlvZkhPVnRKMGRtNFFSamRTTzRxMmNhWVhHWVc4MkpBb0xkMWlhN244dDlhVkVKdFdNd0pURHJSeWVDbk9BNlR1amZQWnZBclQxTlVtaTNYQlNxNW5XN3BOamhSajNvVTZpVTQyUXlKTjFFc1AzcENXRTdQcUxpWW1ITzhjRzkzNUJRV1VxU0NITHZJbkF5ZUd1cE9Kag?oc=5",
+        "image": "",
+        "published": "Fri, 11 Dec 2026 21:37:19 GMT"
       }
     ],
     "wonderful": [
