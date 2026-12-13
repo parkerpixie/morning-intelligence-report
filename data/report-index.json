@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-12.json",
-  "report_date": "2026-12-12",
-  "generated_at": "2026-12-13T02:58:53.635305+00:00",
-  "edition_count": 150,
+  "latest": "data/archive/2026-12-13.json",
+  "report_date": "2026-12-13",
+  "generated_at": "2026-12-13T21:48:15.342984+00:00",
+  "edition_count": 151,
   "editions": [
+    {
+      "report_date": "2026-12-13",
+      "generated_at": "2026-12-13T21:48:15.342984+00:00",
+      "path": "data/archive/2026-12-13.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-12",
       "generated_at": "2026-12-13T02:58:53.635305+00:00",
