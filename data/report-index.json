@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-13.json",
-  "report_date": "2026-12-13",
-  "generated_at": "2026-12-14T02:30:49.334975+00:00",
-  "edition_count": 151,
+  "latest": "data/archive/2026-12-14.json",
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-15T01:58:16.195045+00:00",
+  "edition_count": 152,
   "editions": [
+    {
+      "report_date": "2026-12-14",
+      "generated_at": "2026-12-15T01:58:16.195045+00:00",
+      "path": "data/archive/2026-12-14.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+        "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+        "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg"
+      },
+      "story_count": 65,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 0
+      }
+    },
     {
       "report_date": "2026-12-13",
       "generated_at": "2026-12-14T02:30:49.334975+00:00",
