@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-14.json",
-  "report_date": "2026-12-14",
-  "generated_at": "2026-12-15T04:04:03.681593+00:00",
-  "edition_count": 152,
+  "latest": "data/archive/2026-12-15.json",
+  "report_date": "2026-12-15",
+  "generated_at": "2026-12-15T06:42:18.316868+00:00",
+  "edition_count": 153,
   "editions": [
+    {
+      "report_date": "2026-12-15",
+      "generated_at": "2026-12-15T06:42:18.316868+00:00",
+      "path": "data/archive/2026-12-15.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg"
+      },
+      "story_count": 65,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 0
+      }
+    },
     {
       "report_date": "2026-12-14",
       "generated_at": "2026-12-15T04:04:03.681593+00:00",
