@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-16.json",
-  "report_date": "2026-12-16",
-  "generated_at": "2026-12-16T20:19:08.207373+00:00",
-  "edition_count": 154,
+  "latest": "data/archive/2026-12-17.json",
+  "report_date": "2026-12-17",
+  "generated_at": "2026-12-17T13:17:55.868320+00:00",
+  "edition_count": 155,
   "editions": [
+    {
+      "report_date": "2026-12-17",
+      "generated_at": "2026-12-17T13:17:55.868320+00:00",
+      "path": "data/archive/2026-12-17.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+        "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-16",
       "generated_at": "2026-12-16T20:19:08.207373+00:00",
