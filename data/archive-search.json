@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T13:19:05.516693+00:00",
+  "generated_at": "2026-12-17T14:39:50.522320+00:00",
   "edition_count": 155,
   "story_count": 9603,
   "stories": [
@@ -119,6 +119,25 @@
       "appearances": 1
     },
     {
+      "id": "beea060f09140f09",
+      "source": "The Verge",
+      "headline": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "canonical_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "image": "",
+      "published": "2026-12-17T08:30:00-05:00",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "appearances": 1
+    },
+    {
       "id": "619ef733a5301fd9",
       "source": "BBC US & Canada",
       "headline": "What's in the new Epstein bill and why is Trump trying to block it?",
@@ -138,16 +157,73 @@
       "appearances": 1
     },
     {
+      "id": "e5c3cf1ee96ed88a",
+      "source": "Madison Local",
+      "headline": "What Wisconsin's changing weather means for leaf pickup in Madison - Spectrum News 13",
+      "summary": "What Wisconsin's changing weather means for leaf pickup in Madison Spectrum News 13",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUktTUTl5UzdiT1VMd0gyN0NmQjN6T0lYTlgzUGNxQU5WMF9tSzZUUE1McGNIcE13bjBpNndDOWJ5X285dkpUMTVHb3hsLUhfUGlTVVBOdmw3bHhJTHVCM2NEVFJHV0N5TndfZmlIS3l6LTZZRzE4eVhsUWRoYW1aTFYwMFRBV0JtWVNpY196MHJlNklDb3BqXw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUktTUTl5UzdiT1VMd0gyN0NmQjN6T0lYTlgzUGNxQU5WMF9tSzZUUE1McGNIcE13bjBpNndDOWJ5X285dkpUMTVHb3hsLUhfUGlTVVBOdmw3bHhJTHVCM2NEVFJHV0N5TndfZmlIS3l6LTZZRzE4eVhsUWRoYW1aTFYwMFRBV0JtWVNpY196MHJlNklDb3BqXw",
+      "image": "",
+      "published": "Wed, 16 Dec 2026 23:16:38 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "appearances": 1
+    },
+    {
       "id": "55761a120cdd8f18",
       "source": "BBC World",
-      "headline": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
-      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+      "headline": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
       "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ba5/live/a2b803d0-f9ed-11f1-857b-116d6e26972c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
       "published": "Thu, 17 Dec 2026 07:52:54 GMT",
       "sections": [
-        "must-know"
+        "big-story"
+      ],
+      "report_dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "appearances": 1
+    },
+    {
+      "id": "d9bcdcf19ba94c10",
+      "source": "NPR",
+      "headline": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+      "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "canonical_url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "appearances": 1
+    },
+    {
+      "id": "01aa96d68db44d62",
+      "source": "Animals",
+      "headline": "Warner outstanding grad nominee: Carolina Castano, fish, wildlife, and conservation biology - Colorado State University",
+      "summary": "Warner outstanding grad nominee: Carolina Castano, fish, wildlife, and conservation biology Colorado State University",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGY4YjZCZGVwQ25GMmJxbnVveFl4QWVPTXMwR3RYY0Z5NUE1SGdVcGtEaXpuWGVheFFrT015ZnVocFNmVkI2LTU3ZFpwY2x2WlRoNWRxOWM0RnJPVHU0c2c0Y2V6VVZHN3Fnd3RYLTFIcTZVcElEc2I2NXFxLVE1bi1WdDU3WW53?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGY4YjZCZGVwQ25GMmJxbnVveFl4QWVPTXMwR3RYY0Z5NUE1SGdVcGtEaXpuWGVheFFrT015ZnVocFNmVkI2LTU3ZFpwY2x2WlRoNWRxOWM0RnJPVHU0c2c0Y2V6VVZHN3Fnd3RYLTFIcTZVcElEc2I2NXFxLVE1bi1WdDU3WW53",
+      "image": "",
+      "published": "Mon, 14 Dec 2026 18:28:00 GMT",
+      "sections": [
+        "animals"
       ],
       "report_dates": [
         "2026-12-17"
@@ -261,26 +337,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
       "published": "Thu, 17 Dec 2026 10:58:14 GMT",
       "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-17"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "appearances": 1
-    },
-    {
-      "id": "c1d3fab89032b110",
-      "source": "Lifecycle Marketing",
-      "headline": "Top 10 Best Email Deliverability Services In India In 2027 - Inventiva",
-      "summary": "Top 10 Best Email Deliverability Services In India In 2027 Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMkZrVXVkSTN2cWNJcWVhUHFiOUFqWUpCcFprQWI2S0d4S1FpYThnckY2U2xFZE9mVTVyZVlyaGQzV3hqdVM3N0xBQlRqZEcteE9kLS1MT3YxaGpyMENyUG1takwzbHBRX0FhV0pZSDMtdkhYSHdSX0JON0Y4cDczelpCX0lid3RFTkVHNkVpWkw1MTNWa1JuTUF3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMkZrVXVkSTN2cWNJcWVhUHFiOUFqWUpCcFprQWI2S0d4S1FpYThnckY2U2xFZE9mVTVyZVlyaGQzV3hqdVM3N0xBQlRqZEcteE9kLS1MT3YxaGpyMENyUG1takwzbHBRX0FhV0pZSDMtdkhYSHdSX0JON0Y4cDczelpCX0lid3RFTkVHNkVpWkw1MTNWa1JuTUF3",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 20:59:25 GMT",
-      "sections": [
-        "work-marketing"
+        "must-know"
       ],
       "report_dates": [
         "2026-12-17"
@@ -309,25 +366,6 @@
       "appearances": 1
     },
     {
-      "id": "c938fb3a09645978",
-      "source": "Mental Health",
-      "headline": "The popular idea of ‘masked’ autism and ADHD doesn’t add up - Psyche",
-      "summary": "The popular idea of ‘masked’ autism and ADHD doesn’t add up Psyche",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sections": [
-        "wellbeing"
-      ],
-      "report_dates": [
-        "2026-12-17"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "appearances": 1
-    },
-    {
       "id": "952cd283875bfa26",
       "source": "Adweek",
       "headline": "The Next Frontier of Precision Healthcare Marketing - ADWEEK",
@@ -347,16 +385,16 @@
       "appearances": 1
     },
     {
-      "id": "6b6c5f88db60b00f",
-      "source": "NPR",
-      "headline": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-      "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-      "canonical_url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "id": "1e4cb784edb2f29b",
+      "source": "BBC Health",
+      "headline": "The dads trading school-run hair nightmares for lessons in plaits",
+      "summary": "The Dad Do Club was created to help men learn how do to their daughters hair.",
+      "url": "https://www.bbc.co.uk/news/articles/cw2030z0d75po?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cw2030z0d75po",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1d5/live/0e35c400-fa23-11f1-91c1-c7d81c9d339a.jpg",
+      "published": "Thu, 17 Dec 2026 14:07:02 GMT",
       "sections": [
-        "ai-tech"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-17"
@@ -385,25 +423,6 @@
       "appearances": 1
     },
     {
-      "id": "402d43f834adad9f",
-      "source": "Animals",
-      "headline": "Song Hye-kyo donation — Star Donates $38,000 to Animal Shelter - The Korea Daily",
-      "summary": "Song Hye-kyo donation — Star Donates $38,000 to Animal Shelter The Korea Daily",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HQm00bkNodnZjajR1b3VlXzNtUW1aVWNhcXVzOVpnWFhJb05fUWVsc0E4YzVjXzBXZWwtb0tvWEw3Y3Z2aEViVzl3cW9tVWJSQWJ6dHRHSGlvZ09y?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HQm00bkNodnZjajR1b3VlXzNtUW1aVWNhcXVzOVpnWFhJb05fUWVsc0E4YzVjXzBXZWwtb0tvWEw3Y3Z2aEViVzl3cW9tVWJSQWJ6dHRHSGlvZ09y",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 11:11:48 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-17"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "appearances": 1
-    },
-    {
       "id": "bf80f4bbdd2fd7a3",
       "source": "Variety",
       "headline": "Sky Italia Appoints Former Italian State Broadcaster RAI Chief Fabrizio Salini as EVP of Sports, News, and Entertainment",
@@ -414,25 +433,6 @@
       "published": "Thu, 17 Dec 2026 09:50:14 +0000",
       "sections": [
         "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-17"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "appearances": 1
-    },
-    {
-      "id": "ed66af3ad40151a3",
-      "source": "Good News Network",
-      "headline": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
-      "summary": "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco plant a chance to turn over a new leaf by helping fight cancer rather than cause it. A team at the University of Copenhagen has successfully engineered a tobacco relative to produce paclitaxel, one of the",
-      "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
-      "canonical_url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug",
-      "image": "",
-      "published": "Tue, 15 Dec 2026 19:30:52 +0000",
-      "sections": [
-        "quick-scan"
       ],
       "report_dates": [
         "2026-12-17"
@@ -480,6 +480,25 @@
       "appearances": 1
     },
     {
+      "id": "a6ea7c8b8fadf37c",
+      "source": "Animals",
+      "headline": "Report Exposes Magnitude of Mexico’s Exotic Animal ‘Narco Pets’ Crisis - Center for Biological Diversity",
+      "summary": "Report Exposes Magnitude of Mexico’s Exotic Animal ‘Narco Pets’ Crisis Center for Biological Diversity",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZzdxWjEwN1IwX0FSUHUwcVd0cG9fdk9iVTk0b1lCVlBMUkgyWkpDMU1TR3dwMWJmWVdZVWFfaDNNWUY5bXZfZXNLcnlwUzJuSXI3V1pWZ0RSMHZ3bTZxRkk3dnMxbU5IRmEwZVBOMzZnNVptQXV1OWk2cDNLQ1hqT2JZRUo3VTluRGJWaTllNXZ4NUphYlNseVBISnVqNWU3MVlhaE5DdmpOdnN2a2EyLWZvUGZkc0xWVmI0S1dKNzMwMW4xRUxVUm1zOXBpZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZzdxWjEwN1IwX0FSUHUwcVd0cG9fdk9iVTk0b1lCVlBMUkgyWkpDMU1TR3dwMWJmWVdZVWFfaDNNWUY5bXZfZXNLcnlwUzJuSXI3V1pWZ0RSMHZ3bTZxRkk3dnMxbU5IRmEwZVBOMzZnNVptQXV1OWk2cDNLQ1hqT2JZRUo3VTluRGJWaTllNXZ4NUphYlNseVBISnVqNWU3MVlhaE5DdmpOdnN2a2EyLWZvUGZkc0xWVmI0S1dKNzMwMW4xRUxVUm1zOXBpZw",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 14:32:06 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "appearances": 1
+    },
+    {
       "id": "44f4b1764708748e",
       "source": "BBC Entertainment",
       "headline": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
@@ -499,16 +518,16 @@
       "appearances": 1
     },
     {
-      "id": "921edae9c3839d58",
-      "source": "Wisconsin News",
-      "headline": "President Eric Baumgartner named to Wisconsin 275 - Milwaukee School of Engineering",
-      "summary": "President Eric Baumgartner named to Wisconsin 275 Milwaukee School of Engineering",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDdkWGVnZ2JZaGJZWVNiNXY0cVJEc0duVUJVQzNmMUl2Z21wRFprUGgwUVJtZkxzWmVzSDRRNzh1b0ptbXJIWG0yMUNXaEVFTEFmWkJaVWZTeWpFcDNyVzNENlNSRExNX3p5QjZ4aE9acVdlaVQzc2Z3WTJ4aW1HQkcwTk9YM2VOUW9ULWdDOVpIb1V5cHFMM0Z3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDdkWGVnZ2JZaGJZWVNiNXY0cVJEc0duVUJVQzNmMUl2Z21wRFprUGgwUVJtZkxzWmVzSDRRNzh1b0ptbXJIWG0yMUNXaEVFTEFmWkJaVWZTeWpFcDNyVzNENlNSRExNX3p5QjZ4aE9acVdlaVQzc2Z3WTJ4aW1HQkcwTk9YM2VOUW9ULWdDOVpIb1V5cHFMM0Z3",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 20:55:54 GMT",
+      "id": "7619a5c6999f0fe4",
+      "source": "BBC US & Canada",
+      "headline": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/95e82af0-fa0f-11f1-9bd3-41cc38a77406.jpg",
+      "published": "Thu, 17 Dec 2026 13:52:29 GMT",
       "sections": [
-        "local"
+        "must-know"
       ],
       "report_dates": [
         "2026-12-17"
@@ -660,7 +679,7 @@
       "image": "",
       "published": "Wed, 16 Dec 2026 19:18:00 GMT",
       "sections": [
-        "quick-scan"
+        "local"
       ],
       "report_dates": [
         "2026-12-17"
@@ -670,16 +689,16 @@
       "appearances": 1
     },
     {
-      "id": "8cae9c8a8bc0d093",
-      "source": "Animals",
-      "headline": "Meet Claire Smith, the Australian wildlife advocate who founded Queensland's first 24-hour rescue service - The Times of India",
-      "summary": "Meet Claire Smith, the Australian wildlife advocate who founded Queensland's first 24-hour rescue service The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPWm1DY0k4cEFjdFB1YmRCRVdCWHYtalpmWjVVbVdTdGFCTTR3V0p5SExNVFpXVDNZazBvdDF3U0ZNcllpZWxUSGltRlduNkdmSDhIaG9uTzhaYjg5TnJWQndXbk1yUnFhOUVFcTlPbU9HSmd0aWdwQzBETklOZ1dmZlFqZGE1NmhYS3NMRGRlOUNjZWVkcVI1MWU4SWFJVVVUMUxJRU5WVzFVWkIzNjJ2MUJnZ0NXVXJtUkFYLWJ2b1pkRXQ2VGJzcDRWWHlxOUZMazZ6T1Y0UDRPSklzQWhfOUREX0tONzVhd1JoNDh3ekVxOFVEdmo1Z2pmcmJWUTRpS3ZPZnpnTW5OeUE0YWJRd3JWZ09rYzNMNU5sUUNFaG9SUUFnMXZPZ2RpTDV3d1hhd1BsclBQSFM5RXQ5eFNsN3NTTWN4ZjFIMGpOZnhUUFhhLURuX0VzbXMyM3hqZ1FTVVZtSWptc21QeWl0M0M0aUVqVWplS3ZZQmJpaTNDVErSAYYDQVVfeXFMTzFud2NubGpLcjZtVTVoWnJGaFNDeVNBRzhxWGtFUXNaTlloWFA4SWdkRi1XNkZrbWdqc2EwOTdnV18tUjY2UFdSUnVLVDlFcmtkQ0J4MzdOaVBvTjAwNlI3czVxdnV1aUtiNWVLVEI3a0pGbklEQTdZXzF2STZtQlVpMWJIQ1FlNkwxa1R1eF8xNW9jUmRpM1V3aHJkZGs1YVdkc0t1R2xwdlMybDh3UmZjZFBsd1MwSzNJVW9tczFtUjNEZEZRazVHdDNIREEyVDh6TG1jekFEWEdqNVZmNDVOamxlWFltY0dxaF9WTGxvRW5FSXhmOVpRRGVZVkpYQmZzNFlJendsbFI5aXYwWWE3MjI5RnBRemFzeU90R3h0MGs3RTAzeVpZb0dLWDFhbUR2SWhZUlFpWThJbGdQaVlXSmtBVjZMb2toaUI5b1NMdy1DVDBPTDBXeHo5LTk2bU85aXF4T0RuUmJDMUw4c1BVOFE3TTNoYm5jSkhTVGhDc0VZM1ZR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPWm1DY0k4cEFjdFB1YmRCRVdCWHYtalpmWjVVbVdTdGFCTTR3V0p5SExNVFpXVDNZazBvdDF3U0ZNcllpZWxUSGltRlduNkdmSDhIaG9uTzhaYjg5TnJWQndXbk1yUnFhOUVFcTlPbU9HSmd0aWdwQzBETklOZ1dmZlFqZGE1NmhYS3NMRGRlOUNjZWVkcVI1MWU4SWFJVVVUMUxJRU5WVzFVWkIzNjJ2MUJnZ0NXVXJtUkFYLWJ2b1pkRXQ2VGJzcDRWWHlxOUZMazZ6T1Y0UDRPSklzQWhfOUREX0tONzVhd1JoNDh3ekVxOFVEdmo1Z2pmcmJWUTRpS3ZPZnpnTW5OeUE0YWJRd3JWZ09rYzNMNU5sUUNFaG9SUUFnMXZPZ2RpTDV3d1hhd1BsclBQSFM5RXQ5eFNsN3NTTWN4ZjFIMGpOZnhUUFhhLURuX0VzbXMyM3hqZ1FTVVZtSWptc21QeWl0M0M0aUVqVWplS3ZZQmJpaTNDVErSAYYDQVVfeXFMTzFud2NubGpLcjZtVTVoWnJGaFNDeVNBRzhxWGtFUXNaTlloWFA4SWdkRi1XNkZrbWdqc2EwOTdnV18tUjY2UFdSUnVLVDlFcmtkQ0J4MzdOaVBvTjAwNlI3czVxdnV1aUtiNWVLVEI3a0pGbklEQTdZXzF2STZtQlVpMWJIQ1FlNkwxa1R1eF8xNW9jUmRpM1V3aHJkZGs1YVdkc0t1R2xwdlMybDh3UmZjZFBsd1MwSzNJVW9tczFtUjNEZEZRazVHdDNIREEyVDh6TG1jekFEWEdqNVZmNDVOamxlWFltY0dxaF9WTGxvRW5FSXhmOVpRRGVZVkpYQmZzNFlJendsbFI5aXYwWWE3MjI5RnBRemFzeU90R3h0MGs3RTAzeVpZb0dLWDFhbUR2SWhZUlFpWThJbGdQaVlXSmtBVjZMb2toaUI5b1NMdy1DVDBPTDBXeHo5LTk2bU85aXF4T0RuUmJDMUw4c1BVOFE3TTNoYm5jSkhTVGhDc0VZM1ZR",
+      "id": "7c871471d10d6f47",
+      "source": "B2B Marketing Ops",
+      "headline": "MarketSource Named Everest Group PEAK Matrix® Leader in B2B and B2C Sales Services Assessments for Second Year Running - EIN News",
+      "summary": "MarketSource Named Everest Group PEAK Matrix® Leader in B2B and B2C Sales Services Assessments for Second Year Running EIN News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNWtfMFdXTzVjdXo5LXNQb3NVTWYtd0ozdE4taDVrc3BrWjhiNk5lR0F3UGxvUGdvVEg5N05BVFk5WTBtdGRrWEJtRW9lS2xoM2hPdlJiMjZiMm5zNVlrQnVQak1JUjU1a3VIN2J5eVBuZkJGVVljSjZFcWRLQ0c2eWpiSEhMbUJ2WWhzZWI3NjZmeGQ3SEtHWkVBRXp0cHlhTlk0VnFaZi1vd1NkNWFUQ1RhSjNUaDh3aGV0a0JzalNxTF9XQkltMGFJcE93NHNENWIwbTRTekM5dmV6eXJnMWRwVlMyd1VCNURSVE04ZU8?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNWtfMFdXTzVjdXo5LXNQb3NVTWYtd0ozdE4taDVrc3BrWjhiNk5lR0F3UGxvUGdvVEg5N05BVFk5WTBtdGRrWEJtRW9lS2xoM2hPdlJiMjZiMm5zNVlrQnVQak1JUjU1a3VIN2J5eVBuZkJGVVljSjZFcWRLQ0c2eWpiSEhMbUJ2WWhzZWI3NjZmeGQ3SEtHWkVBRXp0cHlhTlk0VnFaZi1vd1NkNWFUQ1RhSjNUaDh3aGV0a0JzalNxTF9XQkltMGFJcE93NHNENWIwbTRTekM5dmV6eXJnMWRwVlMyd1VCNURSVE04ZU8",
       "image": "",
-      "published": "Thu, 17 Dec 2026 08:08:00 GMT",
+      "published": "Thu, 17 Dec 2026 14:00:00 GMT",
       "sections": [
-        "quick-scan"
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-17"
@@ -708,25 +727,6 @@
       "appearances": 1
     },
     {
-      "id": "7685e18e90a82c52",
-      "source": "Animals",
-      "headline": "India’s CBI Rescues 78 Protected Turtles and Seizes 12.5 kg of Turtle Meat in a Delhi Raid - Nature World News",
-      "summary": "India’s CBI Rescues 78 Protected Turtles and Seizes 12.5 kg of Turtle Meat in a Delhi Raid Nature World News",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeERmMjY1RU9KaFVZQlpIX2h5eU04U1hmU2Z3aVpVU2pCZ3NIeHp1eW4zRHVOdXNIOW9vZmxIXzZQck1hVENsa1NrZHVORlgweWs5Umx1eHNQMkpTeThYZ1VVdUlvSFVaUnpEUjlhY041ejJOeWdtV2tYM2pPNXY4NTY1ZWFpZlhJTHJxa1BUdWU4NG16VkJuaGhUUGtMdDBMYVB0S19XOU12Y2ZJNjZhcHg4RHlPdVZRUFNXcXJmUmI5VnpIYUthNTIyOXkxTFpxUFE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeERmMjY1RU9KaFVZQlpIX2h5eU04U1hmU2Z3aVpVU2pCZ3NIeHp1eW4zRHVOdXNIOW9vZmxIXzZQck1hVENsa1NrZHVORlgweWs5Umx1eHNQMkpTeThYZ1VVdUlvSFVaUnpEUjlhY041ejJOeWdtV2tYM2pPNXY4NTY1ZWFpZlhJTHJxa1BUdWU4NG16VkJuaGhUUGtMdDBMYVB0S19XOU12Y2ZJNjZhcHg4RHlPdVZRUFNXcXJmUmI5VnpIYUthNTIyOXkxTFpxUFE",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 01:29:04 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-17"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "appearances": 1
-    },
-    {
       "id": "f28139b4b50c2662",
       "source": "BBC World",
       "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
@@ -746,25 +746,6 @@
       "appearances": 1
     },
     {
-      "id": "b5101d061dcdb737",
-      "source": "Adweek",
-      "headline": "In AppLovin's $1.5B Criteo Bid, Adtech's Clearance Sale Continues - ADWEEK",
-      "summary": "In AppLovin's $1.5B Criteo Bid, Adtech's Clearance Sale Continues ADWEEK",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN29IVmtfQzMwaF95clgwdzJ5d0VhS0d3azdGSkJ5S1BCOVVUVm0yc1d5cHFiUE9qWVdOelVKRFlhdkNQMmhPdU5jWmxka0hkUmtjbWR2bXpfbnp2REYzbzVSZWZsX011TUtrT1pLbFYzdkN4NEl2Q0RNM0VPbFRPR25QdDZ4R3Q2b2hLQ1FPbkZsY2xK?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN29IVmtfQzMwaF95clgwdzJ5d0VhS0d3azdGSkJ5S1BCOVVUVm0yc1d5cHFiUE9qWVdOelVKRFlhdkNQMmhPdU5jWmxka0hkUmtjbWR2bXpfbnp2REYzbzVSZWZsX011TUtrT1pLbFYzdkN4NEl2Q0RNM0VPbFRPR25QdDZ4R3Q2b2hLQ1FPbkZsY2xK",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 18:20:28 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-17"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "appearances": 1
-    },
-    {
       "id": "1c26d25cdcb2b1b8",
       "source": "Medical Xpress",
       "headline": "If screens are the problem, could sports be the answer? - Medical Xpress",
@@ -775,6 +756,25 @@
       "published": "Thu, 17 Dec 2026 13:10:02 GMT",
       "sections": [
         "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "appearances": 1
+    },
+    {
+      "id": "9f9d0f37ba598f41",
+      "source": "MarTech",
+      "headline": "HubSpot updates: The self-updating CRM takes shape",
+      "summary": "The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound.",
+      "url": "https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/",
+      "canonical_url": "https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape",
+      "image": "https://martech.org/wp-content/uploads/2025/11/HubSpot-updates-800x450.png",
+      "published": "Thu, 17 Dec 2026 13:43:00 +0000",
+      "sections": [
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-17"
@@ -860,25 +860,6 @@
       "appearances": 1
     },
     {
-      "id": "4eca53f606c78842",
-      "source": "Good News Network",
-      "headline": "Good News in History, December 16",
-      "summary": "1,493 years ago today, Emperor Justinian I of Byzantium, did Europe’s posterity a great favor and ordered the compiling of all Roman juridical writings from the beginning of the Empire into 50 books. Preserved to this day thanks to monastic manuscripts and called the Digest or Pandects, it is simply one of Humanity’s most extraordinary",
-      "url": "https://www.goodnewsnetwork.org/events061216/",
-      "canonical_url": "https://www.goodnewsnetwork.org/events061216",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 08:00:00 +0000",
-      "sections": [
-        "wonderful"
-      ],
-      "report_dates": [
-        "2026-12-17"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "appearances": 1
-    },
-    {
       "id": "eced3c32a45f2684",
       "source": "Variety",
       "headline": "Germany’s Far Right AfD Takes First Step Toward Dismantling Public Broadcasting System",
@@ -889,6 +870,25 @@
       "published": "Thu, 17 Dec 2026 12:38:57 +0000",
       "sections": [
         "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "appearances": 1
+    },
+    {
+      "id": "2cb3e43b37ff5835",
+      "source": "AI News",
+      "headline": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI - Pasquale Pillitteri",
+      "summary": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaG9ya1g5QTExaXJOTEM0Rk9LTC1uRlN5ZmZyMWlkaVNfQUM0eUNHNFNCbzZlTjFqRFhEMWcxelE0M21IaHo4YXlQcWhNRE9jaUN3WV94c1hNdTVqVzdOeFdLV3prRUMyMmFaX2lESVd5Z3dzWFpIMk9kQU9BY2l1cENpSzR2SHIxcHRhVGNPQXMtd2pnSW9VMS0tYw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaG9ya1g5QTExaXJOTEM0Rk9LTC1uRlN5ZmZyMWlkaVNfQUM0eUNHNFNCbzZlTjFqRFhEMWcxelE0M21IaHo4YXlQcWhNRE9jaUN3WV94c1hNdTVqVzdOeFdLV3prRUMyMmFaX2lESVd5Z3dzWFpIMk9kQU9BY2l1cENpSzR2SHIxcHRhVGNPQXMtd2pnSW9VMS0tYw",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 12:39:57 GMT",
+      "sections": [
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-17"
@@ -936,16 +936,55 @@
       "appearances": 1
     },
     {
-      "id": "11a84fa7c27c797e",
-      "source": "Customer Data",
-      "headline": "FINNY's star with Schwab rises, again, and becomes first RIA lead-matching firm to win custodial data deal that creates 'visibility' about advisor actions that spark net inflows - RIABiz",
-      "summary": "FINNY's star with Schwab rises, again, and becomes first RIA lead-matching firm to win custodial data deal that creates 'visibility' about advisor actions that spark net inflows RIABiz",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQQkViVk1DUGZKbWJHUkxYY3Bsd2cyUjdRQzNMQUQ5bTg1Zlgyalg5VDhGSmRHZjBDb2pUUnc1Y2I0Z2ZtMUd0djk5XzVHRDhJb2VVa1BFYjBQSDVnbGY2VnFnLTRmdW9mQ3NFOXJEckcwcXhBRmVvVVJrenVyT3gwdnBFS0ZIb0VMVWJYWTBkblZXR1BzUFlqNUZzRUNoSl9qdzhZbmNpN3hnVkpsczNPNmNZbXNEamFadW1wRjBJM2hfbTlCaXdBYlpjR25RdzVYQkw2SzUyLWRyTFZnTjZUTVlrd2dKRjA0TVVZSXJFckxqM3ZReVZxbHI0QVRQaW9yS1J1a2w5ZDdUeVZsU1FFSVJBNDNrV1hmNGZqZ3Z2dUlSaVVjTEUxYVNLS1Y?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQQkViVk1DUGZKbWJHUkxYY3Bsd2cyUjdRQzNMQUQ5bTg1Zlgyalg5VDhGSmRHZjBDb2pUUnc1Y2I0Z2ZtMUd0djk5XzVHRDhJb2VVa1BFYjBQSDVnbGY2VnFnLTRmdW9mQ3NFOXJEckcwcXhBRmVvVVJrenVyT3gwdnBFS0ZIb0VMVWJYWTBkblZXR1BzUFlqNUZzRUNoSl9qdzhZbmNpN3hnVkpsczNPNmNZbXNEamFadW1wRjBJM2hfbTlCaXdBYlpjR25RdzVYQkw2SzUyLWRyTFZnTjZUTVlrd2dKRjA0TVVZSXJFckxqM3ZReVZxbHI0QVRQaW9yS1J1a2w5ZDdUeVZsU1FFSVJBNDNrV1hmNGZqZ3Z2dUlSaVVjTEUxYVNLS1Y",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 04:52:11 GMT",
+      "id": "222ba50f0e5de3fb",
+      "source": "BBC Health",
+      "headline": "Flu warning ahead of Christmas parties",
+      "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+      "url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e5/live/99a79860-fa19-11f1-a380-ff5aea4ad335.jpg",
+      "published": "Thu, 17 Dec 2026 13:38:04 GMT",
       "sections": [
-        "work-marketing"
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "appearances": 1
+    },
+    {
+      "id": "cb7a77a84970bedc",
+      "source": "Behavioral Health",
+      "headline": "Deals tracker: MultiCare to acquire Astria hospital - Modern Healthcare",
+      "summary": "Deals tracker: MultiCare to acquire Astria hospital Modern Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 11:06:46 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-17",
+        "2026-10-30"
+      ],
+      "first_seen": "2026-10-30",
+      "last_seen": "2026-12-17",
+      "appearances": 2
+    },
+    {
+      "id": "1806adeba9f00b9d",
+      "source": "BBC Health",
+      "headline": "Dads learn how to do their daughters' hair",
+      "summary": "The club was created to help men learn how do to their daughters hair.",
+      "url": "https://www.bbc.co.uk/news/videos/c35y1nn47n7wo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/c35y1nn47n7wo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c01/live/15ac65c0-f96c-11f1-a11e-7d1d67700488.jpg",
+      "published": "Thu, 17 Dec 2026 14:11:52 GMT",
+      "sections": [
+        "wellbeing"
       ],
       "report_dates": [
         "2026-12-17"
@@ -993,25 +1032,6 @@
       "appearances": 1
     },
     {
-      "id": "173b696c59b59b86",
-      "source": "BBC World",
-      "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
-      "published": "Thu, 17 Dec 2026 12:13:04 GMT",
-      "sections": [
-        "big-story"
-      ],
-      "report_dates": [
-        "2026-12-17"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "appearances": 1
-    },
-    {
       "id": "51eea513c0dff76e",
       "source": "Animals",
       "headline": "Congress passes bipartisan bill led by Maryland Rep. Jamie Raskin to help feed shelter animals - WUSA9",
@@ -1031,16 +1051,16 @@
       "appearances": 1
     },
     {
-      "id": "d9bcdcf19ba94c10",
-      "source": "NPR",
-      "headline": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
-      "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-      "canonical_url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "id": "20a9ec741d935cce",
+      "source": "Good News Network",
+      "headline": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+      "summary": "Animal shelters are celebrating the passage of a bill that clears legal hurdles to donating pet food and other supplies. The federal law will guarantee liability protections for those looking to make good faith donations of expired or second hand products, and will particularly empower large businesses to divert expired goods to those in need.",
+      "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+      "canonical_url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out",
       "image": "",
-      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "published": "Thu, 17 Dec 2026 14:00:31 +0000",
       "sections": [
-        "ai-tech"
+        "wonderful"
       ],
       "report_dates": [
         "2026-12-17"
@@ -1133,7 +1153,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e2/live/a38c45f0-f9fc-11f1-8fa1-a54610e984de.jpg",
-      "published": "Thu, 17 Dec 2026 10:52:03 GMT",
+      "published": "Thu, 17 Dec 2026 13:22:47 GMT",
       "sections": [
         "entertainment"
       ],
@@ -1166,25 +1186,6 @@
       "appearances": 2
     },
     {
-      "id": "176f5b3bf8ecbda1",
-      "source": "Reuters",
-      "headline": "Australia Warns Against Panic Buying as Woolworths Hack Leaves Some Shelves Bare - U.S. News & World Report",
-      "summary": "Australia Warns Against Panic Buying as Woolworths Hack Leaves Some Shelves Bare U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM05aRlNDNnpCOEpnb2FSRkh2bVoxcUpQWDVtZVNvSmxHX3NlLXBzb2hmOWE4Ni1VUkJKelc1WXlUZUVPejk1ckc0eGRnTzlyQkRMUzNja1g5eEZDcjFpMWJ5SnJ3Z3hkeHZiUS1LR2Ntd2I4OUVOa3JVaFFYOVVjR2RCLXhFNzU0Slg3OUlKQmZRUUlQM2h6OE03dzNtVXBnSnpsXzdISHlaLTNrV2xmUV8wejhkZ0UwbUVtMEZNWF9reXhJRG9Xay0wb013QQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM05aRlNDNnpCOEpnb2FSRkh2bVoxcUpQWDVtZVNvSmxHX3NlLXBzb2hmOWE4Ni1VUkJKelc1WXlUZUVPejk1ckc0eGRnTzlyQkRMUzNja1g5eEZDcjFpMWJ5SnJ3Z3hkeHZiUS1LR2Ntd2I4OUVOa3JVaFFYOVVjR2RCLXhFNzU0Slg3OUlKQmZRUUlQM2h6OE03dzNtVXBnSnpsXzdISHlaLTNrV2xmUV8wejhkZ0UwbUVtMEZNWF9reXhJRG9Xay0wb013QQ",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 05:53:12 GMT",
-      "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-17"
-      ],
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "appearances": 1
-    },
-    {
       "id": "d1da2f6acda24e03",
       "source": "Animals",
       "headline": "Animal Rescue Corps steps in to help more than 30 animals following guardian's death - PR Newswire",
@@ -1194,7 +1195,7 @@
       "image": "",
       "published": "Thu, 17 Dec 2026 12:02:00 GMT",
       "sections": [
-        "animals"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-17"
@@ -1204,25 +1205,23 @@
       "appearances": 1
     },
     {
-      "id": "36f0d33cbbacfa66",
-      "source": "Ars Technica",
-      "headline": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
-      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "canonical_url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1-1152x648.jpg",
-      "published": "Tue, 15 Dec 2026 14:32:10 +0000",
+      "id": "67971a5c754f1b93",
+      "source": "Customer Data",
+      "headline": "Adtech's Bargain Year: Fewer Deals, Deeper Discounts, and a Public-Market Exodus - ADWEEK",
+      "summary": "Adtech's Bargain Year: Fewer Deals, Deeper Discounts, and a Public-Market Exodus ADWEEK",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUJHSURIUk9UMm4zczlYRFhNSXdWbmZyRTZMM191d18zMHRJQktnZ0hBQ1JHRzFhNGRvWkhCRzY1Qnp3N25ES09DWFlxSGVXcXFVM3FUOFNobHlJUW8xb2dKYWNDbkpNWElWZ1J3c19TcmJNQ1RpTmpldDJzc1NKNFl1MHlXbXFDQS1MM2ZmTFhHaE9PME5KN1V4QXJVVGhma09zd19yMkRHUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUJHSURIUk9UMm4zczlYRFhNSXdWbmZyRTZMM191d18zMHRJQktnZ0hBQ1JHRzFhNGRvWkhCRzY1Qnp3N25ES09DWFlxSGVXcXFVM3FUOFNobHlJUW8xb2dKYWNDbkpNWElWZ1J3c19TcmJNQ1RpTmpldDJzc1NKNFl1MHlXbXFDQS1MM2ZmTFhHaE9PME5KN1V4QXJVVGhma09zd19yMkRHUQ",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 13:21:11 GMT",
       "sections": [
-        "ai-tech",
-        "quick-scan"
+        "work-marketing"
       ],
       "report_dates": [
-        "2026-12-17",
-        "2026-12-15"
+        "2026-12-17"
       ],
-      "first_seen": "2026-12-15",
+      "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "appearances": 2
+      "appearances": 1
     },
     {
       "id": "8648e61c6537d01e",
@@ -1272,7 +1271,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018e/live/fd3f9610-ed77-11f1-85fa-2f5ea19ff05f.jpg",
       "published": "Thu, 17 Dec 2026 05:58:29 GMT",
       "sections": [
-        "wellbeing"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-17"
@@ -1291,7 +1290,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6696/live/fa4500d0-fa06-11f1-857b-116d6e26972c.jpg",
       "published": "Thu, 17 Dec 2026 07:25:12 GMT",
       "sections": [
-        "wellbeing"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-17"
@@ -3554,6 +3553,25 @@
       "published": "Tue, 15 Dec 2026 14:00:00 +0000",
       "sections": [
         "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "appearances": 1
+    },
+    {
+      "id": "36f0d33cbbacfa66",
+      "source": "Ars Technica",
+      "headline": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
+      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "canonical_url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1-1152x648.jpg",
+      "published": "Tue, 15 Dec 2026 14:32:10 +0000",
+      "sections": [
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-15"
@@ -57793,25 +57811,6 @@
       "published": "Fri, 30 Oct 2026 15:17:11 GMT",
       "sections": [
         "must-know"
-      ],
-      "report_dates": [
-        "2026-10-30"
-      ],
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "appearances": 1
-    },
-    {
-      "id": "cb7a77a84970bedc",
-      "source": "Behavioral Health",
-      "headline": "Deals tracker: Stryker acquires ZuriMED - Modern Healthcare News",
-      "summary": "Deals tracker: Stryker acquires ZuriMED Modern Healthcare News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE",
-      "image": "",
-      "published": "Fri, 30 Oct 2026 02:59:46 GMT",
-      "sections": [
-        "wellbeing"
       ],
       "report_dates": [
         "2026-10-30"
