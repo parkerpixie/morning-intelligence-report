@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-17.json",
-  "report_date": "2026-12-17",
-  "generated_at": "2026-12-17T17:14:08.446528+00:00",
-  "edition_count": 155,
+  "latest": "data/archive/2026-12-18.json",
+  "report_date": "2026-12-18",
+  "generated_at": "2026-12-18T12:54:29.476099+00:00",
+  "edition_count": 156,
   "editions": [
+    {
+      "report_date": "2026-12-18",
+      "generated_at": "2026-12-18T12:54:29.476099+00:00",
+      "path": "data/archive/2026-12-18.json",
+      "top_story": {
+        "source": "Reuters",
+        "headline": "GMA News. . TRIGGER WARNING: Sensitive news. Reader discretion is advised. Congress moved quickly on Thursday, Dec. 17 to override President Donald Trump's last-minute veto of legislation…",
+        "summary": "GMA News. . TRIGGER WARNING: Sensitive news. Reader discretion is advised. Congress moved quickly on Thursday, Dec. 17 to override President Donald Trump's last-minute veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein. The Republican-controlled House of Representatives scheduled a 10:15 AM vote, in what could be one of the chamber's last acts of the…",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORDNHOTJwZXZrZ215eUwtaG5BdW5IV2g5NEo1cFZUY3ZhcktYMF9KMjlXMDNybFNkTUpoMUVHX3o4WXVGSWRrTm5XLU50SEZxa3pZWmUtYzVJQTdHd19DS21nMWNWNUR2dVFlemhlWXZUU29WaXllSlQ5T3Rqelk3TUwzVWpfOW14MHphV01LclhVanhXYkVOMDVhdm5La19uWXI3eTc0aVNIOTItNktjNF9jUUVrMmRDN05saURCaWdXVU1USjdMR0xmWmFPSFRmMEFyaA?oc=5",
+        "image": "assets/images/clementine-madison-morning.webp"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-17",
       "generated_at": "2026-12-17T17:14:08.446528+00:00",
