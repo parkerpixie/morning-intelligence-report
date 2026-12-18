@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T15:49:02.522672+00:00",
+  "generated_at": "2026-12-18T16:50:36.493840+00:00",
   "edition_count": 156,
-  "story_count": 9670,
+  "story_count": 9669,
   "stories": [
     {
       "id": "17b47776326ae079",
@@ -15,6 +15,25 @@
       "published": "Fri, 18 Dec 2026 14:30:00 +0000",
       "sections": [
         "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
+      "id": "1718f37d4f02ad11",
+      "source": "Good News Network",
+      "headline": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+      "summary": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe. The finding comes in the form of a previously unknown, 17th-century description of a 4-lens telescope attributed to Galileo, discovered in the National Archives of Spain.",
+      "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+      "canonical_url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 16:30:28 +0000",
+      "sections": [
+        "wonderful"
       ],
       "report_dates": [
         "2026-12-18"
@@ -176,25 +195,6 @@
       "appearances": 1
     },
     {
-      "id": "ac5f388083fbab35",
-      "source": "Mental Health",
-      "headline": "What does neurodivergent mean? The history, meaning, and debate behind the word - PsyPost",
-      "summary": "What does neurodivergent mean? The history, meaning, and debate behind the word PsyPost",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGthTVNveElxMTJ0c1dDMVAwUGVnTFVxQ1J5elh0UU82WFBYMFRPWjY0TlQzUVdIWHlpNHU5OHJ5VU9rQUMtY01xVVpMS3ZsbHRGQjI3UTRfb1F2THU3TkhrSm00b0F6ejhYMmFsY0gtMC1KdEZyZHE0RDJLdEtQQm5SZTloODNhbFZacDRydHFHc0F1b2ZvbmZlZjV3WW4xVWNj?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGthTVNveElxMTJ0c1dDMVAwUGVnTFVxQ1J5elh0UU82WFBYMFRPWjY0TlQzUVdIWHlpNHU5OHJ5VU9rQUMtY01xVVpMS3ZsbHRGQjI3UTRfb1F2THU3TkhrSm00b0F6ejhYMmFsY0gtMC1KdEZyZHE0RDJLdEtQQm5SZTloODNhbFZacDRydHFHc0F1b2ZvbmZlZjV3WW4xVWNj",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 12:15:42 GMT",
-      "sections": [
-        "wellbeing"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
       "id": "0d21f8768987b135",
       "source": "BBC World",
       "headline": "Watch: Why is the US population growing at its lowest rate in history?",
@@ -259,28 +259,9 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclpEZEpzZmVKUFlDTmNEU1JYQmQ3M2V6OENPTDhMM3E0blltbmxDTDJOaFFpYnhDb1g4UUZ3dWxjQTRqRVhvNjBpSjR1d282clRrUDZSOTJwNEJvY2lxX245UENVcTNNZklra2U1Z2sxSk11UVFjODRjVFAtRVFIWDA4ekxGN2NYeFJUYXdzWEVSXzJfdzdxd3VEVzM0Y1BneXfSAacBQVVfeXFMTUpGNmRKX250UEtVR1ZmTnN6Sk9DemJTTjF4SnJxX3Rac0RsZDdQRFlPZUZJd2JiTTNvYlQ4SVotYzd1amRTOG5tcjk0ZDR6SjJZZnNvZUJ4MTRHbWFPdkdMZlJCXzhxRkJ5ZnVzdlRuUUtTUjVNQ2tPMkkwNWNxeGUwRS1VSlVYbDkwR2VFMENoaHB3SkZWaE40T19pSk9uN05IN1ZvVnM?oc=5",
       "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclpEZEpzZmVKUFlDTmNEU1JYQmQ3M2V6OENPTDhMM3E0blltbmxDTDJOaFFpYnhDb1g4UUZ3dWxjQTRqRVhvNjBpSjR1d282clRrUDZSOTJwNEJvY2lxX245UENVcTNNZklra2U1Z2sxSk11UVFjODRjVFAtRVFIWDA4ekxGN2NYeFJUYXdzWEVSXzJfdzdxd3VEVzM0Y1BneXfSAacBQVVfeXFMTUpGNmRKX250UEtVR1ZmTnN6Sk9DemJTTjF4SnJxX3Rac0RsZDdQRFlPZUZJd2JiTTNvYlQ4SVotYzd1amRTOG5tcjk0ZDR6SjJZZnNvZUJ4MTRHbWFPdkdMZlJCXzhxRkJ5ZnVzdlRuUUtTUjVNQ2tPMkkwNWNxeGUwRS1VSlVYbDkwR2VFMENoaHB3SkZWaE40T19pSk9uN05IN1ZvVnM",
       "image": "",
-      "published": "Fri, 18 Dec 2026 14:26:15 GMT",
+      "published": "Fri, 18 Dec 2026 14:33:14 GMT",
       "sections": [
         "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
-      "id": "ea27421f338ac024",
-      "source": "Mental Health",
-      "headline": "Upstate center treating women’s mental and reproductive health expands - Syracuse.com",
-      "summary": "Upstate center treating women’s mental and reproductive health expands Syracuse.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnRwUHpCbVBPMWxnUWs5czBTeU5NUXh5OWxhQlRqZlduSG8xRk1qRjZjZzhoTDEzRE1TS3dEVUUwS3VzYkhTb1hEdGpKNmkyakpOd3Z4cVFIT19TdGFmTXk4Uk40TWlUWVNySERETnpkVXZCRlVPd2NxWnUxcmdiZEZhWVN4WFdnSUgxb0tyMEJfTWJYcjlvb1Z1bEJrS1ktNFVGUkhWSHlSNHJkVVpGa1NuVEs?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnRwUHpCbVBPMWxnUWs5czBTeU5NUXh5OWxhQlRqZlduSG8xRk1qRjZjZzhoTDEzRE1TS3dEVUUwS3VzYkhTb1hEdGpKNmkyakpOd3Z4cVFIT19TdGFmTXk4Uk40TWlUWVNySERETnpkVXZCRlVPd2NxWnUxcmdiZEZhWVN4WFdnSUgxb0tyMEJfTWJYcjlvb1Z1bEJrS1ktNFVGUkhWSHlSNHJkVVpGa1NuVEs",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 14:00:00 GMT",
-      "sections": [
-        "wellbeing"
       ],
       "report_dates": [
         "2026-12-18"
@@ -326,29 +307,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "appearances": 1
-    },
-    {
-      "id": "bf5f04ab493ead2b",
-      "source": "Klaviyo",
-      "headline": "Triggered Automations (Flows) Dashboard - Klaviyo",
-      "summary": "Triggered Automations (Flows) Dashboard Klaviyo",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fZ3ZaaGxhZGJGazJCSm1YcHUtZVhiVEpmNzA0ZjhGNU5jV3phNk52N0hDUGJ4Wm9aQmxLYzBmVU5sb2k2ZWFHdTRpR1NDcFB6M0Q4T1pn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fZ3ZaaGxhZGJGazJCSm1YcHUtZVhiVEpmNzA0ZjhGNU5jV3phNk52N0hDUGJ4Wm9aQmxLYzBmVU5sb2k2ZWFHdTRpR1NDcFB6M0Q4T1pn",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 10:22:21 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-18",
-        "2026-12-08",
-        "2026-11-28",
-        "2026-11-22",
-        "2026-10-31"
-      ],
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-12-18",
-      "appearances": 5
     },
     {
       "id": "ed737a9b200acaf4",
@@ -408,29 +366,10 @@
       "appearances": 1
     },
     {
-      "id": "8c5e3f95da2b60a4",
-      "source": "Marketing Brew",
-      "headline": "The social marketing trends that took over our feeds in 2026",
-      "summary": "Craftsmanship, in-person connections, and logging off were just some of the strategies deployed in 2026.",
-      "url": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "canonical_url": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
       "id": "0f5da005b41576f6",
       "source": "MIT Technology Review",
       "headline": "The shocking methane math of the data center boom",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "canonical_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
       "image": "",
@@ -465,6 +404,25 @@
       "appearances": 1
     },
     {
+      "id": "cbd86ee74f12cf06",
+      "source": "BBC Health",
+      "headline": "The 999 calls police say they shouldn't be answering",
+      "summary": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a952/live/b6bc2e70-fafa-11f1-80c4-a99833a66197.jpg",
+      "published": "Fri, 18 Dec 2026 05:58:59 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
       "id": "bb5ee2d0e20703fe",
       "source": "BBC Entertainment",
       "headline": "Tales from the shelves of a 70-year literary legacy",
@@ -484,16 +442,16 @@
       "appearances": 1
     },
     {
-      "id": "709b441801c556d0",
-      "source": "Reuters",
-      "headline": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein - Reuters",
-      "summary": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn",
+      "id": "7fb0e8e59ff0f066",
+      "source": "Animals",
+      "headline": "Supreme Court forms nine-member panel to examine acquisition of animals by Vantara - Deccan Herald",
+      "summary": "Supreme Court forms nine-member panel to examine acquisition of animals by Vantara Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWhQUVh4ZVpvQV9TWU82T3BXbVlGTU1UVHdPU3JuNUhQY1VNbWNBc0F6V0FLczVfV042cTVpWGdBRUw5cmVMclVRUkE0clRtY0dHUWVVc2ZRcnBEcU1kSWhheHZNWGlUbXpzTUpkR1hGMUhwRUdpaDZPdGJkYTVtMWV1eHVLN2lMVHNBbk56a3VpckNpQXU0Q2R2LWE4QTBNRTl1bVhZYVdmSFJ4aUs5WG1yTURBaktpS1pSaURkVm1ub3lnMDBXel9lWVdBZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWhQUVh4ZVpvQV9TWU82T3BXbVlGTU1UVHdPU3JuNUhQY1VNbWNBc0F6V0FLczVfV042cTVpWGdBRUw5cmVMclVRUkE0clRtY0dHUWVVc2ZRcnBEcU1kSWhheHZNWGlUbXpzTUpkR1hGMUhwRUdpaDZPdGJkYTVtMWV1eHVLN2lMVHNBbk56a3VpckNpQXU0Q2R2LWE4QTBNRTl1bVhZYVdmSFJ4aUs5WG1yTURBaktpS1pSaURkVm1ub3lnMDBXel9lWVdBZw",
       "image": "",
-      "published": "Fri, 18 Dec 2026 06:17:58 GMT",
+      "published": "Fri, 18 Dec 2026 14:25:19 GMT",
       "sections": [
-        "must-know"
+        "animals"
       ],
       "report_dates": [
         "2026-12-18"
@@ -522,44 +480,6 @@
       "appearances": 1
     },
     {
-      "id": "695d888c371601fb",
-      "source": "Good News Network",
-      "headline": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
-      "summary": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from around the world. Sixty-six years later, Virginia WSLS 10 Anchor John Carlin, wondered what had become of Dorothy and asked viewers on Facebook if they knew. Her older sister, Polly Vincent,",
-      "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
-      "canonical_url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 11:30:12 +0000",
-      "sections": [
-        "wonderful"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
-      "id": "2a7316dfc6d48281",
-      "source": "Animals",
-      "headline": "SC forms 9-member panel to examine acquisition of animals by Vantara - The Tribune",
-      "summary": "SC forms 9-member panel to examine acquisition of animals by Vantara The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOblBRV3V1Q3QyS09ObGpEdnVISTIzS1dLa1ZNVS1PeEJnRmRSM0I1Z25GUElQQ0FNM3NsTVB1NjRoMVBBYjBkTVVUNlQ1Xzk2MElaSTl5ajlvNkZLSUJnZElMbXlMSTJuaFhnZnlrOE9CbVVFdGJ2NjhzRDhPMlNvajhVTXRRQTN5YzBvM1NRNzhjSWtvc1J1bnhUNXJOYnVmWnJxMFRqZnk0SmFHVVlBQ2o3Q2pYWlRwLWE0OHAwVzJiSDRBcVplbEI4LWRaUdIBzgFBVV95cUxOblBRV3V1Q3QyS09ObGpEdnVISTIzS1dLa1ZNVS1PeEJnRmRSM0I1Z25GUElQQ0FNM3NsTVB1NjRoMVBBYjBkTVVUNlQ1Xzk2MElaSTl5ajlvNkZLSUJnZElMbXlMSTJuaFhnZnlrOE9CbVVFdGJ2NjhzRDhPMlNvajhVTXRRQTN5YzBvM1NRNzhjSWtvc1J1bnhUNXJOYnVmWnJxMFRqZnk0SmFHVVlBQ2o3Q2pYWlRwLWE0OHAwVzJiSDRBcVplbEI4LWRaUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOblBRV3V1Q3QyS09ObGpEdnVISTIzS1dLa1ZNVS1PeEJnRmRSM0I1Z25GUElQQ0FNM3NsTVB1NjRoMVBBYjBkTVVUNlQ1Xzk2MElaSTl5ajlvNkZLSUJnZElMbXlMSTJuaFhnZnlrOE9CbVVFdGJ2NjhzRDhPMlNvajhVTXRRQTN5YzBvM1NRNzhjSWtvc1J1bnhUNXJOYnVmWnJxMFRqZnk0SmFHVVlBQ2o3Q2pYWlRwLWE0OHAwVzJiSDRBcVplbEI4LWRaUdIBzgFBVV95cUxOblBRV3V1Q3QyS09ObGpEdnVISTIzS1dLa1ZNVS1PeEJnRmRSM0I1Z25GUElQQ0FNM3NsTVB1NjRoMVBBYjBkTVVUNlQ1Xzk2MElaSTl5ajlvNkZLSUJnZElMbXlMSTJuaFhnZnlrOE9CbVVFdGJ2NjhzRDhPMlNvajhVTXRRQTN5YzBvM1NRNzhjSWtvc1J1bnhUNXJOYnVmWnJxMFRqZnk0SmFHVVlBQ2o3Q2pYWlRwLWE0OHAwVzJiSDRBcVplbEI4LWRaUQ",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 14:47:51 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
       "id": "b24424d7cadfedfd",
       "source": "BBC World",
       "headline": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
@@ -579,6 +499,25 @@
       "appearances": 1
     },
     {
+      "id": "ade701c36a69cc28",
+      "source": "Mental Health",
+      "headline": "Researchers Analyzed 49,000 Brain Scans — Here's What They Found About Aging - MindBodyGreen",
+      "summary": "Researchers Analyzed 49,000 Brain Scans — Here's What They Found About Aging MindBodyGreen",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1I3SlR3ZllZMVByUHpveHpCZVR0VmNFazRCaW9BdGJPWTREYnBXYzRYa1A5UXVFVkxaMFhTZEJ1R0tSOWpjejROVkdvR2lVQWp6WmE5cDR1X2xrRm5leTAxMDNnNEtVZHhmRGxFVm9yTF85VXVOSnFSa3E5TlQtT3hvOFhJcmd0aF9ac2l4ZVUzV1ctZEhNc29Ia3hvYzVVTkl5RzQwYnpVdUJSaVE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1I3SlR3ZllZMVByUHpveHpCZVR0VmNFazRCaW9BdGJPWTREYnBXYzRYa1A5UXVFVkxaMFhTZEJ1R0tSOWpjejROVkdvR2lVQWp6WmE5cDR1X2xrRm5leTAxMDNnNEtVZHhmRGxFVm9yTF85VXVOSnFSa3E5TlQtT3hvOFhJcmd0aF9ac2l4ZVUzV1ctZEhNc29Ia3hvYzVVTkl5RzQwYnpVdUJSaVE",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 16:15:06 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
       "id": "e15ec24687bb1b55",
       "source": "Mental Health",
       "headline": "Policy and Public Affairs Member Update: December 2026 - British Psychological Society",
@@ -586,7 +525,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEp6T2dhbjhrZ0JyUUhtQl82a1JSY3oyTEhZQmsydmgtZW50bFgybW1waHk3WG9KX3JhRUl6cnBRRmRvQVBqY0NrYWJvVFN5cXdVVzRFZzVDZ2lzZDMyVDJNRk5ZcWw5VVlEZ1B0WWxmRDBsaWIwR3ZOOUk3c3NEdTVQN1ExMU5Z?oc=5",
       "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEp6T2dhbjhrZ0JyUUhtQl82a1JSY3oyTEhZQmsydmgtZW50bFgybW1waHk3WG9KX3JhRUl6cnBRRmRvQVBqY0NrYWJvVFN5cXdVVzRFZzVDZ2lzZDMyVDJNRk5ZcWw5VVlEZ1B0WWxmRDBsaWIwR3ZOOUk3c3NEdTVQN1ExMU5Z",
       "image": "",
-      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
+      "published": "Fri, 18 Dec 2026 10:30:37 GMT",
       "sections": [
         "wellbeing"
       ],
@@ -608,6 +547,47 @@
       "published": "Fri, 18 Dec 2026 14:54:45 GMT",
       "sections": [
         "local"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
+      "id": "77638bfc50be773c",
+      "source": "Klaviyo",
+      "headline": "Plan your marketing strategy with the campaign calendar - Klaviyo",
+      "summary": "Plan your marketing strategy with the campaign calendar Klaviyo",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kVEkzb1c4Q1FmT21KRExldURRTFppaW5nWi11N282cENIQlFMZFFxS0ZqUUExQk9xV2pyQXdiZUdOTmdhUXp3bGFGWEMwMXUydkNfeGdvZVZYdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kVEkzb1c4Q1FmT21KRExldURRTFppaW5nWi11N282cENIQlFMZFFxS0ZqUUExQk9xV2pyQXdiZUdOTmdhUXp3bGFGWEMwMXUydkNfeGdvZVZYdw",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 11:37:51 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-18",
+        "2026-12-02",
+        "2026-11-28",
+        "2026-10-31"
+      ],
+      "first_seen": "2026-10-31",
+      "last_seen": "2026-12-18",
+      "appearances": 4
+    },
+    {
+      "id": "18961449058aa87f",
+      "source": "Marketing Brew",
+      "headline": "Our favorite (and least favorite) brand collaborations of 2026",
+      "summary": "The pairings we loved—and the ones we wished never happened.",
+      "url": "https://www.marketingbrew.com/stories/our-favorite-and-least-favorite-brand-collaborations-of-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "canonical_url": "https://www.marketingbrew.com/stories/our-favorite-and-least-favorite-brand-collaborations-of-2026",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 16:43:43 +0000",
+      "sections": [
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-18"
@@ -693,16 +673,16 @@
       "appearances": 1
     },
     {
-      "id": "53140d4f6006d138",
-      "source": "Dane County",
-      "headline": "Madison Reading Project book drive raises 4,314 books - WMTV 15 NEWS",
-      "summary": "Madison Reading Project book drive raises 4,314 books WMTV 15 NEWS",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb1l0WjQwVXZacHd1M21CV0lNWTlDUEpHWklaS2VvVy1kVUk3V0FKbWc0YnhjTHVZcTBQQTQwUHF2YVNHeUdEMUpneTRXYkJnY0d5WmJ0VU1BTGNSVmN4V2Nid3U0ckplUkQtWGRwcmF6SllFbXhic2F1ZmhwY2pZSEVKRldua1E3eDZLU0JyaS1kOGlKM2c?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb1l0WjQwVXZacHd1M21CV0lNWTlDUEpHWklaS2VvVy1kVUk3V0FKbWc0YnhjTHVZcTBQQTQwUHF2YVNHeUdEMUpneTRXYkJnY0d5WmJ0VU1BTGNSVmN4V2Nid3U0ckplUkQtWGRwcmF6SllFbXhic2F1ZmhwY2pZSEVKRldua1E3eDZLU0JyaS1kOGlKM2c",
+      "id": "9a96b653d93992be",
+      "source": "Associated Press",
+      "headline": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnpqTmJBTHEzZ00wcmNJaTdrcGNPcGFMbnJXMU1RLUE0MWM3U0oxdUpXZlVZS19EQXFZdmxZRkY4U214RlpDNzVPZ0xJT2hMRmpXaEZ0S0NqcjByS3NtU2ZDZzVsOE9HOF93UVpyTVR6RmMyY1JmbmVfdERvYmRGdnpEbjdxVFNUN1NHVVh1azRRcEFjZzNBRE9QOGrSAaIBQVVfeXFMUHdxRGVLNFNQamk5bW1mVTNyTWFuTjVnN1hlb1NPMUplTk9NSnFiLUtqLWJMb0RrcTdyMDVwaFNHXzlhTUtRNTVmeEJDMU5jYjNhTmpsc0xJTHdiT2pHbzhENkpFektKS1F0bXdtMk9tQU5xS2ppYk9FSHR1Y3pPV3RKSUhDMkVod1VldXA1b0h6bVFZemdZMWxkTE1rU0J6Ympn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnpqTmJBTHEzZ00wcmNJaTdrcGNPcGFMbnJXMU1RLUE0MWM3U0oxdUpXZlVZS19EQXFZdmxZRkY4U214RlpDNzVPZ0xJT2hMRmpXaEZ0S0NqcjByS3NtU2ZDZzVsOE9HOF93UVpyTVR6RmMyY1JmbmVfdERvYmRGdnpEbjdxVFNUN1NHVVh1azRRcEFjZzNBRE9QOGrSAaIBQVVfeXFMUHdxRGVLNFNQamk5bW1mVTNyTWFuTjVnN1hlb1NPMUplTk9NSnFiLUtqLWJMb0RrcTdyMDVwaFNHXzlhTUtRNTVmeEJDMU5jYjNhTmpsc0xJTHdiT2pHbzhENkpFektKS1F0bXdtMk9tQU5xS2ppYk9FSHR1Y3pPV3RKSUhDMkVod1VldXA1b0h6bVFZemdZMWxkTE1rU0J6Ympn",
       "image": "",
-      "published": "Fri, 18 Dec 2026 15:28:00 GMT",
+      "published": "Fri, 18 Dec 2026 09:37:25 GMT",
       "sections": [
-        "quick-scan"
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-18"
@@ -722,6 +702,25 @@
       "published": "Thu, 17 Dec 2026 23:54:58 GMT",
       "sections": [
         "animals"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
+      "id": "1654ccd6a1d892d1",
+      "source": "Medical Xpress",
+      "headline": "Lighting up the brain: Two-color imaging captures how brain chemicals act together during behavior - Medical Xpress",
+      "summary": "Lighting up the brain: Two-color imaging captures how brain chemicals act together during behavior Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkxFNlNZamJxNG5KZTBZdHc3alJLVUFDU3BYQzBIRnM1blMxSHZLbkEycXhaOFlsYTZYTjdpelRPMl9idUFuWDJRUFNjTzdKZFo0ZlJJRVJPTTBJcEFnc0JabFloWlJoSG1vaTNLaGl6WDNRRkRDdWV1RTI5XzlUQ3lLdm9fSEhZQzJudWZR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkxFNlNZamJxNG5KZTBZdHc3alJLVUFDU3BYQzBIRnM1blMxSHZLbkEycXhaOFlsYTZYTjdpelRPMl9idUFuWDJRUFNjTzdKZFo0ZlJJRVJPTTBJcEFnc0JabFloWlJoSG1vaTNLaGl6WDNRRkRDdWV1RTI5XzlUQ3lLdm9fSEhZQzJudWZR",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 16:00:01 GMT",
+      "sections": [
+        "wellbeing"
       ],
       "report_dates": [
         "2026-12-18"
@@ -807,25 +806,6 @@
       "appearances": 1
     },
     {
-      "id": "110e45f446f7c969",
-      "source": "The Verge",
-      "headline": "In 2026, we asked what TVs were really doing with our data",
-      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems",
-      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "canonical_url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "image": "",
-      "published": "2026-12-18T07:00:00-05:00",
-      "sections": [
-        "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
       "id": "60cb5245d48c13bc",
       "source": "Variety",
       "headline": "How to Mount a BAFTA Awards Campaign After Your Distributor Goes Bust",
@@ -843,6 +823,26 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "appearances": 1
+    },
+    {
+      "id": "31206d66484c615a",
+      "source": "HubSpot Marketing",
+      "headline": "How to create advanced marketing performance reports in HubSpot",
+      "summary": "Leaders want to know what marketing contributes to pipeline and revenue, but much marketing reporting stops at clicks and opens. Marketers need advanced performance reporting to connect their work to deals, defend their budgets, and decide where to invest next.",
+      "url": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance",
+      "canonical_url": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance",
+      "image": "https://blog.hubspot.com/hubfs/blogbot/create-advanced-reports-marketing-performance-featured-2688970.webp",
+      "published": "Mon, 14 Dec 2026 15:35:01 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-18",
+        "2026-12-14"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-18",
+      "appearances": 2
     },
     {
       "id": "9caf0deb2f112a8a",
@@ -921,6 +921,25 @@
       "appearances": 1
     },
     {
+      "id": "06bf0b6ac33976a3",
+      "source": "Associated Press",
+      "headline": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto - AP News",
+      "summary": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 20:41:00 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
       "id": "44c4ca3c60109878",
       "source": "BBC World",
       "headline": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
@@ -959,6 +978,44 @@
       "appearances": 1
     },
     {
+      "id": "5bede21287d21de8",
+      "source": "Animals",
+      "headline": "Do You Have to Report a Stray Cat in New Hampshire? - NewsBreak: Local News & Alerts",
+      "summary": "Do You Have to Report a Stray Cat in New Hampshire? NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2p4N0dkM3NHblQyU2szRW44TG4wUUVxVk5kRUtsS2RBWDh3Zm5iM0ZYM2EzekhROGNuNS1HMDdUZlVqSzV4Rk1EQjRhQWRGdGF0NU5kMXJvV3M1T0xpTThDNW1UN0VVaXJ1ZTNnMjI5SzIyd004RzFMRFlCcXE5TkJuRWM5ajlfQ2ZlMmYxN05SUnBzbFVqWVQ2ODFfdzdMVkNOMldNRkVJV2RDMkpQYWRiUXprWGl2?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2p4N0dkM3NHblQyU2szRW44TG4wUUVxVk5kRUtsS2RBWDh3Zm5iM0ZYM2EzekhROGNuNS1HMDdUZlVqSzV4Rk1EQjRhQWRGdGF0NU5kMXJvV3M1T0xpTThDNW1UN0VVaXJ1ZTNnMjI5SzIyd004RzFMRFlCcXE5TkJuRWM5ajlfQ2ZlMmYxN05SUnBzbFVqWVQ2ODFfdzdMVkNOMldNRkVJV2RDMkpQYWRiUXprWGl2",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 14:10:11 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
+      "id": "818abc91ec983f77",
+      "source": "Wisconsin News",
+      "headline": "DC Wrap: Nearly all of Wisconsin’s congressional delegation votes to override Trump veto of Epstein bill - WisPolitics",
+      "summary": "DC Wrap: Nearly all of Wisconsin’s congressional delegation votes to override Trump veto of Epstein bill WisPolitics",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTVlrU3ZJVmlYUWQtbW9rV05wZnVwUTdyekpWSTRxV1FHZGpiNHU1MmwtcFktWjFxWlBaYWFNTlhsbGphZF9TSTZ1WXVYMjFfelkzRk1wWEI1allyY2ZLemZyeEx6R05iU2dXM2ZJVUxYbG4yN2NMdmhFZXhGdHJHWFRjd3FmNUp4WEpuMG9wZG5hZjNJUVF4elFZdzBZSHowVmpadndqRTdWMzRKaXJvNm5QbG9UbWdFcWI1aHR4WTg3NGVSeVBqTklKb21ld1lHSkE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTVlrU3ZJVmlYUWQtbW9rV05wZnVwUTdyekpWSTRxV1FHZGpiNHU1MmwtcFktWjFxWlBaYWFNTlhsbGphZF9TSTZ1WXVYMjFfelkzRk1wWEI1allyY2ZLemZyeEx6R05iU2dXM2ZJVUxYbG4yN2NMdmhFZXhGdHJHWFRjd3FmNUp4WEpuMG9wZG5hZjNJUVF4elFZdzBZSHowVmpadndqRTdWMzRKaXJvNm5QbG9UbWdFcWI1aHR4WTg3NGVSeVBqTklKb21ld1lHSkE",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 16:18:45 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
       "id": "d204f6b69788c4db",
       "source": "Good News Network",
       "headline": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
@@ -987,7 +1044,7 @@
       "image": "",
       "published": "Fri, 18 Dec 2026 11:00:00 +0000",
       "sections": [
-        "local"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-18"
@@ -1063,7 +1120,7 @@
       "image": "",
       "published": "Fri, 18 Dec 2026 15:03:00 GMT",
       "sections": [
-        "animals"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-18"
@@ -1131,7 +1188,7 @@
     },
     {
       "id": "8444b6121ce43531",
-      "source": "BBC World",
+      "source": "BBC Technology",
       "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
       "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
       "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
@@ -1159,25 +1216,6 @@
       "published": "Fri, 18 Dec 2026 02:38:57 GMT",
       "sections": [
         "must-know"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
-      "id": "ed12a2802c527857",
-      "source": "Klaviyo",
-      "headline": "8 Best Email Marketing Tools & Features for 2026 - Klaviyo",
-      "summary": "8 Best Email Marketing Tools & Features for 2026 Klaviyo",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cVhBR3dtQmtsT1hDYUZhWll0MEU0WXBmT2ZhZENzMU1iSzY1c3lBYzNid0JvNWJiUy1iTEo5aExGMVNRak95WjEyVmVzUEREdi02TkZmMzNCYjNjSHFF?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cVhBR3dtQmtsT1hDYUZhWll0MEU0WXBmT2ZhZENzMU1iSzY1c3lBYzNid0JvNWJiUy1iTEo5aExGMVNRak95WjEyVmVzUEREdi02TkZmMzNCYjNjSHFF",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 10:42:29 GMT",
-      "sections": [
-        "work-marketing"
       ],
       "report_dates": [
         "2026-12-18"
@@ -1216,44 +1254,6 @@
       "published": "Fri, 18 Dec 2026 12:19:00 +0000",
       "sections": [
         "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
-      "id": "f7da1fa6b91bb6ff",
-      "source": "Animals",
-      "headline": "10 wildlife protection milestones of 2026 - International Fund for Animal Welfare | IFAW",
-      "summary": "10 wildlife protection milestones of 2026 International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mQ2V2X0padnBFbmpnZmxYbDE5b2xUVW92Znc4cHJIbUdkUktKMlJpcW5DWUx4b0RHR0E4OXIydWtBY2FDSVFPQjdMNlFRaG9LQTdxUDRMUkVNUG1oUzA4NHY2Q2NKVzk0NHVudGVTQklGLVFLdFE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mQ2V2X0padnBFbmpnZmxYbDE5b2xUVW92Znc4cHJIbUdkUktKMlJpcW5DWUx4b0RHR0E4OXIydWtBY2FDSVFPQjdMNlFRaG9LQTdxUDRMUkVNUG1oUzA4NHY2Q2NKVzk0NHVudGVTQklGLVFLdFE",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 12:45:21 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
-      "id": "cbd86ee74f12cf06",
-      "source": "BBC Health",
-      "headline": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
-      "summary": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
-      "url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4008/live/01161f60-faf3-11f1-b462-6bbda1ac84cb.jpg",
-      "published": "Fri, 18 Dec 2026 05:58:59 GMT",
-      "sections": [
-        "quick-scan"
       ],
       "report_dates": [
         "2026-12-18"
@@ -5649,25 +5649,6 @@
       "published": "Mon, 14 Dec 2026 15:30:02 GMT",
       "sections": [
         "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-14"
-      ],
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "appearances": 1
-    },
-    {
-      "id": "31206d66484c615a",
-      "source": "HubSpot Marketing",
-      "headline": "How to create advanced marketing performance reports in HubSpot",
-      "summary": "Leaders want to know what marketing contributes to pipeline and revenue, but much marketing reporting stops at clicks and opens. Marketers need advanced performance reporting to connect their work to deals, defend their budgets, and decide where to invest next.",
-      "url": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance",
-      "canonical_url": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance",
-      "image": "https://blog.hubspot.com/hubfs/blogbot/create-advanced-reports-marketing-performance-featured-2688970.webp",
-      "published": "Mon, 14 Dec 2026 15:35:01 GMT",
-      "sections": [
-        "work-marketing"
       ],
       "report_dates": [
         "2026-12-14"
@@ -12149,6 +12130,28 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "appearances": 1
+    },
+    {
+      "id": "bf5f04ab493ead2b",
+      "source": "Klaviyo",
+      "headline": "Triggered Automations (Flows) Dashboard - Klaviyo",
+      "summary": "Triggered Automations (Flows) Dashboard Klaviyo",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fZ3ZaaGxhZGJGazJCSm1YcHUtZVhiVEpmNzA0ZjhGNU5jV3phNk52N0hDUGJ4Wm9aQmxLYzBmVU5sb2k2ZWFHdTRpR1NDcFB6M0Q4T1pn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fZ3ZaaGxhZGJGazJCSm1YcHUtZVhiVEpmNzA0ZjhGNU5jV3phNk52N0hDUGJ4Wm9aQmxLYzBmVU5sb2k2ZWFHdTRpR1NDcFB6M0Q4T1pn",
+      "image": "",
+      "published": "Tue, 08 Dec 2026 20:05:55 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-08",
+        "2026-11-28",
+        "2026-11-22",
+        "2026-10-31"
+      ],
+      "first_seen": "2026-10-31",
+      "last_seen": "2026-12-08",
+      "appearances": 4
     },
     {
       "id": "429ac4ae7ddf121e",
@@ -19169,27 +19172,6 @@
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "appearances": 1
-    },
-    {
-      "id": "77638bfc50be773c",
-      "source": "Klaviyo",
-      "headline": "Plan your marketing strategy with the campaign calendar - Klaviyo",
-      "summary": "Plan your marketing strategy with the campaign calendar Klaviyo",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kVEkzb1c4Q1FmT21KRExldURRTFppaW5nWi11N282cENIQlFMZFFxS0ZqUUExQk9xV2pyQXdiZUdOTmdhUXp3bGFGWEMwMXUydkNfeGdvZVZYdw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kVEkzb1c4Q1FmT21KRExldURRTFppaW5nWi11N282cENIQlFMZFFxS0ZqUUExQk9xV2pyQXdiZUdOTmdhUXp3bGFGWEMwMXUydkNfeGdvZVZYdw",
-      "image": "",
-      "published": "Tue, 01 Dec 2026 21:47:59 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-02",
-        "2026-11-28",
-        "2026-10-31"
-      ],
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-12-02",
-      "appearances": 3
     },
     {
       "id": "0b94c285e6daff8e",
