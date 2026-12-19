@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-18.json",
-  "report_date": "2026-12-18",
-  "generated_at": "2026-12-18T16:48:38.263452+00:00",
-  "edition_count": 156,
+  "latest": "data/archive/2026-12-19.json",
+  "report_date": "2026-12-19",
+  "generated_at": "2026-12-19T12:21:59.702944+00:00",
+  "edition_count": 157,
   "editions": [
+    {
+      "report_date": "2026-12-19",
+      "generated_at": "2026-12-19T12:21:59.702944+00:00",
+      "path": "data/archive/2026-12-19.json",
+      "top_story": {
+        "source": "BBC US & Canada",
+        "headline": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+        "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+        "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-18",
       "generated_at": "2026-12-18T16:48:38.263452+00:00",
