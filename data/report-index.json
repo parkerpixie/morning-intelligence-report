@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-19.json",
-  "report_date": "2026-12-19",
-  "generated_at": "2026-12-19T15:56:00.763539+00:00",
-  "edition_count": 157,
+  "latest": "data/archive/2026-12-20.json",
+  "report_date": "2026-12-20",
+  "generated_at": "2026-12-20T12:28:29.707152+00:00",
+  "edition_count": 158,
   "editions": [
+    {
+      "report_date": "2026-12-20",
+      "generated_at": "2026-12-20T12:28:29.707152+00:00",
+      "path": "data/archive/2026-12-20.json",
+      "top_story": {
+        "source": "Reuters",
+        "headline": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News - Breaking News, Latest News and Videos",
+        "summary": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5",
+        "image": "assets/images/clementine-madison-morning.webp"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-19",
       "generated_at": "2026-12-19T15:56:00.763539+00:00",
