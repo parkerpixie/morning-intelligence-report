@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-21.json",
-  "report_date": "2026-12-21",
-  "generated_at": "2026-12-21T20:16:45.108606+00:00",
-  "edition_count": 159,
+  "latest": "data/archive/2026-12-22.json",
+  "report_date": "2026-12-22",
+  "generated_at": "2026-12-22T14:12:37.219335+00:00",
+  "edition_count": 160,
   "editions": [
+    {
+      "report_date": "2026-12-22",
+      "generated_at": "2026-12-22T14:12:37.219335+00:00",
+      "path": "data/archive/2026-12-22.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "China and EU criticise US move to restrict AI chip exports",
+        "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-21",
       "generated_at": "2026-12-21T20:16:45.108606+00:00",
