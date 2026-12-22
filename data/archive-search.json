@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T16:51:53.393256+00:00",
+  "generated_at": "2026-12-22T18:01:20.157621+00:00",
   "edition_count": 160,
-  "story_count": 9914,
+  "story_count": 9916,
   "stories": [
     {
       "id": "51c6ab65aca755b0",
@@ -14,7 +14,7 @@
       "image": "",
       "published": "2026-12-22T08:07:33-05:00",
       "sections": [
-        "ai-tech"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-22"
@@ -186,7 +186,7 @@
       "image": "",
       "published": "Mon, 21 Dec 2026 20:53:01 +0000",
       "sections": [
-        "local"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-22"
@@ -292,7 +292,7 @@
     },
     {
       "id": "b09918d89a4d6358",
-      "source": "BBC World",
+      "source": "BBC Technology",
       "headline": "US passes bill to ban prediction market bets on death and war",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
@@ -300,26 +300,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
       "published": "Tue, 22 Dec 2026 02:55:57 GMT",
       "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "452873feaf349b77",
-      "source": "Reuters",
-      "headline": "US Finalizes Policy Easing Curbs on Compounding of Unapproved Peptides - U.S. News & World Report",
-      "summary": "US Finalizes Policy Easing Curbs on Compounding of Unapproved Peptides U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFJDd1Z2U0d3ak01dF9kT1B0cnFXV3JydjVCTlBPdlVsekxsWk40ZTVMQW0za1U4MlVDNjc5a1hVdU1tT3pRWTVSTTVDT1h4RlJ1RGkxcUE4cHhDOVlyVXBqSF9RZ1NPTjVfV0F4NXNnR2VLLUNsVGFXMmlsQU1SbUc2dDRoZlN6Y0hYOW93eGNUR1dxQTNXN3RQQks3T2xfTXNpa1lDWUEyQjZWcERrbE1pQi1RcWVSYWY3OHlfNVZRY1NwQlE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFJDd1Z2U0d3ak01dF9kT1B0cnFXV3JydjVCTlBPdlVsekxsWk40ZTVMQW0za1U4MlVDNjc5a1hVdU1tT3pRWTVSTTVDT1h4RlJ1RGkxcUE4cHhDOVlyVXBqSF9RZ1NPTjVfV0F4NXNnR2VLLUNsVGFXMmlsQU1SbUc2dDRoZlN6Y0hYOW93eGNUR1dxQTNXN3RQQks3T2xfTXNpa1lDWUEyQjZWcERrbE1pQi1RcWVSYWY3OHlfNVZRY1NwQlE",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 14:48:00 GMT",
-      "sections": [
-        "quick-scan"
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-22"
@@ -348,6 +329,25 @@
       "appearances": 1
     },
     {
+      "id": "c27b7333cc09c0f7",
+      "source": "BBC World",
+      "headline": "Trump announces deal to sell Red Cross building to his library foundation",
+      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+      "published": "Tue, 22 Dec 2026 17:49:16 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
       "id": "30f4c52260702896",
       "source": "Good News Network",
       "headline": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
@@ -358,6 +358,25 @@
       "published": "Tue, 22 Dec 2026 13:30:33 +0000",
       "sections": [
         "wonderful"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "b74f33e5e84da862",
+      "source": "BBC Entertainment",
+      "headline": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
+      "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
+      "url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a392/live/a2b8fd30-fe2a-11f1-8a12-ff4890b186c7.jpg",
+      "published": "Tue, 22 Dec 2026 17:18:30 GMT",
+      "sections": [
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-22"
@@ -386,24 +405,42 @@
       "appearances": 1
     },
     {
-      "id": "99f1b8b65ec55daa",
-      "source": "Adweek",
-      "headline": "The State of Social and the Creator Economy - ADWEEK",
-      "summary": "The State of Social and the Creator Economy ADWEEK",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzRmdEJiR2tDTldtNnlZa2Jwc2pPWUZrNXJoejNFa2FuTlAzenZZR09yamdzR0xJYjh2VGxVOWlBbXBuQ3JkakVIa1VMbTNiZWdhV1dLaXlkNzR4RDRCczRHdVljTWY3dWFZSWRXVkd3VUwwYS1icUFTWi1jdS1temRB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzRmdEJiR2tDTldtNnlZa2Jwc2pPWUZrNXJoejNFa2FuTlAzenZZR09yamdzR0xJYjh2VGxVOWlBbXBuQ3JkakVIa1VMbTNiZWdhV1dLaXlkNzR4RDRCczRHdVljTWY3dWFZSWRXVkd3VUwwYS1icUFTWi1jdS1temRB",
+      "id": "f1349cf14bb6ef36",
+      "source": "Madison Local",
+      "headline": "The WI lawmakers who pledged to prioritize childcare are on their way to Madison - Up North News",
+      "summary": "The WI lawmakers who pledged to prioritize childcare are on their way to Madison Up North News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWXhVZUVpcXZ0T0dtYkY3cndTNFU1Y2RvZnBfVDNNNk13Ylc0UGloNG5sSENSbkNpWUcwMkNvVjJqMlJaSUVYeFVPaDFxODRYZXhxcUlfNndBbnRiejl2d050MnF4UnphQnhOZHV4Umlub0hYVXMzVjNRNk8xNkl4S3ItNkxVVDktYWVUcmNEaEhHVUFEcndIN2tJZVp2Wk5tNHpMSWJrNmgxS21jNGNjRFNn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWXhVZUVpcXZ0T0dtYkY3cndTNFU1Y2RvZnBfVDNNNk13Ylc0UGloNG5sSENSbkNpWUcwMkNvVjJqMlJaSUVYeFVPaDFxODRYZXhxcUlfNndBbnRiejl2d050MnF4UnphQnhOZHV4Umlub0hYVXMzVjNRNk8xNkl4S3ItNkxVVDktYWVUcmNEaEhHVUFEcndIN2tJZVp2Wk5tNHpMSWJrNmgxS21jNGNjRFNn",
       "image": "",
-      "published": "Fri, 18 Dec 2026 14:22:35 GMT",
+      "published": "Tue, 22 Dec 2026 16:00:42 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "8cc90c8c21b9a36b",
+      "source": "B2B Marketing Ops",
+      "headline": "The Twelve Days Of Enterprise Architecture - Forrester",
+      "summary": "The Twelve Days Of Enterprise Architecture Forrester",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNW1TTlkzQktqcV9uQnM5Tjd0cVB6MEZfTExBR3hCVlg0alBnTDZtNWtMcndocWR0bzRGS0lfVEVHSFRqNVRLdHpIM0R6OWJxcGRjbHA4QzdWVlhnc3Y1UVVOczhnWEIwXzZlV1NVVVNBXzRVMHpva0p3UGM5U2R1eg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNW1TTlkzQktqcV9uQnM5Tjd0cVB6MEZfTExBR3hCVlg0alBnTDZtNWtMcndocWR0bzRGS0lfVEVHSFRqNVRLdHpIM0R6OWJxcGRjbHA4QzdWVlhnc3Y1UVVOczhnWEIwXzZlV1NVVVNBXzRVMHpva0p3UGM5U2R1eg",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 15:33:58 GMT",
       "sections": [
         "work-marketing"
       ],
       "report_dates": [
-        "2026-12-22",
-        "2026-12-18"
+        "2026-12-22"
       ],
-      "first_seen": "2026-12-18",
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "appearances": 2
+      "appearances": 1
     },
     {
       "id": "72ec7f759bc075cd",
@@ -425,14 +462,14 @@
       "appearances": 1
     },
     {
-      "id": "432a0e3c5fd62e67",
-      "source": "Variety",
-      "headline": "The Best International Films of 2026",
-      "summary": "Cinema has rarely traveled with this much swagger. This awards season, international films are breaking out of their niche in a big way and taking ground long held by American movies. Once again, it all started at Cannes — the festival launched not just the year’s best world cinema but some of its biggest crossover",
-      "url": "https://variety.com/lists/best-international-films-2026/",
-      "canonical_url": "https://variety.com/lists/best-international-films-2026",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Best-Intl-Film-2026.jpg",
-      "published": "Tue, 22 Dec 2026 14:30:00 +0000",
+      "id": "4b361c907afd39f4",
+      "source": "Taylor Fashion",
+      "headline": "Taylor Swift Bundles Up in a Wintry Look That Has Special Tie to Her Wedding With Travis Kelce - InStyle",
+      "summary": "Taylor Swift Bundles Up in a Wintry Look That Has Special Tie to Her Wedding With Travis Kelce InStyle",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45WURnWFFPRVFJNmFhUU9tVHVlZG43OW5QVDJKVlVDcVVBQ252TWw5Tm93YllmZDB5eGFHdzNEd1NEbmE1UTFYdWU5N1FkS1hzS0ZKNlZGU3g3SVliNDVLdzN2Y1JmaEtKZTdyWFRkRWxfR3pfak05SHdCZUVxQ2M?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45WURnWFFPRVFJNmFhUU9tVHVlZG43OW5QVDJKVlVDcVVBQ252TWw5Tm93YllmZDB5eGFHdzNEd1NEbmE1UTFYdWU5N1FkS1hzS0ZKNlZGU3g3SVliNDVLdzN2Y1JmaEtKZTdyWFRkRWxfR3pfak05SHdCZUVxQ2M",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 13:17:47 GMT",
       "sections": [
         "entertainment"
       ],
@@ -444,16 +481,35 @@
       "appearances": 1
     },
     {
-      "id": "4b361c907afd39f4",
+      "id": "db5c843ef9bea036",
       "source": "Taylor Fashion",
-      "headline": "Taylor Swift Bundles Up in a Wintry Look That Has Special Tie to Her Wedding With Travis Kelce - InStyle",
-      "summary": "Taylor Swift Bundles Up in a Wintry Look That Has Special Tie to Her Wedding With Travis Kelce InStyle",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45WURnWFFPRVFJNmFhUU9tVHVlZG43OW5QVDJKVlVDcVVBQ252TWw5Tm93YllmZDB5eGFHdzNEd1NEbmE1UTFYdWU5N1FkS1hzS0ZKNlZGU3g3SVliNDVLdzN2Y1JmaEtKZTdyWFRkRWxfR3pfak05SHdCZUVxQ2M?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45WURnWFFPRVFJNmFhUU9tVHVlZG43OW5QVDJKVlVDcVVBQ252TWw5Tm93YllmZDB5eGFHdzNEd1NEbmE1UTFYdWU5N1FkS1hzS0ZKNlZGU3g3SVliNDVLdzN2Y1JmaEtKZTdyWFRkRWxfR3pfak05SHdCZUVxQ2M",
+      "headline": "Taylor Swift Attends Chiefs Game in Matching Festive Peacoat and Lipstick - WWD",
+      "summary": "Taylor Swift Attends Chiefs Game in Matching Festive Peacoat and Lipstick WWD",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORG9PVHlTYUtuc2lvU3ZEaDRCTDJrdUJQcGRaZVVPbWlJQnlKSmxsTTd1WnpHTlpETkVDSFp3QzVSMndxdXNkUzZwQWYweU56UnRXbXlrUGNIR2p5VWhVZkVFeEl5NE81SHktX3otaGxkMzYxZ1RoTmtDMkZyTl8za05LUU4xVnAxMU5KOEliQS1BWUJXOTdCWTEyMEZteFU4TUd5X3RvVG5ocXFzVEE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORG9PVHlTYUtuc2lvU3ZEaDRCTDJrdUJQcGRaZVVPbWlJQnlKSmxsTTd1WnpHTlpETkVDSFp3QzVSMndxdXNkUzZwQWYweU56UnRXbXlrUGNIR2p5VWhVZkVFeEl5NE81SHktX3otaGxkMzYxZ1RoTmtDMkZyTl8za05LUU4xVnAxMU5KOEliQS1BWUJXOTdCWTEyMEZteFU4TUd5X3RvVG5ocXFzVEE",
       "image": "",
-      "published": "Tue, 22 Dec 2026 13:17:47 GMT",
+      "published": "Tue, 22 Dec 2026 15:57:49 GMT",
       "sections": [
         "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "7d0e09c06d783aac",
+      "source": "BBC World",
+      "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+      "published": "Tue, 22 Dec 2026 16:41:08 GMT",
+      "sections": [
+        "must-know"
       ],
       "report_dates": [
         "2026-12-22"
@@ -489,7 +545,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-      "published": "Tue, 22 Dec 2026 16:48:48 GMT",
+      "published": "Tue, 22 Dec 2026 17:58:06 GMT",
       "sections": [
         "wellbeing"
       ],
@@ -520,16 +576,16 @@
       "appearances": 1
     },
     {
-      "id": "44adc869786b895d",
-      "source": "ScienceDaily Mind & Brain",
-      "headline": "Scientists may have found a way to stop Parkinson’s in its tracks",
-      "summary": "Scientists have identified a protein released by the brain’s immune cells that helps Parkinson’s disease spread from neuron to neuron. Blocking this protein with antibodies prevented the spread of damage in laboratory experiments, opening a promising path toward slowing disease progression.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
-      "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
+      "id": "61a00677829435f7",
+      "source": "Reuters",
+      "headline": "Settlements in US apartment rent-price lawsuit top $460 million with new deals - Reuters",
+      "summary": "Settlements in US apartment rent-price lawsuit top $460 million with new deals Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW1iRFo1MF9iUzFRU0NQVXRYLVNuTmpRd3hXSDNWYnRxTGY3WmU0aHFhVDZjYzV2dFBXcjBQNTZKS3lQclVCekV4dXVsNHN5RF9yTUhyX1VoUnlWTGVERVdCOFlDQmMyakhYM3VUbXpnMkp0NFdtMVNfMHVkWWtTVU9GaUwwQ2RzM0dETGxBYXBfa24zVDB6YkptOGtnZXBzUl9vUmY4dS0zLVV4d3NiOU4wV050N3ZWMkFhanpEUEhWbFY5aHc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW1iRFo1MF9iUzFRU0NQVXRYLVNuTmpRd3hXSDNWYnRxTGY3WmU0aHFhVDZjYzV2dFBXcjBQNTZKS3lQclVCekV4dXVsNHN5RF9yTUhyX1VoUnlWTGVERVdCOFlDQmMyakhYM3VUbXpnMkp0NFdtMVNfMHVkWWtTVU9GaUwwQ2RzM0dETGxBYXBfa24zVDB6YkptOGtnZXBzUl9vUmY4dS0zLVV4d3NiOU4wV050N3ZWMkFhanpEUEhWbFY5aHc",
       "image": "",
-      "published": "Sun, 20 Dec 2026 08:44:02 EST",
+      "published": "Tue, 22 Dec 2026 17:16:14 GMT",
       "sections": [
-        "wellbeing"
+        "must-know"
       ],
       "report_dates": [
         "2026-12-22"
@@ -596,25 +652,6 @@
       "appearances": 1
     },
     {
-      "id": "98c2c9efb36443a2",
-      "source": "BBC Entertainment",
-      "headline": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
-      "summary": "Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04bb/live/c9ab6940-fe0d-11f1-946f-6352b676968a.jpg",
-      "published": "Tue, 22 Dec 2026 14:47:42 GMT",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
       "id": "d0dac9d506a89416",
       "source": "AI News",
       "headline": "OpenAI launches GPT-6.2 Cyber, beats Google and Anthropic models in cybersecurity benchmark | Hindustan Times - Hindustan Times",
@@ -653,33 +690,14 @@
       "appearances": 1
     },
     {
-      "id": "70d827409616dc7a",
-      "source": "Good News Network",
-      "headline": "New York Becomes Second US City to Ban Surveillance Pricing",
-      "summary": "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in mid-December. Personalized or dynamic pricing is often referred to by critics as ‘surveillance’ pricing, as it’s characterized by setting prices of goods online or even in store based on a buyer’s history of",
-      "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
-      "canonical_url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 12:00:45 +0000",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "b6036830fc8a189e",
+      "id": "32aa3718b6065e7c",
       "source": "BBC World",
-      "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-      "published": "Tue, 22 Dec 2026 14:07:48 GMT",
+      "headline": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
+      "published": "Tue, 22 Dec 2026 17:38:10 GMT",
       "sections": [
         "quick-scan"
       ],
@@ -758,6 +776,25 @@
       "published": "Tue, 22 Dec 2026 16:00:00 +0000",
       "sections": [
         "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "da3e258522ae4c7e",
+      "source": "BBC World",
+      "headline": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
+      "published": "Tue, 22 Dec 2026 17:24:24 GMT",
+      "sections": [
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-22"
@@ -862,56 +899,16 @@
       "appearances": 1
     },
     {
-      "id": "80870275450ad3ef",
-      "source": "Reuters",
-      "headline": "Dollar steadies ahead of this week's US inflation data - Reuters",
-      "summary": "Dollar steadies ahead of this week's US inflation data Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp",
+      "id": "991da83851bc6303",
+      "source": "Wisconsin Public Radio",
+      "headline": "Evers administration calls GOP’s eleventh hour audits a ‘partisan political game’",
+      "summary": "In their final days of majority power, Legislative Republicans are calling for eight audits to state programs related to education, the Universities of Wisconsin and the Department of Health Services.",
+      "url": "https://www.wpr.org/news/evers-administration-gop-audits-partisan-political-game",
+      "canonical_url": "https://www.wpr.org/news/evers-administration-gop-audits-partisan-political-game",
       "image": "",
-      "published": "Tue, 22 Dec 2026 13:21:44 GMT",
+      "published": "Tue, 22 Dec 2026 17:23:41 +0000",
       "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "ea94d748abea1b57",
-      "source": "Wisconsin Examiner",
-      "headline": "Dems allege conservative Supreme Court candidate’s campaign violates federal law - Wisconsin Examiner",
-      "summary": "Dems allege conservative Supreme Court candidate’s campaign violates federal law Wisconsin Examiner",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ2JMRUJDRU51bklleEVBVkZmZl9UQjgzNV9YZTB1cjRVT0kybEF2OFlJc2RNazgySG03THRrREhRQjZ6R0k3TFZ0cW9JYWtDZTZhM2VfcXljZG5rV2J1RG9YczdnVGc0dmVTMzRabnpkdmcwTUtzcDZiQmtZa2VyamVtNkdSZ0w5UzdEaVd5NjlCOFYtbGh4WHdKRUpva3Z2NjdoNkFzS1cwOW0zeGZ3SWZfcTFBQzA2MEFYUW1B?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ2JMRUJDRU51bklleEVBVkZmZl9UQjgzNV9YZTB1cjRVT0kybEF2OFlJc2RNazgySG03THRrREhRQjZ6R0k3TFZ0cW9JYWtDZTZhM2VfcXljZG5rV2J1RG9YczdnVGc0dmVTMzRabnpkdmcwTUtzcDZiQmtZa2VyamVtNkdSZ0w5UzdEaVd5NjlCOFYtbGh4WHdKRUpva3Z2NjdoNkFzS1cwOW0zeGZ3SWZfcTFBQzA2MEFYUW1B",
-      "image": "",
-      "published": "Mon, 21 Dec 2026 19:33:32 GMT",
-      "sections": [
-        "local",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-22",
-        "2026-12-21"
-      ],
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "appearances": 2
-    },
-    {
-      "id": "c27b7333cc09c0f7",
-      "source": "BBC World",
-      "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
-      "published": "Tue, 22 Dec 2026 16:34:13 GMT",
-      "sections": [
-        "must-know"
+        "local"
       ],
       "report_dates": [
         "2026-12-22"
@@ -940,6 +937,25 @@
       "appearances": 1
     },
     {
+      "id": "783f4f247de9e664",
+      "source": "Reuters",
+      "headline": "Court Limits Texas Lawsuit Over Tylenol's Alleged Autism Risk - U.S. News & World Report",
+      "summary": "Court Limits Texas Lawsuit Over Tylenol's Alleged Autism Risk U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRngyZ0ZxWV9nRHQ1TFZXZmlubzZEUGoycHoxTVVpMENBV2NkSEIxaHlUMVVpLVNyb1hfUUFSTTJQZ2ptWE1VcmtPSjNrM2FRS1FCeHpvVDNia244UjBQa2ZsOFRBS2J6VGw0b3NYTFBqME9VT1phS1BPWTlxLXdkYUgyaFJmMGIyM1NreGNwYnQycjF4MTFaTUpLUC1NcG54bVhtaEdWb1R2aDhCN1VoalhqYW9Hbm5Q?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRngyZ0ZxWV9nRHQ1TFZXZmlubzZEUGoycHoxTVVpMENBV2NkSEIxaHlUMVVpLVNyb1hfUUFSTTJQZ2ptWE1VcmtPSjNrM2FRS1FCeHpvVDNia244UjBQa2ZsOFRBS2J6VGw0b3NYTFBqME9VT1phS1BPWTlxLXdkYUgyaFJmMGIyM1NreGNwYnQycjF4MTFaTUpLUC1NcG54bVhtaEdWb1R2aDhCN1VoalhqYW9Hbm5Q",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 15:41:00 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
       "id": "a65500db0beeaff8",
       "source": "Audubon",
       "headline": "Congress Reauthorizes the Great Lakes Restoration Initiative, Critical for Birds and Communities - National Audubon Society",
@@ -950,6 +966,25 @@
       "published": "Mon, 21 Dec 2026 18:18:37 GMT",
       "sections": [
         "animals"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "07c7e161527a1462",
+      "source": "Ars Technica",
+      "headline": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "canonical_url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+      "published": "Tue, 22 Dec 2026 17:20:26 +0000",
+      "sections": [
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-22"
@@ -1026,25 +1061,6 @@
       "published": "Tue, 22 Dec 2026 14:09:02 GMT",
       "sections": [
         "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "f3ae8c49c4e21b7d",
-      "source": "Madison Local",
-      "headline": "Changes to UW-Madison promise program makes more students eligible - Milwaukee Journal Sentinel",
-      "summary": "Changes to UW-Madison promise program makes more students eligible Milwaukee Journal Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ2RuQXVuWTlCS3NKc1Z1bURtWWNlZ05XOWotUURiMW1SakpRWFRYd2l3TzRnWk1tb3ZYUkxzQ1N4eEtVdnVpQmFUeDk2TTlPVDM5OWhJVjNBa1k3blB3OW9qZ1RJY1o1XzdkdllXNGhxUEo3ck9ROFVfSFdpR19zQllPcGpSaFAwV1M4LUJaM09QU2RlV2hpZHVNN0RwZlotV3piS0xfZHZnRmgtQnBaaEJybWVablk?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ2RuQXVuWTlCS3NKc1Z1bURtWWNlZ05XOWotUURiMW1SakpRWFRYd2l3TzRnWk1tb3ZYUkxzQ1N4eEtVdnVpQmFUeDk2TTlPVDM5OWhJVjNBa1k3blB3OW9qZ1RJY1o1XzdkdllXNGhxUEo3ck9ROFVfSFdpR19zQllPcGpSaFAwV1M4LUJaM09QU2RlV2hpZHVNN0RwZlotV3piS0xfZHZnRmgtQnBaaEJybWVablk",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 14:00:00 GMT",
-      "sections": [
-        "quick-scan"
       ],
       "report_dates": [
         "2026-12-22"
@@ -1140,25 +1156,6 @@
       "published": "Tue, 22 Dec 2026 15:48:23 GMT",
       "sections": [
         "wellbeing"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "17854e6f024b5fcf",
-      "source": "AI News",
-      "headline": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
-      "summary": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 12:01:00 GMT",
-      "sections": [
-        "ai-tech"
       ],
       "report_dates": [
         "2026-12-22"
@@ -2169,6 +2166,25 @@
       "published": "Mon, 21 Dec 2026 00:12:22 GMT",
       "sections": [
         "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-21"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "appearances": 1
+    },
+    {
+      "id": "ea94d748abea1b57",
+      "source": "Wisconsin News",
+      "headline": "Dems allege conservative Supreme Court candidate’s campaign violates federal law - Wisconsin Examiner",
+      "summary": "Dems allege conservative Supreme Court candidate’s campaign violates federal law Wisconsin Examiner",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ2JMRUJDRU51bklleEVBVkZmZl9UQjgzNV9YZTB1cjRVT0kybEF2OFlJc2RNazgySG03THRrREhRQjZ6R0k3TFZ0cW9JYWtDZTZhM2VfcXljZG5rV2J1RG9YczdnVGc0dmVTMzRabnpkdmcwTUtzcDZiQmtZa2VyamVtNkdSZ0w5UzdEaVd5NjlCOFYtbGh4WHdKRUpva3Z2NjdoNkFzS1cwOW0zeGZ3SWZfcTFBQzA2MEFYUW1B?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ2JMRUJDRU51bklleEVBVkZmZl9UQjgzNV9YZTB1cjRVT0kybEF2OFlJc2RNazgySG03THRrREhRQjZ6R0k3TFZ0cW9JYWtDZTZhM2VfcXljZG5rV2J1RG9YczdnVGc0dmVTMzRabnpkdmcwTUtzcDZiQmtZa2VyamVtNkdSZ0w5UzdEaVd5NjlCOFYtbGh4WHdKRUpva3Z2NjdoNkFzS1cwOW0zeGZ3SWZfcTFBQzA2MEFYUW1B",
+      "image": "",
+      "published": "Mon, 21 Dec 2026 19:33:32 GMT",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-21"
@@ -5338,6 +5354,25 @@
       "published": "Thu, 17 Dec 2026 18:46:25 +0000",
       "sections": [
         "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
+      "id": "99f1b8b65ec55daa",
+      "source": "Adweek",
+      "headline": "The State of Social and the Creator Economy - ADWEEK",
+      "summary": "The State of Social and the Creator Economy ADWEEK",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzRmdEJiR2tDTldtNnlZa2Jwc2pPWUZrNXJoejNFa2FuTlAzenZZR09yamdzR0xJYjh2VGxVOWlBbXBuQ3JkakVIa1VMbTNiZWdhV1dLaXlkNzR4RDRCczRHdVljTWY3dWFZSWRXVkd3VUwwYS1icUFTWi1jdS1temRB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzRmdEJiR2tDTldtNnlZa2Jwc2pPWUZrNXJoejNFa2FuTlAzenZZR09yamdzR0xJYjh2VGxVOWlBbXBuQ3JkakVIa1VMbTNiZWdhV1dLaXlkNzR4RDRCczRHdVljTWY3dWFZSWRXVkd3VUwwYS1icUFTWi1jdS1temRB",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 14:22:35 GMT",
+      "sections": [
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-18"
