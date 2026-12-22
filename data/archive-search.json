@@ -1,47 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T15:20:09.032790+00:00",
+  "generated_at": "2026-12-22T16:51:53.393256+00:00",
   "edition_count": 160,
-  "story_count": 9912,
+  "story_count": 9914,
   "stories": [
-    {
-      "id": "7babf6132869eede",
-      "source": "Mental Health",
-      "headline": "Young People Sought for Mental Health Digital Twin Project - Mirage News",
-      "summary": "Young People Sought for Mental Health Digital Twin Project Mirage News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNWZlYjZGOUppRmNfVGdqUFJBOHlONklFMTc2a0FZSkJOUUkzNHJXanNGVzdPcEg5VGppeXhFYnpWcVJmTkNnVFgzajd6VFpvdkprUmpxN0pJOVZaRDFpbTMweWxCSlFadGFzVmp2dzg1bi1pbW5acDZhU1hDdjllTUJfN2VZTGxW?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNWZlYjZGOUppRmNfVGdqUFJBOHlONklFMTc2a0FZSkJOUUkzNHJXanNGVzdPcEg5VGppeXhFYnpWcVJmTkNnVFgzajd6VFpvdkprUmpxN0pJOVZaRDFpbTMweWxCSlFadGFzVmp2dzg1bi1pbW5acDZhU1hDdjllTUJfN2VZTGxW",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 06:54:00 GMT",
-      "sections": [
-        "wellbeing"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "20d199e349d24657",
-      "source": "Variety",
-      "headline": "Xbox Live Reports ‘Major Outage’ Preventing Users From Signing In",
-      "summary": "Microsoft’s Xbox Live gaming network was experiencing a major outage Tuesday, with the technical issues blocking users from signing into their profiles and preventing them accessing certain games and apps. “We’re aware some players may be having trouble with signing in to XBOX Live. Our team is investigating and working to get things back to",
-      "url": "https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521/",
-      "canonical_url": "https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521",
-      "image": "https://variety.com/wp-content/uploads/2026/04/Xbox.png",
-      "published": "Tue, 22 Dec 2026 13:30:23 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
     {
       "id": "51c6ab65aca755b0",
       "source": "The Verge",
@@ -62,6 +24,25 @@
       "appearances": 1
     },
     {
+      "id": "98dfa45cb92e48a1",
+      "source": "Variety",
+      "headline": "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History",
+      "summary": "It’s no secret that Disney made one of its biggest marketing pushes of all time for the release of “Avengers: Doomsday” last week. But one division that got some extra special attention as part of the campaign was Marvel Games, which had its “largest theatrical gaming initiative” ever for the debut of Robert Downey Jr.’s",
+      "url": "https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866/",
+      "canonical_url": "https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Strike-Force_Doctor-Doom.jpg",
+      "published": "Tue, 22 Dec 2026 16:06:21 +0000",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
       "id": "46ddffd9ac5b7e7a",
       "source": "Mental Health",
       "headline": "With one visible puberty change, girls' ADHD traits predict later rule-breaking more than twice as strongly, researchers find - PsyPost",
@@ -69,7 +50,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3VjeWU0ckNBWGJ2bDI2QVhPeFMzZVFMTTRGbGc4RGY2TG1HS1F4bEwwNGhFckFDWnZuNWlQc001b0xMcmEzY2VrUGNrMjd3WmsySHQ1NHVHbW9MVFVjSnJwMFNrZWFnR0huanh1a2h0Qlp1Ukk3NjZlVXRaQjNtTVJwd0dmTElWWHpiamdrV2Nmc3o1Y0JIX3NYVl9pNUlndERNTURJRklJUTNfYmxUVmxsWEdIcXRkS1pnbi1qekJsMUprQ0lRcTQtN1JpQnI4QW1tRVp2TVBoaGlEMjJscg?oc=5",
       "canonical_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3VjeWU0ckNBWGJ2bDI2QVhPeFMzZVFMTTRGbGc4RGY2TG1HS1F4bEwwNGhFckFDWnZuNWlQc001b0xMcmEzY2VrUGNrMjd3WmsySHQ1NHVHbW9MVFVjSnJwMFNrZWFnR0huanh1a2h0Qlp1Ukk3NjZlVXRaQjNtTVJwd0dmTElWWHpiamdrV2Nmc3o1Y0JIX3NYVl9pNUlndERNTURJRklJUTNfYmxUVmxsWEdIcXRkS1pnbi1qekJsMUprQ0lRcTQtN1JpQnI4QW1tRVp2TVBoaGlEMjJscg",
       "image": "",
-      "published": "Tue, 22 Dec 2026 11:17:51 GMT",
+      "published": "Tue, 22 Dec 2026 11:23:48 GMT",
       "sections": [
         "wellbeing"
       ],
@@ -81,27 +62,8 @@
       "appearances": 1
     },
     {
-      "id": "530b8aea0984c4be",
-      "source": "Madison365",
-      "headline": "Wisconsin’s 46 Most Influential Black Leaders for 2026, Part 2 - Madison365",
-      "summary": "Wisconsin’s 46 Most Influential Black Leaders for 2026, Part 2 Madison365",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWi1fRnEtcTNUTjA1RGNmOFhycFo4VlJYaHhibHo1LXJncGN0aHJ5M2RFSTVtdHhVWUp4d0xld1Q3cExMTmxFaFNaNEp5MXg1TzAzaWV4TDBiYTh0MUNoeXZoQ3lVVlp1UHg4TEluSmRtREVTenVwZ0hLZGZCZFFacGhHa2dYaHo1SmVmOA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWi1fRnEtcTNUTjA1RGNmOFhycFo4VlJYaHhibHo1LXJncGN0aHJ5M2RFSTVtdHhVWUp4d0xld1Q3cExMTmxFaFNaNEp5MXg1TzAzaWV4TDBiYTh0MUNoeXZoQ3lVVlp1UHg4TEluSmRtREVTenVwZ0hLZGZCZFFacGhHa2dYaHo1SmVmOA",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
       "id": "7f521ebfe620dbaa",
-      "source": "Madison Local",
+      "source": "Wisconsin News",
       "headline": "Wisconsin students whose families earn $100,000 or less can now attend UW–Madison tuition-free - UW–Madison News",
       "summary": "Wisconsin students whose families earn $100,000 or less can now attend UW–Madison tuition-free UW–Madison News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlJQMmZpWmcyMUpXd2RPaVI4QnpUd2dMTC1aZWstaC1Gak5uWnNRMzh5eUVLUjBrVUtIaFRBUE4tUVplSlZhSkFTeXJ5d2tWZ1lGWndGRl84QzJKdEhGNkEyWTFIbG43eE1jWkt5RjlRN1ZsLXUwUllMU080ZF9zNC1pQ2VxY2JzWkQ1bHNndW9FWF9ZZWtCTWt4OHBySE9PeVdCUjF1NzRJaEJ4NFdyUFVoOWVxZw?oc=5",
@@ -129,25 +91,6 @@
       "published": "Mon, 21 Dec 2026 18:03:26 GMT",
       "sections": [
         "must-know"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "fae3266d4924acfa",
-      "source": "Animals",
-      "headline": "Why Is Madagascar’s Wildlife Deal With Anant Ambani’s Vantara Raising Questions? - Ground Report",
-      "summary": "Why Is Madagascar’s Wildlife Deal With Anant Ambani’s Vantara Raising Questions? Ground Report",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tbHVOaXM0X2J6SmVqMlBBMjVQblhENjRhcHotYUxod2RFNm9HOVdpNkhvY1k3SnVDZUFkQjIxT0I2NEM0UGdSenFaX2tHdG9zODc4MVJIQ0xqZWhMdThJX0l0MHNvZWE1S2kybjI2dVVTc0FXT2hn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tbHVOaXM0X2J6SmVqMlBBMjVQblhENjRhcHotYUxod2RFNm9HOVdpNkhvY1k3SnVDZUFkQjIxT0I2NEM0UGdSenFaX2tHdG9zODc4MVJIQ0xqZWhMdThJX0l0MHNvZWE1S2kybjI2dVVTc0FXT2hn",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 06:44:00 GMT",
-      "sections": [
-        "animals"
       ],
       "report_dates": [
         "2026-12-22"
@@ -193,6 +136,26 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "appearances": 1
+    },
+    {
+      "id": "80982e54243d32be",
+      "source": "Taylor Fashion",
+      "headline": "What Taylor Swift and Her Celebrity Friends Wore to Her 37th Birthday Dinner - Red Carpet Fashion Awards",
+      "summary": "What Taylor Swift and Her Celebrity Friends Wore to Her 37th Birthday Dinner Red Carpet Fashion Awards",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmdNYWdZMlc0YTM4YUNETGotdFZTamJYR2ZhV1J6QmdPaXVpV2dSS2JMWXlVWkg5ZmdpZF9Jd21MaEtKYXdiY2VnWVV5NWJmNHc1TFdnZDZid0xmaTRia3NPRFZwMkd1SDlBTXM0VVVtS2NGS09iRllrTGxNRVl4WWdlV05uM1pJdVN1Wk1SM3dSN0gzTUR6dW9WYXRrMHNYOHRiSWktWExOYzdVNVRmaXpKUzl0OW45bUpWNnEyaXdjUFppcGhR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmdNYWdZMlc0YTM4YUNETGotdFZTamJYR2ZhV1J6QmdPaXVpV2dSS2JMWXlVWkg5ZmdpZF9Jd21MaEtKYXdiY2VnWVV5NWJmNHc1TFdnZDZid0xmaTRia3NPRFZwMkd1SDlBTXM0VVVtS2NGS09iRllrTGxNRVl4WWdlV05uM1pJdVN1Wk1SM3dSN0gzTUR6dW9WYXRrMHNYOHRiSWktWExOYzdVNVRmaXpKUzl0OW45bUpWNnEyaXdjUFppcGhR",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 20:36:37 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-22",
+        "2026-12-19"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "appearances": 2
     },
     {
       "id": "0df6128c5a411dfe",
@@ -261,6 +224,63 @@
       "image": "",
       "published": "Tue, 22 Dec 2026 14:00:00 GMT",
       "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "09833d6dd1c5f98f",
+      "source": "Madison Local",
+      "headline": "UW-Madison expands free tuition program for Wisconsin families - WAOW",
+      "summary": "UW-Madison expands free tuition program for Wisconsin families WAOW",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaHlEMV9oek9YWW1Mb1hCX1pCNmVLSWIxaXZLaV9vbm1meDJJQmVBNDBQckVDVUlkdkxfVHpkT3Qta1ZEcWRhMHJOLXY1Z2RfYWhTVjFfMVp4aVNSUU9ienZtWHowb1B5dFUwQjlyNVBCdWZBQnNtdXlNNlQtejNpR0dpZl91dzVydkdxQkVEaDJXR2M4eElZMDR6SnVPZVNRdnVmRzMxNUd3b29sejRheDRCclJIcXFxbklIbTRGdGl3WlM5Y1l1LUE5UkphYTdhaVpxTw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaHlEMV9oek9YWW1Mb1hCX1pCNmVLSWIxaXZLaV9vbm1meDJJQmVBNDBQckVDVUlkdkxfVHpkT3Qta1ZEcWRhMHJOLXY1Z2RfYWhTVjFfMVp4aVNSUU9ienZtWHowb1B5dFUwQjlyNVBCdWZBQnNtdXlNNlQtejNpR0dpZl91dzVydkdxQkVEaDJXR2M4eElZMDR6SnVPZVNRdnVmRzMxNUd3b29sejRheDRCclJIcXFxbklIbTRGdGl3WlM5Y1l1LUE5UkphYTdhaVpxTw",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 16:22:06 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "bd21ab1859bacbde",
+      "source": "Madison Local",
+      "headline": "UW-Madison expands Bucky's Tuition Promise to Wisconsin families earning up to $100,000 - Channel 3000",
+      "summary": "UW-Madison expands Bucky's Tuition Promise to Wisconsin families earning up to $100,000 Channel 3000",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNY1M4M3JQdWpCaVZNNVB4SGl5RmRQOUtmRnFPMFZmVnJGQVZIZDFOOTZWUmVabEhuNlB2QmVjZUJTbTh4Z1MyTnItTkk4bmVRZzY0T3JDM2IzMDMtaFZwUWxmZDVndGxkUnhCN0txX3M2MXgwTlVpQ0tIQ000YS1KUUNrWWtvZEV0RUtDYS1Dd2xoa1NnT195RHFDWTRaVTVXOGx1ZjkybTZIWWF5Sk9od3JfeHpFUlY1V09PMG1WR1VKSEY1S0ZhSUVlY2xqbi1vMEdVYzI4dUpiUFBrZWRiTVFuTDQzZTc0c0N1NzM5WXZYLW55bVV5QjhhUnU?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNY1M4M3JQdWpCaVZNNVB4SGl5RmRQOUtmRnFPMFZmVnJGQVZIZDFOOTZWUmVabEhuNlB2QmVjZUJTbTh4Z1MyTnItTkk4bmVRZzY0T3JDM2IzMDMtaFZwUWxmZDVndGxkUnhCN0txX3M2MXgwTlVpQ0tIQ000YS1KUUNrWWtvZEV0RUtDYS1Dd2xoa1NnT195RHFDWTRaVTVXOGx1ZjkybTZIWWF5Sk9od3JfeHpFUlY1V09PMG1WR1VKSEY1S0ZhSUVlY2xqbi1vMEdVYzI4dUpiUFBrZWRiTVFuTDQzZTc0c0N1NzM5WXZYLW55bVV5QjhhUnU",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 06:00:00 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "ba1c635d5e96dd80",
+      "source": "Madison Local",
+      "headline": "UW-Madison calls passage of Protect College Sports Act 'significant step forward' - Channel 3000",
+      "summary": "UW-Madison calls passage of Protect College Sports Act 'significant step forward' Channel 3000",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXk2RTczRkJSNDNsWURmQjRrY1Q1dURRY1RrV29HbElIMGhkZ0k2Tno2NDBwZG1iZ19MNWd0RU93MWxzcUJLQ1dyQnI1ZC1DTkVtX3JpZEZCcHlmOTRjbU8xMi05ZVQyRlpvYnBjZWRLYWJWekw2am02by1ZaDIwQm8tOGVjbjY4TGpISDh4alF0RElabl9od29feElfVk05VzAtYi1rT0RzRHF3cHlRaU5SYXRfNDU5NmZvQWJwdHRBN21kcFp6MEktV1RmN3VuNk50ejV5b0psOHZGNXRzRjZZTDliUUFaVjlRcV92SjJTN2JO?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXk2RTczRkJSNDNsWURmQjRrY1Q1dURRY1RrV29HbElIMGhkZ0k2Tno2NDBwZG1iZ19MNWd0RU93MWxzcUJLQ1dyQnI1ZC1DTkVtX3JpZEZCcHlmOTRjbU8xMi05ZVQyRlpvYnBjZWRLYWJWekw2am02by1ZaDIwQm8tOGVjbjY4TGpISDh4alF0RElabl9od29feElfVk05VzAtYi1rT0RzRHF3cHlRaU5SYXRfNDU5NmZvQWJwdHRBN21kcFp6MEktV1RmN3VuNk50ejV5b0psOHZGNXRzRjZZTDliUUFaVjlRcV92SjJTN2JO",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 15:06:00 GMT",
+      "sections": [
         "local"
       ],
       "report_dates": [
@@ -290,16 +310,35 @@
       "appearances": 1
     },
     {
-      "id": "8b9a8f9a46d8d3cc",
-      "source": "BBC US & Canada",
-      "headline": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-      "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg",
-      "published": "Tue, 22 Dec 2026 14:06:08 GMT",
+      "id": "452873feaf349b77",
+      "source": "Reuters",
+      "headline": "US Finalizes Policy Easing Curbs on Compounding of Unapproved Peptides - U.S. News & World Report",
+      "summary": "US Finalizes Policy Easing Curbs on Compounding of Unapproved Peptides U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFJDd1Z2U0d3ak01dF9kT1B0cnFXV3JydjVCTlBPdlVsekxsWk40ZTVMQW0za1U4MlVDNjc5a1hVdU1tT3pRWTVSTTVDT1h4RlJ1RGkxcUE4cHhDOVlyVXBqSF9RZ1NPTjVfV0F4NXNnR2VLLUNsVGFXMmlsQU1SbUc2dDRoZlN6Y0hYOW93eGNUR1dxQTNXN3RQQks3T2xfTXNpa1lDWUEyQjZWcERrbE1pQi1RcWVSYWY3OHlfNVZRY1NwQlE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFJDd1Z2U0d3ak01dF9kT1B0cnFXV3JydjVCTlBPdlVsekxsWk40ZTVMQW0za1U4MlVDNjc5a1hVdU1tT3pRWTVSTTVDT1h4RlJ1RGkxcUE4cHhDOVlyVXBqSF9RZ1NPTjVfV0F4NXNnR2VLLUNsVGFXMmlsQU1SbUc2dDRoZlN6Y0hYOW93eGNUR1dxQTNXN3RQQks3T2xfTXNpa1lDWUEyQjZWcERrbE1pQi1RcWVSYWY3OHlfNVZRY1NwQlE",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 14:48:00 GMT",
       "sections": [
-        "must-know"
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "7f33bc9012c6b2b6",
+      "source": "Ars Technica",
+      "headline": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "canonical_url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
+      "published": "Tue, 22 Dec 2026 15:22:25 +0000",
+      "sections": [
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-22"
@@ -347,23 +386,24 @@
       "appearances": 1
     },
     {
-      "id": "197a6ea6bd2314e8",
-      "source": "Mental Health",
-      "headline": "The truth about the claim that IVF babies are more prone to autism: Don't just look at how the baby was conceived. - Vietnam.vn",
-      "summary": "The truth about the claim that IVF babies are more prone to autism: Don't just look at how the baby was conceived. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGJzNWNQMzBFQjRoR3BYd3h2VEtTM3VSZ05SLTkwc1ZwNk10elJibm9wVWNaZWJ4UXVrNkJxY2FhTS1aM0RHMk5hYU5GV3BFZ0Fqdk16UEZBQ2RZUE9BcE05WktFQzFJa19rZExHY2NhOWVpdk1SRjlnOW1JaWFWWWhnbUk0NWNvcXNzZGtlQ3FacV9KZ050ZTBQYTh0VUZwQnF1U1loa2w?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGJzNWNQMzBFQjRoR3BYd3h2VEtTM3VSZ05SLTkwc1ZwNk10elJibm9wVWNaZWJ4UXVrNkJxY2FhTS1aM0RHMk5hYU5GV3BFZ0Fqdk16UEZBQ2RZUE9BcE05WktFQzFJa19rZExHY2NhOWVpdk1SRjlnOW1JaWFWWWhnbUk0NWNvcXNzZGtlQ3FacV9KZ050ZTBQYTh0VUZwQnF1U1loa2w",
+      "id": "99f1b8b65ec55daa",
+      "source": "Adweek",
+      "headline": "The State of Social and the Creator Economy - ADWEEK",
+      "summary": "The State of Social and the Creator Economy ADWEEK",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzRmdEJiR2tDTldtNnlZa2Jwc2pPWUZrNXJoejNFa2FuTlAzenZZR09yamdzR0xJYjh2VGxVOWlBbXBuQ3JkakVIa1VMbTNiZWdhV1dLaXlkNzR4RDRCczRHdVljTWY3dWFZSWRXVkd3VUwwYS1icUFTWi1jdS1temRB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzRmdEJiR2tDTldtNnlZa2Jwc2pPWUZrNXJoejNFa2FuTlAzenZZR09yamdzR0xJYjh2VGxVOWlBbXBuQ3JkakVIa1VMbTNiZWdhV1dLaXlkNzR4RDRCczRHdVljTWY3dWFZSWRXVkd3VUwwYS1icUFTWi1jdS1temRB",
       "image": "",
-      "published": "Tue, 22 Dec 2026 05:13:36 GMT",
+      "published": "Fri, 18 Dec 2026 14:22:35 GMT",
       "sections": [
-        "wellbeing"
+        "work-marketing"
       ],
       "report_dates": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-18"
       ],
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "appearances": 1
+      "appearances": 2
     },
     {
       "id": "72ec7f759bc075cd",
@@ -385,28 +425,6 @@
       "appearances": 1
     },
     {
-      "id": "fa5ef98a07de0142",
-      "source": "Search Engine Land",
-      "headline": "The latest jobs in search marketing - Search Engine Land",
-      "summary": "The latest jobs in search marketing Search Engine Land",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 16:59:00 GMT",
-      "sections": [
-        "quick-scan",
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-22",
-        "2026-09-11",
-        "2026-08-24"
-      ],
-      "first_seen": "2026-08-24",
-      "last_seen": "2026-12-22",
-      "appearances": 3
-    },
-    {
       "id": "432a0e3c5fd62e67",
       "source": "Variety",
       "headline": "The Best International Films of 2026",
@@ -415,25 +433,6 @@
       "canonical_url": "https://variety.com/lists/best-international-films-2026",
       "image": "https://variety.com/wp-content/uploads/2026/12/Best-Intl-Film-2026.jpg",
       "published": "Tue, 22 Dec 2026 14:30:00 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "19c16a38d64b064d",
-      "source": "Taylor Fashion",
-      "headline": "Taylor Swift’s Chiefs game-day outfit fuels new pregnancy speculation - MARCA",
-      "summary": "Taylor Swift’s Chiefs game-day outfit fuels new pregnancy speculation MARCA",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcHRYc0szR2ZsNUU4aGVzcmxROC1XV2xITTQwYzBEM0RQQU5PRWpjX0pmeGNEaGhrZHUzcFpLMVhoQXFDX3hscXdjS09IWVJWQkdfbnh2dzB4S1hsUS1QOW4yOWhNVVAwRVBvTGt0OXQyekx6bkhXZE50TF9NM3B6dWkzQ2hsUTMyaXhlVUw0UlRoci02MjR1WHJCRVlXemFueVJjMGNQNl9mdW1maUdLZDFKOTF5bHZ2RXZtNmxfN0FzRkQ3Mi1MbmNDMjJsQdIBzgFBVV95cUxOVU1tZ3dUX3Vxc1htQ3A3eGszRmJhT1lhdnBrYkNmQXdLNENOMDc1bFNGdzFycWNFVkR3UjBudXg1cS1CWVltVG1jU1BnV29KZjhEWC13Z0dnNUtiVHFpTXE2aTc3U0JpVkRZZ3U4ZHJNOGdrQTJTd1JIVGlkQnlUNGk0VTVDSndiNWdqUTNJVlA5NVhsckltRGk5d0I4SXEyS0d1S29Ta3k4anI5RVRodEFlX1dwR1Z3NS1YU1VZVzVRZjBnV2VHMlJ5c29VQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcHRYc0szR2ZsNUU4aGVzcmxROC1XV2xITTQwYzBEM0RQQU5PRWpjX0pmeGNEaGhrZHUzcFpLMVhoQXFDX3hscXdjS09IWVJWQkdfbnh2dzB4S1hsUS1QOW4yOWhNVVAwRVBvTGt0OXQyekx6bkhXZE50TF9NM3B6dWkzQ2hsUTMyaXhlVUw0UlRoci02MjR1WHJCRVlXemFueVJjMGNQNl9mdW1maUdLZDFKOTF5bHZ2RXZtNmxfN0FzRkQ3Mi1MbmNDMjJsQdIBzgFBVV95cUxOVU1tZ3dUX3Vxc1htQ3A3eGszRmJhT1lhdnBrYkNmQXdLNENOMDc1bFNGdzFycWNFVkR3UjBudXg1cS1CWVltVG1jU1BnV29KZjhEWC13Z0dnNUtiVHFpTXE2aTc3U0JpVkRZZ3U4ZHJNOGdrQTJTd1JIVGlkQnlUNGk0VTVDSndiNWdqUTNJVlA5NVhsckltRGk5d0I4SXEyS0d1S29Ta3k4anI5RVRodEFlX1dwR1Z3NS1YU1VZVzVRZjBnV2VHMlJ5c29VQQ",
-      "image": "",
-      "published": "Mon, 21 Dec 2026 19:09:00 GMT",
       "sections": [
         "entertainment"
       ],
@@ -483,16 +482,35 @@
       "appearances": 1
     },
     {
-      "id": "a736284964001a56",
-      "source": "Madison Local",
-      "headline": "She complained about sexual harassment, then was fired at UW-Madison - The Capital Times",
-      "summary": "She complained about sexual harassment, then was fired at UW-Madison The Capital Times",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTkRhUllrVzNkZmRtTUhOTHA5am1abXBISXQ4ZVhXTGJlaWVyZTJ4cHVkLTVWb3ZlYWh1azduOHZMQlpXekNJUE9TWS1NN25MV2FabnBvQzc0MWlMa20yMjhkQ3ZFSUZFenc5YWJQT2pINC1qWGNLN1M2ODB5VjMwR2ZlYW1yZURSQmVqc1ZQYW10Y2dkdDVnbVM0NlpDWHljTWZmanRPenNrdF9CUVM1ai1DNG5MZm9KeUFGUUF6WTlPVVA1bFhEQnIyRTlqVHEyYzRBZzVtLUNEVzlLLTdJckszdU5SWW55?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTkRhUllrVzNkZmRtTUhOTHA5am1abXBISXQ4ZVhXTGJlaWVyZTJ4cHVkLTVWb3ZlYWh1azduOHZMQlpXekNJUE9TWS1NN25MV2FabnBvQzc0MWlMa20yMjhkQ3ZFSUZFenc5YWJQT2pINC1qWGNLN1M2ODB5VjMwR2ZlYW1yZURSQmVqc1ZQYW10Y2dkdDVnbVM0NlpDWHljTWZmanRPenNrdF9CUVM1ai1DNG5MZm9KeUFGUUF6WTlPVVA1bFhEQnIyRTlqVHEyYzRBZzVtLUNEVzlLLTdJckszdU5SWW55",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "id": "f12cc8b76ba9656b",
+      "source": "BBC World",
+      "headline": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+      "published": "Tue, 22 Dec 2026 16:48:48 GMT",
       "sections": [
-        "local"
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "36b054963fecfe3b",
+      "source": "National Geographic Wildlife",
+      "headline": "Sihek Birds, Extinct in the Wild, Find a New Home in the Pacific - National Geographic",
+      "summary": "Sihek Birds, Extinct in the Wild, Find a New Home in the Pacific National Geographic",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWllbDlTZ0JzNHFaWFIwVTgwaG0xMmU3UGl0VmZjQVBBTGt4UGUzMzFuQ2pIcDZCYUdiVHprMmhFTzRDVDdwZlFLOENPdUtNLXhPdWZlWk5xU3dYNFNvM3FISEU4RUpOWkRDSDh4aFdZd0tLSlc2QzBfbk5rQVFHMWozc2lkLTlKNF91WmswdnVybVhSTW4wY2NB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWllbDlTZ0JzNHFaWFIwVTgwaG0xMmU3UGl0VmZjQVBBTGt4UGUzMzFuQ2pIcDZCYUdiVHprMmhFTzRDVDdwZlFLOENPdUtNLXhPdWZlWk5xU3dYNFNvM3FISEU4RUpOWkRDSDh4aFdZd0tLSlc2QzBfbk5rQVFHMWozc2lkLTlKNF91WmswdnVybVhSTW4wY2NB",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 12:12:13 GMT",
+      "sections": [
+        "animals"
       ],
       "report_dates": [
         "2026-12-22"
@@ -521,6 +539,25 @@
       "appearances": 1
     },
     {
+      "id": "b2c6af96c7878b0c",
+      "source": "BBC World",
+      "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "Tue, 22 Dec 2026 15:18:27 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
       "id": "2180c0b011834d60",
       "source": "Smithsonian",
       "headline": "Rudolph the Red-Nosed Reindeer Isn't That Far-Fetched. White-Tailed Deer Seem to Glow at Twilight—but Humans Typically Can't See It",
@@ -531,6 +568,25 @@
       "published": "Tue, 22 Dec 2026 15:00:00 +0000",
       "sections": [
         "animals"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "48e471ee7421160f",
+      "source": "NPR",
+      "headline": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+      "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+      "canonical_url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 10:48:40 -0500",
+      "sections": [
+        "must-know"
       ],
       "report_dates": [
         "2026-12-22"
@@ -578,14 +634,14 @@
       "appearances": 1
     },
     {
-      "id": "73718ec6f837737c",
-      "source": "The Verge",
-      "headline": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "canonical_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "id": "403c3006df1608fb",
+      "source": "NPR",
+      "headline": "OpenAI agents wrote poetry and organized a 'wedding'",
+      "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+      "canonical_url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
       "image": "",
-      "published": "2026-12-21T18:05:26-05:00",
+      "published": "Tue, 22 Dec 2026 11:12:09 -0500",
       "sections": [
         "ai-tech"
       ],
@@ -606,7 +662,7 @@
       "image": "",
       "published": "Tue, 22 Dec 2026 12:00:45 +0000",
       "sections": [
-        "wonderful"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-22"
@@ -654,44 +710,6 @@
       "appearances": 1
     },
     {
-      "id": "07e73f92cdfee210",
-      "source": "Madison Local",
-      "headline": "Nearly 200 condos and new city park planned for Downtown Madison parking lot - Wisconsin State Journal",
-      "summary": "Nearly 200 condos and new city park planned for Downtown Madison parking lot Wisconsin State Journal",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZk50dmVzMDdjOWg2QVhxTWhEZ3M2TC1Ua0kwN29FV3B1WWl0c3htVC1oUTdXcmF5QmlwS05qcTNSWVZxWDNmd3ZBZEdQWmtKTy1VU0d6SXdtYzA4a0lpaVplTVhQSDRZT2FvWFM0SDBibVFhV1cyaktVVFpRT0otV0pxdU1OcGFWMTc1OE9HRmYzbGdIYkNOSGItWUE0d1NMVF9B?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZk50dmVzMDdjOWg2QVhxTWhEZ3M2TC1Ua0kwN29FV3B1WWl0c3htVC1oUTdXcmF5QmlwS05qcTNSWVZxWDNmd3ZBZEdQWmtKTy1VU0d6SXdtYzA4a0lpaVplTVhQSDRZT2FvWFM0SDBibVFhV1cyaktVVFpRT0otV0pxdU1OcGFWMTc1OE9HRmYzbGdIYkNOSGItWUE0d1NMVF9B",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 13:10:00 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "748150b8878829d6",
-      "source": "Audubon",
-      "headline": "Miniature Forests, Major Makeovers, and Making an Impact for Birds - National Audubon Society",
-      "summary": "Miniature Forests, Major Makeovers, and Making an Impact for Birds National Audubon Society",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa0FRa2UzSTRET2VuQ1dTSEplRE5xZkZNbnRRcnkxRzNLUjk3a0xzUHZFbXF2M1FhN0FwM1pURGZablRYTW5lVXlvOEhiaXVRRTZvRlk5Q09vUGtSaUpDdFQwYWJLNTRDZWUydUdJY0NCUXV2RHFTY3EwS0pLb1NqQW1NT2QzOW40aWRFdE9aRy02aTJDdUhybTRoMFhmZnM?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa0FRa2UzSTRET2VuQ1dTSEplRE5xZkZNbnRRcnkxRzNLUjk3a0xzUHZFbXF2M1FhN0FwM1pURGZablRYTW5lVXlvOEhiaXVRRTZvRlk5Q09vUGtSaUpDdFQwYWJLNTRDZWUydUdJY0NCUXV2RHFTY3EwS0pLb1NqQW1NT2QzOW40aWRFdE9aRy02aTJDdUhybTRoMFhmZnM",
-      "image": "",
-      "published": "Mon, 21 Dec 2026 21:05:30 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
       "id": "ddad380d7a084893",
       "source": "Smithsonian",
       "headline": "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
@@ -702,63 +720,6 @@
       "published": "Mon, 21 Dec 2026 20:11:54 +0000",
       "sections": [
         "wellbeing"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "adaafb896a08d228",
-      "source": "Variety",
-      "headline": "Majority of Gen Z Remains Anti-AI When It Comes to Content, Survey Finds",
-      "summary": "As entertainment companies barrel toward producing AI content, a new report shows Gen Z plans to place its attention elsewhere. A new year-end survey from Bain & Company, “You Can Trust Us: Established Media’s Edge in the AI Age,” found U.S. respondents between the ages of 18 and 24 who refused to engage with AI-generated",
-      "url": "https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-bain-survey-finds-1236982471/",
-      "canonical_url": "https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-bain-survey-finds-1236982471",
-      "image": "https://variety.com/wp-content/uploads/2025/10/AI-Scripts.jpg",
-      "published": "Tue, 22 Dec 2026 12:59:47 +0000",
-      "sections": [
-        "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "2211e9137ef7f01b",
-      "source": "BBC World",
-      "headline": "Major Xbox outage stops some gamers from logging in and playing games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "published": "Tue, 22 Dec 2026 15:01:38 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "7a99269a84a3a949",
-      "source": "Dane County",
-      "headline": "Longest Night 2026: Madison mourners remember 24 people who died while homeless this year - Wisconsin State Journal",
-      "summary": "Longest Night 2026: Madison mourners remember 24 people who died while homeless this year Wisconsin State Journal",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVF1SUlKOFdhWkZDcVdMTTd6Wkt0WDhTRjdBUjZpemNQNVo4UGVMTTR0bzhkS2JhTElhWW03Zkc5Z0daaVA0YWFoWlFxTWxva21UUjZWYWNYNVJkYnE3cU16aHVsZ0t0NnltLTRyNFk3WUl2N0VKN3ZXbC1EdFlDVVpTMm5MYWFyUGw1RTlqV2I?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVF1SUlKOFdhWkZDcVdMTTd6Wkt0WDhTRjdBUjZpemNQNVo4UGVMTTR0bzhkS2JhTElhWW03Zkc5Z0daaVA0YWFoWlFxTWxva21UUjZWYWNYNVJkYnE3cU16aHVsZ0t0NnltLTRyNFk3WUl2N0VKN3ZXbC1EdFlDVVpTMm5MYWFyUGw1RTlqV2I",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 13:05:00 GMT",
-      "sections": [
-        "local"
       ],
       "report_dates": [
         "2026-12-22"
@@ -787,6 +748,25 @@
       "appearances": 1
     },
     {
+      "id": "7f39b0bda8ce11b3",
+      "source": "Variety",
+      "headline": "Katherine LaNasa and Fran Drescher to Be Honored at Inaugural SHE Media Illuminate Awards (EXCLUSIVE)",
+      "summary": "“The Pitt” star Katherine LaNasa and television icon and former SAG-AFTRA president Fran Drescher will be honored at the inaugural SHE Media Illuminate Awards. Taking place Jan. 7 at the Beverly Wilshire hotel in Beverly Hills during Hollywood’s Golden Week, just ahead of the Golden Globes, the inaugural SHE Media Illuminate Awards will celebrate influential",
+      "url": "https://variety.com/2026/awards/columns/katherine-lanasa-fran-drescher-honored-she-media-illuminate-awards-1236982218/",
+      "canonical_url": "https://variety.com/2026/awards/columns/katherine-lanasa-fran-drescher-honored-she-media-illuminate-awards-1236982218",
+      "image": "https://variety.com/wp-content/uploads/2026/12/The-Actors-Night-Hosted-By-The-Actor-Awards-ELLE-and-Nike-The-2026-US-Open-Womens-Tennis-Final-Blue-Carpet-1000.jpg",
+      "published": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
       "id": "23cc1021b8d4e4e7",
       "source": "BBC World",
       "headline": "India bans foreigners from joining anti-government protests",
@@ -806,16 +786,73 @@
       "appearances": 1
     },
     {
-      "id": "7d33d15b4868cba8",
-      "source": "B2B Marketing Ops",
-      "headline": "George Couris - CEO, Pepper Group - yespress.io",
-      "summary": "George Couris - CEO, Pepper Group yespress.io",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02dFNpTnp4Q0FOdmpsNzktU1FUd1ZObmVDUWpqb1pOQVJYX0Z0NndrcjVTT0ZLNkFUUzZLSVp3bENGemI0YmdrRA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02dFNpTnp4Q0FOdmpsNzktU1FUd1ZObmVDUWpqb1pOQVJYX0Z0NndrcjVTT0ZLNkFUUzZLSVp3bENGemI0YmdrRA",
+      "id": "2fa40367856887b9",
+      "source": "Reuters",
+      "headline": "Gold hits more than three-week low as oil-driven inflation fears lift yields - Reuters",
+      "summary": "Gold hits more than three-week low as oil-driven inflation fears lift yields Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ",
       "image": "",
-      "published": "Mon, 21 Dec 2026 04:30:04 GMT",
+      "published": "Tue, 22 Dec 2026 14:36:47 GMT",
       "sections": [
-        "work-marketing"
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "974c8afeead037a0",
+      "source": "Good News Network",
+      "headline": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
+      "summary": "With the price of gold up 50% since 2024, this year’s tradition of anonymously dropping gold coins into Salvation Army kettles is particularly inspiring. Volunteers with the Army at a kettle outside a Hobby Lobby in Cranberry Township, Pennsylvania, noticed that someone dropped a gold Liberty coin inside. Worth $10 when it was minted, its",
+      "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+      "canonical_url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 16:30:48 +0000",
+      "sections": [
+        "wonderful"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "4e34385e0b39c339",
+      "source": "Animals",
+      "headline": "Goa Honours Endangered Humpback Dolphin as State Marine Animal and Plans a Task Force to Protect Ocean Life - Nature World News",
+      "summary": "Goa Honours Endangered Humpback Dolphin as State Marine Animal and Plans a Task Force to Protect Ocean Life Nature World News",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ2J1SUtSRERoc05sbWxXNlc4elVoenRrMzZIc3R2NmMxZkFUek1PblJLMVpWTm1LWGtRUDFnazQ0TG5UVDA1bEpUamlzaGFSVDhhbGFwWmthUDlsM2VsRV9KaVRNSkRISkNUY1lPQmJJVXFrcGYzZFFjSUotVDgyb3dvS3IwREh6ZWJKekNpMWx5NnJMbFdFS2JleTlMZGVWRGtQNEs3el9DVzZFOGhiMWNTWXNnNEttTkpXSGJZVmltSnVqb1NZNUhqanNBMWtwOVEwVGJtcWE3U3l1Q05YS3lmSnVVdHEtVjE4?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ2J1SUtSRERoc05sbWxXNlc4elVoenRrMzZIc3R2NmMxZkFUek1PblJLMVpWTm1LWGtRUDFnazQ0TG5UVDA1bEpUamlzaGFSVDhhbGFwWmthUDlsM2VsRV9KaVRNSkRISkNUY1lPQmJJVXFrcGYzZFFjSUotVDgyb3dvS3IwREh6ZWJKekNpMWx5NnJMbFdFS2JleTlMZGVWRGtQNEs3el9DVzZFOGhiMWNTWXNnNEttTkpXSGJZVmltSnVqb1NZNUhqanNBMWtwOVEwVGJtcWE3U3l1Q05YS3lmSnVVdHEtVjE4",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 13:30:33 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "b76f390f61b92659",
+      "source": "Animals",
+      "headline": "From a 400-pound pig to a tiny feathertail glider: The Staten Island Zoo’s new veterinarian has seen it all - SILive.com",
+      "summary": "From a 400-pound pig to a tiny feathertail glider: The Staten Island Zoo’s new veterinarian has seen it all SILive.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS21PLUVPNFVxSUdySml6Y1pLeWdXLTVweGtDSS1PM054Njd0Mi1LRG4zc0taQWhpMUswUmtDVnptblhMTDR4RVR6T0M2N2RVT1N1T0dHNkFXbHVhWHBwQmxHRDg5UUR6UWljN3lZMHRqdlpob240YlhteTNpcHpnVnNFdHd0S0RZT1I3NDVIZmxleFAwWmJ4YzY0SWYtQmE1ZE1fM0FXOGF4Sjh5cVFESWQzQUdDb2RhLURZcFNjUFZEYllvbnFpcXRyY0hnY3BueXlZUVhTcG5rMW95TXhXVXBodktkRTV4NVRj?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS21PLUVPNFVxSUdySml6Y1pLeWdXLTVweGtDSS1PM054Njd0Mi1LRG4zc0taQWhpMUswUmtDVnptblhMTDR4RVR6T0M2N2RVT1N1T0dHNkFXbHVhWHBwQmxHRDg5UUR6UWljN3lZMHRqdlpob240YlhteTNpcHpnVnNFdHd0S0RZT1I3NDVIZmxleFAwWmJ4YzY0SWYtQmE1ZE1fM0FXOGF4Sjh5cVFESWQzQUdDb2RhLURZcFNjUFZEYllvbnFpcXRyY0hnY3BueXlZUVhTcG5rMW95TXhXVXBodktkRTV4NVRj",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 16:00:00 GMT",
+      "sections": [
+        "animals"
       ],
       "report_dates": [
         "2026-12-22"
@@ -872,7 +909,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
-      "published": "Tue, 22 Dec 2026 12:42:34 GMT",
+      "published": "Tue, 22 Dec 2026 16:34:13 GMT",
       "sections": [
         "must-know"
       ],
@@ -922,25 +959,6 @@
       "appearances": 1
     },
     {
-      "id": "b0ea751079b32d96",
-      "source": "The Verge",
-      "headline": "Congress approves warrantless surveillance — but swears change is coming",
-      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to",
-      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "canonical_url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "image": "",
-      "published": "2026-12-21T17:37:01-05:00",
-      "sections": [
-        "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
       "id": "5f54a4968c9b16de",
       "source": "NPR",
       "headline": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
@@ -960,27 +978,6 @@
       "appearances": 1
     },
     {
-      "id": "205f663dda73fa13",
-      "source": "BBC Technology",
-      "headline": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "published": "Mon, 21 Dec 2026 15:54:41 GMT",
-      "sections": [
-        "ai-tech",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-22",
-        "2026-12-21"
-      ],
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "appearances": 2
-    },
-    {
       "id": "94ac4f93b6039c9c",
       "source": "BBC World",
       "headline": "China and EU criticise US move to restrict AI chip exports",
@@ -991,6 +988,63 @@
       "published": "Tue, 22 Dec 2026 14:38:28 GMT",
       "sections": [
         "big-story"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "f027fc3c171ba32f",
+      "source": "Search Engine Land",
+      "headline": "ChatGPT Ads advertiser growth surges 300x, but U.S. adoption stalls - Search Engine Land",
+      "summary": "ChatGPT Ads advertiser growth surges 300x, but U.S. adoption stalls Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjd5anllVlNQYmpWRVVwX0tPeEVNWVJ2bzN3b0UxbUNzcW55YmpId0JUTlI3WTJQbE9uVUw2MERTMldMZk1yRDNaS3kwYmZOTFdNZzdnUi1QQnViTXNVd2hWeXJ6Nk81VDR1TzZ1OFN6UWpVTkZ4eU9TSGY5RUE4U1ZocFdrLU1sTWtSdTVLS1hscTl2cVFHeHE0Ym5nMmpLc2U0?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjd5anllVlNQYmpWRVVwX0tPeEVNWVJ2bzN3b0UxbUNzcW55YmpId0JUTlI3WTJQbE9uVUw2MERTMldMZk1yRDNaS3kwYmZOTFdNZzdnUi1QQnViTXNVd2hWeXJ6Nk81VDR1TzZ1OFN6UWpVTkZ4eU9TSGY5RUE4U1ZocFdrLU1sTWtSdTVLS1hscTl2cVFHeHE0Ym5nMmpLc2U0",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 16:45:57 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "0f718e0b2c31ab5c",
+      "source": "Salesforce",
+      "headline": "Chat-Based CRMs Are Here and the Conversation Is Easy - Salesforce",
+      "summary": "Chat-Based CRMs Are Here and the Conversation Is Easy Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTEYxdTZpbEt1Nk5JY29nVTBCTS1hTEhSdUlXSVozeURRdUEtd0hHazF5ZEQwOHA1NFdFczJWRFRQZnV0WTFySjdYYWlWclZndGw2cENLMzNWUkU3MjYteG1KNWhxWEpxTkc3czRST0tFVUtSdkx4dGdHX0NOTmRjcnJ2NVdSZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTEYxdTZpbEt1Nk5JY29nVTBCTS1hTEhSdUlXSVozeURRdUEtd0hHazF5ZEQwOHA1NFdFczJWRFRQZnV0WTFySjdYYWlWclZndGw2cENLMzNWUkU3MjYteG1KNWhxWEpxTkc3czRST0tFVUtSdkx4dGdHX0NOTmRjcnJ2NVdSZw",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 14:09:02 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "f3ae8c49c4e21b7d",
+      "source": "Madison Local",
+      "headline": "Changes to UW-Madison promise program makes more students eligible - Milwaukee Journal Sentinel",
+      "summary": "Changes to UW-Madison promise program makes more students eligible Milwaukee Journal Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ2RuQXVuWTlCS3NKc1Z1bURtWWNlZ05XOWotUURiMW1SakpRWFRYd2l3TzRnWk1tb3ZYUkxzQ1N4eEtVdnVpQmFUeDk2TTlPVDM5OWhJVjNBa1k3blB3OW9qZ1RJY1o1XzdkdllXNGhxUEo3ck9ROFVfSFdpR19zQllPcGpSaFAwV1M4LUJaM09QU2RlV2hpZHVNN0RwZlotV3piS0xfZHZnRmgtQnBaaEJybWVablk?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ2RuQXVuWTlCS3NKc1Z1bURtWWNlZ05XOWotUURiMW1SakpRWFRYd2l3TzRnWk1tb3ZYUkxzQ1N4eEtVdnVpQmFUeDk2TTlPVDM5OWhJVjNBa1k3blB3OW9qZ1RJY1o1XzdkdllXNGhxUEo3ck9ROFVfSFdpR19zQllPcGpSaFAwV1M4LUJaM09QU2RlV2hpZHVNN0RwZlotV3piS0xfZHZnRmgtQnBaaEJybWVablk",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 14:00:00 GMT",
+      "sections": [
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-22"
@@ -1019,6 +1073,25 @@
       "appearances": 1
     },
     {
+      "id": "9dc72912a4a1f753",
+      "source": "Variety",
+      "headline": "Box Office Studio Report Card: A24 Shines and Warner Bros. Flops Amid a Year of Major Studio Successes",
+      "summary": "To quote Anne Hathaway’s 2013 Oscar acceptance speech, “It came true!” After a half-decade of prophesying, 2026 marked the long-awaited box office rebound, with ticket sales up 20% year over year and domestic revenues set to clear $10 billion for the first time since COVID. So studios needn’t be too afraid to get their annual",
+      "url": "https://variety.com/2026/film/box-office/box-office-office-winners-losers-a24-warner-bros-flops-1236971797/",
+      "canonical_url": "https://variety.com/2026/film/box-office/box-office-office-winners-losers-a24-warner-bros-flops-1236971797",
+      "image": "https://variety.com/wp-content/uploads/2026/12/box-office-studio-report-card-2026.jpg",
+      "published": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
       "id": "1c2f055f512ebc35",
       "source": "BBC World",
       "headline": "Beirut port blast judge issues new arrest warrants for former senior officials",
@@ -1038,14 +1111,14 @@
       "appearances": 1
     },
     {
-      "id": "e2dea7220297ebe4",
-      "source": "Variety",
-      "headline": "Beau Willimon to Receive WGA East’s Richard B. Jablow Award for Devoted Service (EXCLUSIVE)",
-      "summary": "The Writers Guild of America East will present Beau Willimon with the Richard B. Jablow Award for Devoted Service to the Guild during the 79th annual WGA ceremony in February. The award was created in honor of Richard B. Jablow, who helped found the WGAE, authored its constitution and served as its first counsel. The",
-      "url": "https://variety.com/2026/tv/news/beau-willimon-honored-79th-annual-writers-guild-awards-1236981628/",
-      "canonical_url": "https://variety.com/2026/tv/news/beau-willimon-honored-79th-annual-writers-guild-awards-1236981628",
-      "image": "https://variety.com/wp-content/uploads/2024/04/GettyImages-1424146818-e1712350299755.jpg",
-      "published": "Tue, 22 Dec 2026 14:00:00 +0000",
+      "id": "538f497f92c78cbc",
+      "source": "Ars Technica",
+      "headline": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "canonical_url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
+      "published": "Mon, 21 Dec 2026 21:31:05 +0000",
       "sections": [
         "entertainment"
       ],
@@ -1057,16 +1130,35 @@
       "appearances": 1
     },
     {
-      "id": "538f497f92c78cbc",
-      "source": "Ars Technica",
-      "headline": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-      "canonical_url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
-      "published": "Mon, 21 Dec 2026 21:31:05 +0000",
+      "id": "fefed4e8ba1fe9d2",
+      "source": "Reuters",
+      "headline": "Argentine Court Convicts Members of Maradona's Medical Team in Homicide Trial - U.S. News & World Report",
+      "summary": "Argentine Court Convicts Members of Maradona's Medical Team in Homicide Trial U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVY1VDRGV3ZfM241TFNIcFVuWEdyQmFDSENKVjREYnE4bVp5ZjM1Z3J0dnlkVHhvcE9YSnk5bC1OdnltUlotUG85LW93TlhaM0V1eVNYR1pfUUhOemltQTNaeWZoVHQxY0ZDd2pLdjVLblpER0EwdWJTTmVIVW9TeXg1aTdlQ3Y3bU4zRGM5Qk9XY05OckEzdjNMY1ZJXzcwUjRybW5Rdmdrd1Zhb0lPWVdPVlhpamRRTVlyWVlsdVc2cVVuUnR3NTZYYlBBZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVY1VDRGV3ZfM241TFNIcFVuWEdyQmFDSENKVjREYnE4bVp5ZjM1Z3J0dnlkVHhvcE9YSnk5bC1OdnltUlotUG85LW93TlhaM0V1eVNYR1pfUUhOemltQTNaeWZoVHQxY0ZDd2pLdjVLblpER0EwdWJTTmVIVW9TeXg1aTdlQ3Y3bU4zRGM5Qk9XY05OckEzdjNMY1ZJXzcwUjRybW5Rdmdrd1Zhb0lPWVdPVlhpamRRTVlyWVlsdVc2cVVuUnR3NTZYYlBBZw",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 15:48:23 GMT",
       "sections": [
-        "entertainment"
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "17854e6f024b5fcf",
+      "source": "AI News",
+      "headline": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+      "summary": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 12:01:00 GMT",
+      "sections": [
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-22"
@@ -1133,25 +1225,6 @@
       "appearances": 1
     },
     {
-      "id": "b2b00a4fe85579dc",
-      "source": "Animals",
-      "headline": "Advancing and defending US wildlife protections in 2026 - International Fund for Animal Welfare | IFAW",
-      "summary": "Advancing and defending US wildlife protections in 2026 International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNay1TT085OUVFZXRvTmMxaDl5cFFsbFpuVjRLMUF1OVZ2VVhOZ015WllJSVM4anpoZUxTa284cTk5SDd3dU1TdkZLNDhQM2FRbVlQUnQyRjBhemhYd3J6RTRBYnl2ZlNJbGxRRG5pdUZtLTV6R1F0RnlfaDFpTzRocjg3WQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNay1TT085OUVFZXRvTmMxaDl5cFFsbFpuVjRLMUF1OVZ2VVhOZ015WllJSVM4anpoZUxTa284cTk5SDd3dU1TdkZLNDhQM2FRbVlQUnQyRjBhemhYd3J6RTRBYnl2ZlNJbGxRRG5pdUZtLTV6R1F0RnlfaDFpTzRocjg3WQ",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 10:24:27 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
       "id": "19cbb39674008bc4",
       "source": "BBC Health",
       "headline": "A&E waiting times target missed ahead of busy festive period",
@@ -1190,68 +1263,6 @@
       "appearances": 1
     },
     {
-      "id": "c4d5a15677c6db7a",
-      "source": "Klaviyo",
-      "headline": "8 email marketing metrics & KPIs to improve engagement - Klaviyo",
-      "summary": "8 email marketing metrics & KPIs to improve engagement Klaviyo",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfbVN0RmRiQTA1LXBBVEZXUFhkcHNwcVJNcGwyeW1HSnBhanNMTndOTERYYkwzWU9GZUhTc2l3d2FTYUtmaUVVUWxKVG5GT3ZSaXpCWTQ1SWtXcWpoLU9KTnlR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfbVN0RmRiQTA1LXBBVEZXUFhkcHNwcVJNcGwyeW1HSnBhanNMTndOTERYYkwzWU9GZUhTc2l3d2FTYUtmaUVVUWxKVG5GT3ZSaXpCWTQ1SWtXcWpoLU9KTnlR",
-      "image": "",
-      "published": "Sat, 19 Dec 2026 09:09:45 GMT",
-      "sections": [
-        "quick-scan",
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-22",
-        "2026-09-29",
-        "2026-09-26",
-        "2026-08-05"
-      ],
-      "first_seen": "2026-08-05",
-      "last_seen": "2026-12-22",
-      "appearances": 4
-    },
-    {
-      "id": "ed12a2802c527857",
-      "source": "Klaviyo",
-      "headline": "8 Best Email Marketing Tools & Features for 2026 - Klaviyo",
-      "summary": "8 Best Email Marketing Tools & Features for 2026 Klaviyo",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cVhBR3dtQmtsT1hDYUZhWll0MEU0WXBmT2ZhZENzMU1iSzY1c3lBYzNid0JvNWJiUy1iTEo5aExGMVNRak95WjEyVmVzUEREdi02TkZmMzNCYjNjSHFF?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cVhBR3dtQmtsT1hDYUZhWll0MEU0WXBmT2ZhZENzMU1iSzY1c3lBYzNid0JvNWJiUy1iTEo5aExGMVNRak95WjEyVmVzUEREdi02TkZmMzNCYjNjSHFF",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 22:30:36 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "850bf7ae80a78afb",
-      "source": "Klaviyo",
-      "headline": "7 email marketing strategy examples to boost engagement in 2026 - Klaviyo",
-      "summary": "7 email marketing strategy examples to boost engagement in 2026 Klaviyo",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0YklpVmFXaEdJODczWk16c3d2eDFxZ3pYUjRYV0k4YXFhSkF1M3NxQThmaUVxTXdORnBvMVRNaTRBV3lTMVFfZzhvbVdhekRIak9sVjhlakpBbFYwSkZiaWFpYkhySFNsUkJJcl9sMA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0YklpVmFXaEdJODczWk16c3d2eDFxZ3pYUjRYV0k4YXFhSkF1M3NxQThmaUVxTXdORnBvMVRNaTRBV3lTMVFfZzhvbVdhekRIak9sVjhlakpBbFYwSkZiaWFpYkhySFNsUkJJcl9sMA",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 22:40:56 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-22",
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22",
-      "appearances": 2
-    },
-    {
       "id": "d86a05a0397839a3",
       "source": "Animals",
       "headline": "6 States Where Wild Bison Roam Public Land Again - NewsBreak: Local News & Alerts",
@@ -1271,35 +1282,16 @@
       "appearances": 1
     },
     {
-      "id": "1cabacdf72ae78b2",
-      "source": "NPR",
-      "headline": "2028's presidential swing states could be larger after Democrats won big this year",
-      "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
-      "canonical_url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+      "id": "9afdbfcabfc3d451",
+      "source": "Customer Data",
+      "headline": "10 hyper-personalization plays that are ethical, effective, and won’t creep people out - MarTech",
+      "summary": "10 hyper-personalization plays that are ethical, effective, and won’t creep people out MarTech",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyYm40VWxoRHdtVG5xaUNuQ1J4cEN0eUxlX1RtZmllT2p6N0ZzTThJbGpXSzRvYjZnalRLbmQ1X0JuRW9vYmJFUWVpeE5PTDJyQkRWbTRRMTYzRXd5Y25RZTRjTkJLNWJ2?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyYm40VWxoRHdtVG5xaUNuQ1J4cEN0eUxlX1RtZmllT2p6N0ZzTThJbGpXSzRvYjZnalRLbmQ1X0JuRW9vYmJFUWVpeE5PTDJyQkRWbTRRMTYzRXd5Y25RZTRjTkJLNWJ2",
       "image": "",
-      "published": "Tue, 22 Dec 2026 05:00:00 -0500",
+      "published": "Tue, 22 Dec 2026 14:18:20 GMT",
       "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "appearances": 1
-    },
-    {
-      "id": "4af370a0e8e089c1",
-      "source": "BBC World",
-      "headline": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
-      "published": "Tue, 22 Dec 2026 06:00:17 GMT",
-      "sections": [
-        "must-know"
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-22"
@@ -2232,6 +2224,25 @@
       "canonical_url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
       "image": "",
       "published": "2026-12-21T12:22:16-05:00",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-21"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "appearances": 1
+    },
+    {
+      "id": "205f663dda73fa13",
+      "source": "BBC World",
+      "headline": "China vows measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "published": "Mon, 21 Dec 2026 15:54:41 GMT",
       "sections": [
         "ai-tech"
       ],
@@ -4206,25 +4217,6 @@
       "appearances": 1
     },
     {
-      "id": "80982e54243d32be",
-      "source": "Taylor Fashion",
-      "headline": "Taylor Swift’s 37th Birthday Party Was a Fashion Parade - Red Carpet Fashion Awards",
-      "summary": "Taylor Swift’s 37th Birthday Party Was a Fashion Parade Red Carpet Fashion Awards",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmdNYWdZMlc0YTM4YUNETGotdFZTamJYR2ZhV1J6QmdPaXVpV2dSS2JMWXlVWkg5ZmdpZF9Jd21MaEtKYXdiY2VnWVV5NWJmNHc1TFdnZDZid0xmaTRia3NPRFZwMkd1SDlBTXM0VVVtS2NGS09iRllrTGxNRVl4WWdlV05uM1pJdVN1Wk1SM3dSN0gzTUR6dW9WYXRrMHNYOHRiSWktWExOYzdVNVRmaXpKUzl0OW45bUpWNnEyaXdjUFppcGhR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmdNYWdZMlc0YTM4YUNETGotdFZTamJYR2ZhV1J6QmdPaXVpV2dSS2JMWXlVWkg5ZmdpZF9Jd21MaEtKYXdiY2VnWVV5NWJmNHc1TFdnZDZid0xmaTRia3NPRFZwMkd1SDlBTXM0VVVtS2NGS09iRllrTGxNRVl4WWdlV05uM1pJdVN1Wk1SM3dSN0gzTUR6dW9WYXRrMHNYOHRiSWktWExOYzdVNVRmaXpKUzl0OW45bUpWNnEyaXdjUFppcGhR",
-      "image": "",
-      "published": "Tue, 15 Dec 2026 20:36:37 GMT",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-19"
-      ],
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "appearances": 1
-    },
-    {
       "id": "81406ea0f765f5c9",
       "source": "Taylor Alert",
       "headline": "Taylor Swift Sued Again by ‘Showgirl’ Trademark Rival Over Posts - Bloomberg Law News",
@@ -5355,25 +5347,6 @@
       "appearances": 1
     },
     {
-      "id": "99f1b8b65ec55daa",
-      "source": "Adweek",
-      "headline": "The State of Social and the Creator Economy - ADWEEK",
-      "summary": "The State of Social and the Creator Economy ADWEEK",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzRmdEJiR2tDTldtNnlZa2Jwc2pPWUZrNXJoejNFa2FuTlAzenZZR09yamdzR0xJYjh2VGxVOWlBbXBuQ3JkakVIa1VMbTNiZWdhV1dLaXlkNzR4RDRCczRHdVljTWY3dWFZSWRXVkd3VUwwYS1icUFTWi1jdS1temRB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzRmdEJiR2tDTldtNnlZa2Jwc2pPWUZrNXJoejNFa2FuTlAzenZZR09yamdzR0xJYjh2VGxVOWlBbXBuQ3JkakVIa1VMbTNiZWdhV1dLaXlkNzR4RDRCczRHdVljTWY3dWFZSWRXVkd3VUwwYS1icUFTWi1jdS1temRB",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 14:22:35 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-18"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "appearances": 1
-    },
-    {
       "id": "0f5da005b41576f6",
       "source": "MIT Technology Review",
       "headline": "The shocking methane math of the data center boom",
@@ -6205,6 +6178,25 @@
       "published": "Fri, 18 Dec 2026 02:38:57 GMT",
       "sections": [
         "must-know"
+      ],
+      "report_dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "appearances": 1
+    },
+    {
+      "id": "850bf7ae80a78afb",
+      "source": "Klaviyo",
+      "headline": "7 email marketing strategy examples to boost engagement in 2026 - Klaviyo",
+      "summary": "7 email marketing strategy examples to boost engagement in 2026 Klaviyo",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0YklpVmFXaEdJODczWk16c3d2eDFxZ3pYUjRYV0k4YXFhSkF1M3NxQThmaUVxTXdORnBvMVRNaTRBV3lTMVFfZzhvbVdhekRIak9sVjhlakpBbFYwSkZiaWFpYkhySFNsUkJJcl9sMA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0YklpVmFXaEdJODczWk16c3d2eDFxZ3pYUjRYV0k4YXFhSkF1M3NxQThmaUVxTXdORnBvMVRNaTRBV3lTMVFfZzhvbVdhekRIak9sVjhlakpBbFYwSkZiaWFpYkhySFNsUkJJcl9sMA",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 10:44:33 GMT",
+      "sections": [
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-18"
@@ -101701,6 +101693,28 @@
       "appearances": 1
     },
     {
+      "id": "c4d5a15677c6db7a",
+      "source": "Klaviyo",
+      "headline": "8 email marketing metrics & KPIs to improve engagement - Klaviyo",
+      "summary": "8 email marketing metrics & KPIs to improve engagement Klaviyo",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfbVN0RmRiQTA1LXBBVEZXUFhkcHNwcVJNcGwyeW1HSnBhanNMTndOTERYYkwzWU9GZUhTc2l3d2FTYUtmaUVVUWxKVG5GT3ZSaXpCWTQ1SWtXcWpoLU9KTnlR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfbVN0RmRiQTA1LXBBVEZXUFhkcHNwcVJNcGwyeW1HSnBhanNMTndOTERYYkwzWU9GZUhTc2l3d2FTYUtmaUVVUWxKVG5GT3ZSaXpCWTQ1SWtXcWpoLU9KTnlR",
+      "image": "",
+      "published": "Tue, 29 Sep 2026 04:49:03 GMT",
+      "sections": [
+        "quick-scan",
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-09-29",
+        "2026-09-26",
+        "2026-08-05"
+      ],
+      "first_seen": "2026-08-05",
+      "last_seen": "2026-09-29",
+      "appearances": 3
+    },
+    {
       "id": "9fafee3478c87fc6",
       "source": "Klaviyo",
       "headline": "5 win-back email examples & strategies for success - Klaviyo",
@@ -122298,6 +122312,27 @@
       "first_seen": "2026-09-11",
       "last_seen": "2026-09-11",
       "appearances": 1
+    },
+    {
+      "id": "fa5ef98a07de0142",
+      "source": "Search Engine Land",
+      "headline": "The latest jobs in search marketing - Search Engine Land",
+      "summary": "The latest jobs in search marketing Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE",
+      "image": "",
+      "published": "Fri, 04 Sep 2026 18:29:00 GMT",
+      "sections": [
+        "quick-scan",
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-09-11",
+        "2026-08-24"
+      ],
+      "first_seen": "2026-08-24",
+      "last_seen": "2026-09-11",
+      "appearances": 2
     },
     {
       "id": "bdcca0a04ce934d4",
