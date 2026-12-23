@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T15:14:58.567440+00:00",
+  "generated_at": "2026-12-23T16:41:42.136353+00:00",
   "edition_count": 161,
-  "story_count": 9977,
+  "story_count": 9982,
   "stories": [
     {
       "id": "471d0e3f2819b737",
@@ -176,6 +176,25 @@
       "appearances": 1
     },
     {
+      "id": "e12fef7a3ab5d2d4",
+      "source": "Ars Technica",
+      "headline": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "canonical_url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+      "published": "Wed, 23 Dec 2026 15:30:14 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
       "id": "29899523e333432e",
       "source": "BBC Health",
       "headline": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
@@ -195,27 +214,6 @@
       "appearances": 1
     },
     {
-      "id": "611f65330f60d4e6",
-      "source": "Wisconsin Public Radio",
-      "headline": "UW-Madison will make Bucky’s Tuition Promise available to households earning up to $100K",
-      "summary": "Bucky’s Tuition Promise will guarantee scholarships and grants for students coming from a household with an income less than $100,000.",
-      "url": "https://www.wpr.org/news/uw-madison-buckys-tuition-promise-households-earning-100k",
-      "canonical_url": "https://www.wpr.org/news/uw-madison-buckys-tuition-promise-households-earning-100k",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 14:01:00 +0000",
-      "sections": [
-        "local",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-23",
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "appearances": 2
-    },
-    {
       "id": "ee001914c8323146",
       "source": "Madison Local",
       "headline": "UW-Madison widens eligibility for tuition program for Wisconsin families - WMTV 15 NEWS",
@@ -233,27 +231,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "appearances": 1
-    },
-    {
-      "id": "ba1c635d5e96dd80",
-      "source": "Madison Local",
-      "headline": "UW-Madison calls passage of Protect College Sports Act 'significant step forward' - Channel 3000",
-      "summary": "UW-Madison calls passage of Protect College Sports Act 'significant step forward' Channel 3000",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXk2RTczRkJSNDNsWURmQjRrY1Q1dURRY1RrV29HbElIMGhkZ0k2Tno2NDBwZG1iZ19MNWd0RU93MWxzcUJLQ1dyQnI1ZC1DTkVtX3JpZEZCcHlmOTRjbU8xMi05ZVQyRlpvYnBjZWRLYWJWekw2am02by1ZaDIwQm8tOGVjbjY4TGpISDh4alF0RElabl9od29feElfVk05VzAtYi1rT0RzRHF3cHlRaU5SYXRfNDU5NmZvQWJwdHRBN21kcFp6MEktV1RmN3VuNk50ejV5b0psOHZGNXRzRjZZTDliUUFaVjlRcV92SjJTN2JO?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXk2RTczRkJSNDNsWURmQjRrY1Q1dURRY1RrV29HbElIMGhkZ0k2Tno2NDBwZG1iZ19MNWd0RU93MWxzcUJLQ1dyQnI1ZC1DTkVtX3JpZEZCcHlmOTRjbU8xMi05ZVQyRlpvYnBjZWRLYWJWekw2am02by1ZaDIwQm8tOGVjbjY4TGpISDh4alF0RElabl9od29feElfVk05VzAtYi1rT0RzRHF3cHlRaU5SYXRfNDU5NmZvQWJwdHRBN21kcFp6MEktV1RmN3VuNk50ejV5b0psOHZGNXRzRjZZTDliUUFaVjlRcV92SjJTN2JO",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 15:06:00 GMT",
-      "sections": [
-        "local",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-23",
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "appearances": 2
     },
     {
       "id": "afaed7e500c39792",
@@ -313,25 +290,6 @@
       "appearances": 1
     },
     {
-      "id": "1e0d6247d71d893f",
-      "source": "NPR",
-      "headline": "Trump has transformed government's oversight offices. Ethics groups sound the alarm",
-      "summary": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.",
-      "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
-      "canonical_url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
-      "image": "",
-      "published": "Wed, 23 Dec 2026 05:00:00 -0500",
-      "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
       "id": "c27b7333cc09c0f7",
       "source": "BBC World",
       "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -353,6 +311,25 @@
       "appearances": 2
     },
     {
+      "id": "0736d1d3e893cf0d",
+      "source": "Reuters",
+      "headline": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Reuters",
+      "summary": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 07:59:34 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
       "id": "87fb72a103555838",
       "source": "Ars Technica",
       "headline": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
@@ -372,14 +349,14 @@
       "appearances": 1
     },
     {
-      "id": "b62b3c01edcff3ca",
+      "id": "29ce11594c7c9060",
       "source": "Marketing Ops",
-      "headline": "Top 10 Best Operations Consulting Firms In India In 2027 - Inventiva",
-      "summary": "Top 10 Best Operations Consulting Firms In India In 2027 Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHZvY0xnSFV6RFdYLXFjdW03U3NRXzZTWC05NWFiRkIxWGlndkVqY19TZnJtRnJqejZucE1OaDZkSFRqYThCNW80UkcwNTc0ZVlGSERhSW9ySnlfNGVCbnRPZHBsU2RhWU5TZXItZ1Rybjc4YVF3NUVNckFEWmhjMnptaXg0SVk3dlYtT21yV25fdDFjazNn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHZvY0xnSFV6RFdYLXFjdW03U3NRXzZTWC05NWFiRkIxWGlndkVqY19TZnJtRnJqejZucE1OaDZkSFRqYThCNW80UkcwNTc0ZVlGSERhSW9ySnlfNGVCbnRPZHBsU2RhWU5TZXItZ1Rybjc4YVF3NUVNckFEWmhjMnptaXg0SVk3dlYtT21yV25fdDFjazNn",
+      "headline": "Top 10 Best Oracle ERP Consulting Companies In India In 2027 - Inventiva",
+      "summary": "Top 10 Best Oracle ERP Consulting Companies In India In 2027 Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGU0TzdkVUM3dERCNWMyeWczQU03eW5hQXVtSVhHR2VEa3BRcFh2SUpMVEJ5Q1pxeTBYY2JQaGJoU3hXSy1xQjdlZHdQV250bzdGa3ZndmdRVk5aN1FROWJuN1JaZ01XVVVudWFmN1lPTTRHejYzX040SmFtVklQV19NZTlNb3Qwc1lwM0g3SDhMN3hteDhhQ0duSTI?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGU0TzdkVUM3dERCNWMyeWczQU03eW5hQXVtSVhHR2VEa3BRcFh2SUpMVEJ5Q1pxeTBYY2JQaGJoU3hXSy1xQjdlZHdQV250bzdGa3ZndmdRVk5aN1FROWJuN1JaZ01XVVVudWFmN1lPTTRHejYzX040SmFtVklQV19NZTlNb3Qwc1lwM0g3SDhMN3hteDhhQ0duSTI",
       "image": "",
-      "published": "Wed, 23 Dec 2026 02:21:42 GMT",
+      "published": "Wed, 23 Dec 2026 02:29:05 GMT",
       "sections": [
         "work-marketing"
       ],
@@ -411,14 +388,14 @@
       "appearances": 2
     },
     {
-      "id": "79acd5195904644f",
-      "source": "Taylor Fashion",
-      "headline": "Taylor Swift Has a Subtle Mrs. Claus Moment While Supporting Travis Kelce at His Pre-Christmas Game - Harper's BAZAAR",
-      "summary": "Taylor Swift Has a Subtle Mrs. Claus Moment While Supporting Travis Kelce at His Pre-Christmas Game Harper's BAZAAR",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLVNlcG1YRndfVU10bU50RXg0aUYzZUpMRmdjekdEYXJhaldsT3NJSW9la2NSN1ZnaWZ1NHpodnFDQUFkaTJaUjhDQjBzMXh0MXVQWGJwOExRWVl1UTJaNTF2WFliX2x6aWcwNmsxdVZpX3VKVzBOU3UxTFl6YTMxbVpHdmNwY3dJVTlrT2lIZWdUelFDTzZsS2t5RUZGTTNtWTNEREkxVFdER0ZqRDVxRmY3VlpjUXM5cG1fVU1HY01mXy1oUkE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLVNlcG1YRndfVU10bU50RXg0aUYzZUpMRmdjekdEYXJhaldsT3NJSW9la2NSN1ZnaWZ1NHpodnFDQUFkaTJaUjhDQjBzMXh0MXVQWGJwOExRWVl1UTJaNTF2WFliX2x6aWcwNmsxdVZpX3VKVzBOU3UxTFl6YTMxbVpHdmNwY3dJVTlrT2lIZWdUelFDTzZsS2t5RUZGTTNtWTNEREkxVFdER0ZqRDVxRmY3VlpjUXM5cG1fVU1HY01mXy1oUkE",
+      "id": "ad2adfb6f1e6288c",
+      "source": "Taylor Alert",
+      "headline": "Taylor Swift’s choreographer awkwardly addresses pregnancy rumors: ‘I can’t really speak to it’ - Entertainment Weekly",
+      "summary": "Taylor Swift’s choreographer awkwardly addresses pregnancy rumors: ‘I can’t really speak to it’ Entertainment Weekly",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjgtNUhZbTdUcnFWbi1NUER4d3JjVlN5c1RVS2FFOTNRYnMwMkMzSzlrWlJGVW9uU0dFelg2RHdYUVN2RVlELVJSaDVCR0szOGF0SVlGYjB2UkhFa1pQTDBNckk3Mld4WVB3bDVjeDJqclNzd1dhZW9Kd0NMdTFnclRnWQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjgtNUhZbTdUcnFWbi1NUER4d3JjVlN5c1RVS2FFOTNRYnMwMkMzSzlrWlJGVW9uU0dFelg2RHdYUVN2RVlELVJSaDVCR0szOGF0SVlGYjB2UkhFa1pQTDBNckk3Mld4WVB3bDVjeDJqclNzd1dhZW9Kd0NMdTFnclRnWQ",
       "image": "",
-      "published": "Tue, 22 Dec 2026 14:58:00 GMT",
+      "published": "Tue, 22 Dec 2026 23:52:40 GMT",
       "sections": [
         "entertainment"
       ],
@@ -428,27 +405,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "appearances": 1
-    },
-    {
-      "id": "7d0e09c06d783aac",
-      "source": "BBC World",
-      "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
-      "published": "Tue, 22 Dec 2026 16:41:08 GMT",
-      "sections": [
-        "must-know",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-23",
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "appearances": 2
     },
     {
       "id": "fa5c546302f5f8bc",
@@ -470,16 +426,54 @@
       "appearances": 1
     },
     {
-      "id": "4e4ef27d6e6ed3c2",
-      "source": "BBC US & Canada",
-      "headline": "Severe weather threatens busy US holiday travel",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4400/live/2a300160-fede-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "Wed, 23 Dec 2026 12:54:11 GMT",
+      "id": "dd200fb1d41eab59",
+      "source": "Animals",
+      "headline": "SeaWorld Orlando launches Ocean Discovery Days with behind-the-scenes animal experiences - WKMG",
+      "summary": "SeaWorld Orlando launches Ocean Discovery Days with behind-the-scenes animal experiences WKMG",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaFgtNkVhNkVLSFpmVjB2bFp3TFVkQXNPdS1XZjdqeGlWQkluOTI2S1hNUUdtTExwQllla3h6eUZGYzRsck5SMmhzN0ZVc0RiblVYMjRGTVVFOEM4aEprMjdlV3Q2Mzc3LUFtX0RwSDdLY2t1ZUN4T04zeWVzdDdGdi13RjI4M2hxenltS3FDQkthNFdVekJfT2tpZnJFNVJ6UlEwWGszV1FRR20wZGZYS0I3MUtuMEZsMnA3T0tyYlJtZUFrUUhaY1dFdURpNVZ6dmgtaUd6c0w?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaFgtNkVhNkVLSFpmVjB2bFp3TFVkQXNPdS1XZjdqeGlWQkluOTI2S1hNUUdtTExwQllla3h6eUZGYzRsck5SMmhzN0ZVc0RiblVYMjRGTVVFOEM4aEprMjdlV3Q2Mzc3LUFtX0RwSDdLY2t1ZUN4T04zeWVzdDdGdi13RjI4M2hxenltS3FDQkthNFdVekJfT2tpZnJFNVJ6UlEwWGszV1FRR20wZGZYS0I3MUtuMEZsMnA3T0tyYlJtZUFrUUhaY1dFdURpNVZ6dmgtaUd6c0w",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 16:01:07 GMT",
       "sections": [
-        "must-know"
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "b2f0e20319755703",
+      "source": "Good News Network",
+      "headline": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+      "summary": "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life. They offer inspirational messages as a contribution toward promoting universal values, good role models, and a better life. Ever wonder how Santa can deliver a little Christmas magic to the most remote corners of the world? It turns",
+      "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+      "canonical_url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 16:00:04 +0000",
+      "sections": [
+        "wonderful"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "fd02ae484f93314d",
+      "source": "Variety",
+      "headline": "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
+      "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. Joe and Anthony Russo are officially lifting the lid on “Avengers: Doomsday” spoilers and answering some burning questions after the release of their latest record-breaking MCU movie. With “Doomsday” clocking in at two hours and 30 minutes, Marvel fans have wondered",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+      "canonical_url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD043_a7c7b8.jpg",
+      "published": "Wed, 23 Dec 2026 16:29:55 +0000",
+      "sections": [
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-23"
@@ -491,12 +485,50 @@
     {
       "id": "1abcfb423264a812",
       "source": "BBC World",
-      "headline": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
       "published": "Wed, 23 Dec 2026 13:37:26 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "2c158ff704a845d5",
+      "source": "NPR",
+      "headline": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+      "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+      "canonical_url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 10:15:40 -0500",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "e86c61431e04ce01",
+      "source": "NPR",
+      "headline": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+      "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+      "canonical_url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 06:41:43 -0500",
       "sections": [
         "must-know"
       ],
@@ -527,6 +559,25 @@
       "appearances": 1
     },
     {
+      "id": "a280a6424577fb7a",
+      "source": "NPR",
+      "headline": "Psychedelics are nearing FDA approval, but strict limits could remain",
+      "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+      "canonical_url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 05:00:00 -0500",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
       "id": "2cd832cb8d3d319a",
       "source": "Reuters",
       "headline": "PODCAST: Red Cross HQ, Anthropic's AI agents, UN caretaker and Clint Eastwood - Reuters",
@@ -536,7 +587,7 @@
       "image": "",
       "published": "Wed, 23 Dec 2026 13:08:58 GMT",
       "sections": [
-        "ai-tech"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-23"
@@ -572,7 +623,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-      "published": "Wed, 23 Dec 2026 10:59:03 GMT",
+      "published": "Wed, 23 Dec 2026 15:26:37 GMT",
       "sections": [
         "must-know"
       ],
@@ -698,26 +749,6 @@
       "appearances": 1
     },
     {
-      "id": "7d57be1f46437d6a",
-      "source": "Pitchfork",
-      "headline": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
-      "summary": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
-      "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
-      "canonical_url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame",
-      "image": "https://media.pitchfork.com/photos/6b2565c6895cb77a873055dc/master/pass/Lou-Reed.jpeg",
-      "published": "Fri, 18 Dec 2026 20:46:03 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-23",
-        "2026-12-19"
-      ],
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23",
-      "appearances": 2
-    },
-    {
       "id": "e63daf09413d6a99",
       "source": "Good News Network",
       "headline": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
@@ -727,7 +758,26 @@
       "image": "",
       "published": "Wed, 23 Dec 2026 12:30:38 +0000",
       "sections": [
-        "wonderful"
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "cfa734f3c361ee3d",
+      "source": "Search Engine Land",
+      "headline": "Keyword research is essential, but keyword rankings are a poor KPI - Search Engine Land",
+      "summary": "Keyword research is essential, but keyword rankings are a poor KPI Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1VWQtVTdxZEtJRTJ4d2FLOXJETDh4QnkzNnJCenVlbTFSLU1nZEJ6LW45bDY2OVEzUFFScl92Z0hIY002SXdlSkpiZHZnY01mdUpxQ2VVNEZuMU1rUzFFZmVmcUVrb0hmdWVXLTdKWHBrYjVXMTFCeQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1VWQtVTdxZEtJRTJ4d2FLOXJETDh4QnkzNnJCenVlbTFSLU1nZEJ6LW45bDY2OVEzUFFScl92Z0hIY002SXdlSkpiZHZnY01mdUpxQ2VVNEZuMU1rUzFFZmVmcUVrb0hmdWVXLTdKWHBrYjVXMTFCeQ",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 16:00:00 GMT",
+      "sections": [
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-23"
@@ -775,6 +825,44 @@
       "appearances": 1
     },
     {
+      "id": "239ac0e5e4222503",
+      "source": "BBC World",
+      "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
+      "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "855cff3594036f5a",
+      "source": "Good News Network",
+      "headline": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+      "summary": "Memphis Judge Javier Bailey II has gone viral for the emotional speech he delivered as he overturned the conviction of Andrew Hayes, who spent nearly 20 years behind bars for a murder he did not commit. Video of the Dec. 18 hearing is spreading across the internet. In it, Bailey acknowledges the years Hayes lost",
+      "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+      "canonical_url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 16:30:13 +0000",
+      "sections": [
+        "wonderful"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
       "id": "b1d221492e6989ae",
       "source": "Animals",
       "headline": "He broke his leg while rescuing a sloth bear; Rajasthan wildlife rescuer Jaskaran Meena has helped save a - The Times of India",
@@ -794,35 +882,16 @@
       "appearances": 1
     },
     {
-      "id": "21babb00ff7ff72f",
-      "source": "The Verge",
-      "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "id": "6405ff1f22912e4b",
+      "source": "Good News Network",
+      "headline": "Good News in History, December 23",
+      "summary": "40 years ago today, The Voyager landed after 9 days, becoming the first airplane to fly non-stop around the world without refueling—setting a world record that remains unchallenged today. It was envisioned and sketched on the back of a napkin by brothers Dick and Burt Rutan, of the Rutan Aircraft Factory, and Dick’s girlfriend Jeana Yeager at",
+      "url": "https://www.goodnewsnetwork.org/events061223/",
+      "canonical_url": "https://www.goodnewsnetwork.org/events061223",
       "image": "",
-      "published": "2026-12-22T17:54:35-05:00",
+      "published": "Wed, 23 Dec 2026 08:00:00 +0000",
       "sections": [
-        "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
-      "id": "8b829055246ad119",
-      "source": "Search Engine Land",
-      "headline": "Google Ads adds new branded searches metric for YouTube and Demand Gen - Search Engine Land",
-      "summary": "Google Ads adds new branded searches metric for YouTube and Demand Gen Search Engine Land",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRzBqamNUN19OQ0tCSHdHOUhqQkE4OU9BMG9BQmYwNGwzZkRRVTBBaU16SjBLQmtkZGJOWDZBaGowamZSbFlGb2Y0YzhjUS1NZF82bGwySnJKVTdRQ1NVdDdwMGx1b2pzVXVSaS1SNE9FZ3hMUmkyVjY4YTNGZUVqODJ4LV82SVN5dld6RjJvQ0xyM1JVMVZFbjU1akRfWWxYMi1FZU45Z3prZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRzBqamNUN19OQ0tCSHdHOUhqQkE4OU9BMG9BQmYwNGwzZkRRVTBBaU16SjBLQmtkZGJOWDZBaGowamZSbFlGb2Y0YzhjUS1NZF82bGwySnJKVTdRQ1NVdDdwMGx1b2pzVXVSaS1SNE9FZ3hMUmkyVjY4YTNGZUVqODJ4LV82SVN5dld6RjJvQ0xyM1JVMVZFbjU1akRfWWxYMi1FZU45Z3prZw",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 20:55:28 GMT",
-      "sections": [
-        "work-marketing"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-23"
@@ -870,25 +939,6 @@
       "appearances": 1
     },
     {
-      "id": "accaf96acded31e4",
-      "source": "NPR",
-      "headline": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-      "summary": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-      "canonical_url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-      "image": "",
-      "published": "Wed, 23 Dec 2026 04:41:29 -0500",
-      "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
       "id": "68b729ffa67d3800",
       "source": "Mongabay",
       "headline": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi - Mongabay",
@@ -925,27 +975,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "appearances": 1
-    },
-    {
-      "id": "991da83851bc6303",
-      "source": "Wisconsin Public Radio",
-      "headline": "Evers administration calls GOP’s eleventh hour audits a ‘partisan political game’",
-      "summary": "In their final days of majority power, Legislative Republicans are calling for eight audits to state programs related to education, the Universities of Wisconsin and the Department of Health Services.",
-      "url": "https://www.wpr.org/news/evers-administration-gop-audits-partisan-political-game",
-      "canonical_url": "https://www.wpr.org/news/evers-administration-gop-audits-partisan-political-game",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 17:23:41 +0000",
-      "sections": [
-        "local",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-23",
-        "2026-12-22"
-      ],
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "appearances": 2
     },
     {
       "id": "05bffbcfe3bf8cc5",
@@ -1024,54 +1053,16 @@
       "appearances": 1
     },
     {
-      "id": "f8e94aaba2db776a",
-      "source": "Animals",
-      "headline": "Dachshund Safe After Disturbing Animal Cruelty Case - Houston SPCA",
-      "summary": "Dachshund Safe After Disturbing Animal Cruelty Case Houston SPCA",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMmJPRXRfZzNLaHhhdjNBWlBPYnJjUGRlZjhWcUdYSHBhQU94SWw0UGxJOUY0ZDZ4aGJ6YXhwMVlUdDNibkRPWWlmOFNkNlRPdU10RF9vajdVejFVNTZpRXRyU3ZMUEtnMVcyWnJyVkhvT2hlQzNQS0VNZG1sN0ZqSTZhaWNsYTFF?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMmJPRXRfZzNLaHhhdjNBWlBPYnJjUGRlZjhWcUdYSHBhQU94SWw0UGxJOUY0ZDZ4aGJ6YXhwMVlUdDNibkRPWWlmOFNkNlRPdU10RF9vajdVejFVNTZpRXRyU3ZMUEtnMVcyWnJyVkhvT2hlQzNQS0VNZG1sN0ZqSTZhaWNsYTFF",
+      "id": "309b655d1ea693ab",
+      "source": "Channel 3000",
+      "headline": "Civil rights advocate calls for Dane County DA's removal - Channel 3000",
+      "summary": "Civil rights advocate calls for Dane County DA's removal Channel 3000",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdV9NQlpHYnZ1ZjgxOExUUUhzZndzajhOZW1oZ0pWUkN4MUoyY1o0TDFJZ2NNZ2gwR2dDYmh1aEJTeTFtN1o2bHNuVXJqbUtUZWJ2SDNBS0ZtOHl0bzFvaVFod3dseXUyT3Z4aXp3LVJ2cGRHUFVRT2pQNEJ1bUZlS3NxenBPZGN5SDVzbXpxUWoxN085eFVOTV82dk9xYjhZb2k4NlZLRFhtTWJuTTd4WFA1TUFTVHNLeUNaRWVRQVlQSUJHZWFJbkIzZ3ZBVFd3eFozRA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdV9NQlpHYnZ1ZjgxOExUUUhzZndzajhOZW1oZ0pWUkN4MUoyY1o0TDFJZ2NNZ2gwR2dDYmh1aEJTeTFtN1o2bHNuVXJqbUtUZWJ2SDNBS0ZtOHl0bzFvaVFod3dseXUyT3Z4aXp3LVJ2cGRHUFVRT2pQNEJ1bUZlS3NxenBPZGN5SDVzbXpxUWoxN085eFVOTV82dk9xYjhZb2k4NlZLRFhtTWJuTTd4WFA1TUFTVHNLeUNaRWVRQVlQSUJHZWFJbkIzZ3ZBVFd3eFozRA",
       "image": "",
-      "published": "Tue, 22 Dec 2026 15:36:40 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
-      "id": "8f26966a52ddc2bc",
-      "source": "Dane County",
-      "headline": "Civil rights advocate calls for Dane County DA's removal - WMSN",
-      "summary": "Civil rights advocate calls for Dane County DA's removal WMSN",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRm90Nnc4akVJbWo0bUpzek9rSDhiUW5IXzlLdHpUaTZDMnQweWtWaFlZRTRaMkpIYVFfdW5yM2FvbFhaQlJRVGllbkFsLTlFVUFuWlA2b1R5YWtfZDZJRTJHeHBpNExodDJ3RkQyM2ZSOXZIbHU5RGZyVlh6Y01tcTc5b0xFdDBLNHpzVw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRm90Nnc4akVJbWo0bUpzek9rSDhiUW5IXzlLdHpUaTZDMnQweWtWaFlZRTRaMkpIYVFfdW5yM2FvbFhaQlJRVGllbkFsLTlFVUFuWlA2b1R5YWtfZDZJRTJHeHBpNExodDJ3RkQyM2ZSOXZIbHU5RGZyVlh6Y01tcTc5b0xFdDBLNHpzVw",
-      "image": "",
-      "published": "Wed, 23 Dec 2026 02:19:37 GMT",
+      "published": "Tue, 22 Dec 2026 23:38:00 GMT",
       "sections": [
         "local"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
-      "id": "2bf9fbe53d700063",
-      "source": "Mongabay",
-      "headline": "Caribbean fish conservation must look beyond reefs (commentary) - Mongabay",
-      "summary": "Caribbean fish conservation must look beyond reefs (commentary) Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONVZ4MnVlQ2dPUnloV2VwVHF2RHdXd1NpSWlLQl82UU1NaktzTlZOOVFqc2JkUXMxVzhPRHlObXBuS05RMS16eUFVdlZTMDdPYjVKbllONC1SVVBOdU8wZXczUHFNb1FIVU9KYmhWVng1VmhRYUdWVHFPME5QLW5XVTZqODR2SVoxZlA4OFJTbzhkcGhQTElGOXF2NU3SAaIBQVVfeXFMUGI0WGthdXFlOEdtWW5udU41YlJtcEdRWmQzOGlXVk9UV29jN09rdTBabTBTOG1PNlU3R3lrT1FGaGFlbE9tSU9xVnExQS1nQTJNdldGLWYzWlpCSURpRTVfQjc5YjQtdmItTWRFSVBlLWkwWGJsR0ZtQXlJQWlrWTRabmlkYmNNN3NIRzdBNXhjbGVEVXhYdk5ZWGk0R0daSTdR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONVZ4MnVlQ2dPUnloV2VwVHF2RHdXd1NpSWlLQl82UU1NaktzTlZOOVFqc2JkUXMxVzhPRHlObXBuS05RMS16eUFVdlZTMDdPYjVKbllONC1SVVBOdU8wZXczUHFNb1FIVU9KYmhWVng1VmhRYUdWVHFPME5QLW5XVTZqODR2SVoxZlA4OFJTbzhkcGhQTElGOXF2NU3SAaIBQVVfeXFMUGI0WGthdXFlOEdtWW5udU41YlJtcEdRWmQzOGlXVk9UV29jN09rdTBabTBTOG1PNlU3R3lrT1FGaGFlbE9tSU9xVnExQS1nQTJNdldGLWYzWlpCSURpRTVfQjc5YjQtdmItTWRFSVBlLWkwWGJsR0ZtQXlJQWlrWTRabmlkYmNNN3NIRzdBNXhjbGVEVXhYdk5ZWGk0R0daSTdR",
-      "image": "",
-      "published": "Mon, 21 Dec 2026 22:52:47 GMT",
-      "sections": [
-        "animals"
       ],
       "report_dates": [
         "2026-12-23"
@@ -1100,16 +1091,35 @@
       "appearances": 1
     },
     {
-      "id": "a280a6424577fb7a",
-      "source": "NPR",
-      "headline": "Before patients can get psychedelics, the DEA has to relax its regulations",
-      "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-      "canonical_url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+      "id": "f35b08bc6a673973",
+      "source": "Associated Press",
+      "headline": "AP Interview: California’s Newsom says LA wildfires changed his approach to Trump - FOX 56 News",
+      "summary": "AP Interview: California’s Newsom says LA wildfires changed his approach to Trump FOX 56 News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkJZVEZlVzltOHBVU3R3RzYyR2oxMXhOTUdndHhkSWxmX21KeVhVeS1Wc1NIbzJsamZIVDQzUkUwRFQ1QzEteXp4OHYwZ01DVVBmemlJdXZ5ZnBQYkpMQThrY19jTGFFbmlHY3N0U25qRWhaYlpGYldRb2xrYkwtNnYxeV8xNWxhcnR1V3JVTW91bEIwS1o2YklvR1QzVDk5N0ZsblNjRmFCeEJyTGZtdXlBcnIxZHltMW1NYVVUMEdQMmhUaElTTjBn0gHPAUFVX3lxTFBLblFNc3J6V1VYZ2E5Wm00Q29jWG5nVURNa2hkZGJ2TnlDN0dGd2tTVmxUNElfeVNINUk3NlRjWV9qY21yX2RGVS1xQTdjM01tdF8wb1FXeDR0alpiX0JPSGk5a0FuVlgyLXJsNUVJQmtKUVpuNHRFVFNkdTU3UW9UTXMyQkVkdE50MlAtSEFTRUV1S0xTajlYblRxeTUtMjRmbXBNWF9sRkx3THlmZDBlOVRRanFDcVlobmhuNVRqYWIxdWR1Q3NKQ0JxUlZncw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkJZVEZlVzltOHBVU3R3RzYyR2oxMXhOTUdndHhkSWxmX21KeVhVeS1Wc1NIbzJsamZIVDQzUkUwRFQ1QzEteXp4OHYwZ01DVVBmemlJdXZ5ZnBQYkpMQThrY19jTGFFbmlHY3N0U25qRWhaYlpGYldRb2xrYkwtNnYxeV8xNWxhcnR1V3JVTW91bEIwS1o2YklvR1QzVDk5N0ZsblNjRmFCeEJyTGZtdXlBcnIxZHltMW1NYVVUMEdQMmhUaElTTjBn0gHPAUFVX3lxTFBLblFNc3J6V1VYZ2E5Wm00Q29jWG5nVURNa2hkZGJ2TnlDN0dGd2tTVmxUNElfeVNINUk3NlRjWV9qY21yX2RGVS1xQTdjM01tdF8wb1FXeDR0alpiX0JPSGk5a0FuVlgyLXJsNUVJQmtKUVpuNHRFVFNkdTU3UW9UTXMyQkVkdE50MlAtSEFTRUV1S0xTajlYblRxeTUtMjRmbXBNWF9sRkx3THlmZDBlOVRRanFDcVlobmhuNVRqYWIxdWR1Q3NKQ0JxUlZncw",
       "image": "",
-      "published": "Wed, 23 Dec 2026 05:00:00 -0500",
+      "published": "Wed, 23 Dec 2026 11:54:13 GMT",
       "sections": [
-        "wellbeing"
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "57dfb3160acb1eca",
+      "source": "The Verge",
+      "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "image": "",
+      "published": "2026-12-23T11:07:21-05:00",
+      "sections": [
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-23"
@@ -1166,7 +1176,7 @@
       "image": "",
       "published": "Tue, 22 Dec 2026 19:30:06 +0000",
       "sections": [
-        "wonderful"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-23"
@@ -1214,6 +1224,25 @@
       "appearances": 1
     },
     {
+      "id": "55b66261d1a29d03",
+      "source": "Audubon",
+      "headline": "2026 Recap: Top Wins for Birds and Conservation in South Carolina - National Audubon Society",
+      "summary": "2026 Recap: Top Wins for Birds and Conservation in South Carolina National Audubon Society",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3o3UW8tZjMxV1V0TUNaMHdZaXA3Ymloekp4b3laa01MY1lnMHNxR3BOcktQYm1rRnhCS0hSYTdnV1BTMUlqMmpoN3UwaVhvZ2lYaFJzdkowRkhPMzZ2WjhPNnZWSjBKWEt0V3BzT05fR3hmYVRLbHFmM000clc2VlQwbDZ2bjJjaFNKY2hvVlQ2b0FwNWdWTkgwOFRrOHk2S1hn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3o3UW8tZjMxV1V0TUNaMHdZaXA3Ymloekp4b3laa01MY1lnMHNxR3BOcktQYm1rRnhCS0hSYTdnV1BTMUlqMmpoN3UwaVhvZ2lYaFJzdkowRkhPMzZ2WjhPNnZWSjBKWEt0V3BzT05fR3hmYVRLbHFmM000clc2VlQwbDZ2bjJjaFNKY2hvVlQ2b0FwNWdWTkgwOFRrOHk2S1hn",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 22:21:12 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
       "id": "19f0a7d9a77f3e89",
       "source": "Good News Network",
       "headline": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
@@ -1233,25 +1262,6 @@
       "appearances": 1
     },
     {
-      "id": "9e6f40cce799f0f1",
-      "source": "Mongabay",
-      "headline": "10 notable books on conservation and the environment published in 2026 - Mongabay",
-      "summary": "10 notable books on conservation and the environment published in 2026 Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1FyVm5vT3NCb0x6UU8xalIzeU9VUml2eFNNekVyVTg1WWZRbmYxQlZhOEJLWFpYNnVob3hTbGpCSTVrZVhRX0xXVGtBa0JMVzlpcXVaZElpeVh5S2RDY2hhTjFGX2NnSkNPWG8zb0pHODdKcVJFMFlNZUktd3lhazB1R3c5UUZqNlhQaDJVQVlNMEdHZUdOY1NqcXhtNjBKV2xqbGJhMmhOVUtuRWNVbC0xTkXSAboBQVVfeXFMTjVTYXduOGgyMTJnU2xwa1hIWExqNF9kZjRXUUEtTTJBNGVUMk9MUzltTFpUdmM1Tm1keWd6aGttLUN5NlJMZXNSNEZGSzdaTGh6X2ZZaTk4bjRoblUxaVB4TG9waGp0b0FTWDdOOWhia0hfcnBkbTQ3YVhONVJxVVAxVWZWZU5Jb0pkVFhRMmJvQy1HT3V2OGdwUG9HTlM2R2l4ZWh2X1o5dFo1Q092T1gxdzhoamJBMkhn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1FyVm5vT3NCb0x6UU8xalIzeU9VUml2eFNNekVyVTg1WWZRbmYxQlZhOEJLWFpYNnVob3hTbGpCSTVrZVhRX0xXVGtBa0JMVzlpcXVaZElpeVh5S2RDY2hhTjFGX2NnSkNPWG8zb0pHODdKcVJFMFlNZUktd3lhazB1R3c5UUZqNlhQaDJVQVlNMEdHZUdOY1NqcXhtNjBKV2xqbGJhMmhOVUtuRWNVbC0xTkXSAboBQVVfeXFMTjVTYXduOGgyMTJnU2xwa1hIWExqNF9kZjRXUUEtTTJBNGVUMk9MUzltTFpUdmM1Tm1keWd6aGttLUN5NlJMZXNSNEZGSzdaTGh6X2ZZaTk4bjRoblUxaVB4TG9waGp0b0FTWDdOOWhia0hfcnBkbTQ3YVhONVJxVVAxVWZWZU5Jb0pkVFhRMmJvQy1HT3V2OGdwUG9HTlM2R2l4ZWh2X1o5dFo1Q092T1gxdzhoamJBMkhn",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 09:16:36 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
       "id": "8211ace961a0bbef",
       "source": "BBC Health",
       "headline": "'Significant number of gaps' in Christmas pharmacy rotas",
@@ -1262,25 +1272,6 @@
       "published": "Tue, 22 Dec 2026 19:03:06 GMT",
       "sections": [
         "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
-      "id": "239ac0e5e4222503",
-      "source": "BBC US & Canada",
-      "headline": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d327/live/50eff320-febe-11f1-b629-6b90790b66f4.jpg",
-      "published": "Wed, 23 Dec 2026 12:30:29 GMT",
-      "sections": [
-        "entertainment"
       ],
       "report_dates": [
         "2026-12-23"
@@ -1500,6 +1491,25 @@
       "appearances": 1
     },
     {
+      "id": "611f65330f60d4e6",
+      "source": "Wisconsin Public Radio",
+      "headline": "UW-Madison will make Bucky’s Tuition Promise available to households earning up to $100K",
+      "summary": "Bucky’s Tuition Promise will guarantee scholarships and grants for students coming from a household with an income less than $100,000.",
+      "url": "https://www.wpr.org/news/uw-madison-buckys-tuition-promise-households-earning-100k",
+      "canonical_url": "https://www.wpr.org/news/uw-madison-buckys-tuition-promise-households-earning-100k",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 14:01:00 +0000",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
       "id": "4ebe93e6e4145f67",
       "source": "Madison Local",
       "headline": "UW-Madison expands student eligibility for Bucky's Tuition Promise - The Capital Times",
@@ -1546,6 +1556,25 @@
       "canonical_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNY1M4M3JQdWpCaVZNNVB4SGl5RmRQOUtmRnFPMFZmVnJGQVZIZDFOOTZWUmVabEhuNlB2QmVjZUJTbTh4Z1MyTnItTkk4bmVRZzY0T3JDM2IzMDMtaFZwUWxmZDVndGxkUnhCN0txX3M2MXgwTlVpQ0tIQ000YS1KUUNrWWtvZEV0RUtDYS1Dd2xoa1NnT195RHFDWTRaVTVXOGx1ZjkybTZIWWF5Sk9od3JfeHpFUlY1V09PMG1WR1VKSEY1S0ZhSUVlY2xqbi1vMEdVYzI4dUpiUFBrZWRiTVFuTDQzZTc0c0N1NzM5WXZYLW55bVV5QjhhUnU",
       "image": "",
       "published": "Tue, 22 Dec 2026 06:00:00 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "ba1c635d5e96dd80",
+      "source": "Madison Local",
+      "headline": "UW-Madison calls passage of Protect College Sports Act 'significant step forward' - Channel 3000",
+      "summary": "UW-Madison calls passage of Protect College Sports Act 'significant step forward' Channel 3000",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXk2RTczRkJSNDNsWURmQjRrY1Q1dURRY1RrV29HbElIMGhkZ0k2Tno2NDBwZG1iZ19MNWd0RU93MWxzcUJLQ1dyQnI1ZC1DTkVtX3JpZEZCcHlmOTRjbU8xMi05ZVQyRlpvYnBjZWRLYWJWekw2am02by1ZaDIwQm8tOGVjbjY4TGpISDh4alF0RElabl9od29feElfVk05VzAtYi1rT0RzRHF3cHlRaU5SYXRfNDU5NmZvQWJwdHRBN21kcFp6MEktV1RmN3VuNk50ejV5b0psOHZGNXRzRjZZTDliUUFaVjlRcV92SjJTN2JO?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXk2RTczRkJSNDNsWURmQjRrY1Q1dURRY1RrV29HbElIMGhkZ0k2Tno2NDBwZG1iZ19MNWd0RU93MWxzcUJLQ1dyQnI1ZC1DTkVtX3JpZEZCcHlmOTRjbU8xMi05ZVQyRlpvYnBjZWRLYWJWekw2am02by1ZaDIwQm8tOGVjbjY4TGpISDh4alF0RElabl9od29feElfVk05VzAtYi1rT0RzRHF3cHlRaU5SYXRfNDU5NmZvQWJwdHRBN21kcFp6MEktV1RmN3VuNk50ejV5b0psOHZGNXRzRjZZTDliUUFaVjlRcV92SjJTN2JO",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 15:06:00 GMT",
       "sections": [
         "local"
       ],
@@ -1738,6 +1767,25 @@
       "published": "Tue, 22 Dec 2026 15:57:49 GMT",
       "sections": [
         "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "7d0e09c06d783aac",
+      "source": "BBC World",
+      "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+      "published": "Tue, 22 Dec 2026 16:41:08 GMT",
+      "sections": [
+        "must-know"
       ],
       "report_dates": [
         "2026-12-22"
@@ -2118,6 +2166,25 @@
       "published": "Tue, 22 Dec 2026 16:00:00 GMT",
       "sections": [
         "animals"
+      ],
+      "report_dates": [
+        "2026-12-22"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "appearances": 1
+    },
+    {
+      "id": "991da83851bc6303",
+      "source": "Wisconsin Public Radio",
+      "headline": "Evers administration calls GOP’s eleventh hour audits a ‘partisan political game’",
+      "summary": "In their final days of majority power, Legislative Republicans are calling for eight audits to state programs related to education, the Universities of Wisconsin and the Department of Health Services.",
+      "url": "https://www.wpr.org/news/evers-administration-gop-audits-partisan-political-game",
+      "canonical_url": "https://www.wpr.org/news/evers-administration-gop-audits-partisan-political-game",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 17:23:41 +0000",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-22"
@@ -5837,6 +5904,25 @@
       "published": "Sat, 19 Dec 2026 12:29:46 GMT",
       "sections": [
         "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-19"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "appearances": 1
+    },
+    {
+      "id": "7d57be1f46437d6a",
+      "source": "Pitchfork",
+      "headline": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+      "summary": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
+      "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+      "canonical_url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame",
+      "image": "https://media.pitchfork.com/photos/6b2565c6895cb77a873055dc/master/pass/Lou-Reed.jpeg",
+      "published": "Fri, 18 Dec 2026 20:46:03 +0000",
+      "sections": [
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-19"
