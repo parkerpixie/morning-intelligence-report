@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T13:58:27.637427+00:00",
+  "generated_at": "2026-12-23T15:14:58.567440+00:00",
   "edition_count": 161,
   "story_count": 9977,
   "stories": [
@@ -91,6 +91,25 @@
       "published": "Wed, 23 Dec 2026 09:57:01 GMT",
       "sections": [
         "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "50d3954eb49b7d54",
+      "source": "BBC US & Canada",
+      "headline": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+      "published": "Wed, 23 Dec 2026 14:58:02 GMT",
+      "sections": [
+        "must-know"
       ],
       "report_dates": [
         "2026-12-23"
@@ -217,7 +236,7 @@
     },
     {
       "id": "ba1c635d5e96dd80",
-      "source": "Dane County",
+      "source": "Madison Local",
       "headline": "UW-Madison calls passage of Protect College Sports Act 'significant step forward' - Channel 3000",
       "summary": "UW-Madison calls passage of Protect College Sports Act 'significant step forward' Channel 3000",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXk2RTczRkJSNDNsWURmQjRrY1Q1dURRY1RrV29HbElIMGhkZ0k2Tno2NDBwZG1iZ19MNWd0RU93MWxzcUJLQ1dyQnI1ZC1DTkVtX3JpZEZCcHlmOTRjbU8xMi05ZVQyRlpvYnBjZWRLYWJWekw2am02by1ZaDIwQm8tOGVjbjY4TGpISDh4alF0RElabl9od29feElfVk05VzAtYi1rT0RzRHF3cHlRaU5SYXRfNDU5NmZvQWJwdHRBN21kcFp6MEktV1RmN3VuNk50ejV5b0psOHZGNXRzRjZZTDliUUFaVjlRcV92SjJTN2JO?oc=5",
@@ -334,25 +353,6 @@
       "appearances": 2
     },
     {
-      "id": "0736d1d3e893cf0d",
-      "source": "Reuters",
-      "headline": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Reuters",
-      "summary": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4",
-      "image": "",
-      "published": "Wed, 23 Dec 2026 07:59:34 GMT",
-      "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
       "id": "87fb72a103555838",
       "source": "Ars Technica",
       "headline": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
@@ -411,33 +411,14 @@
       "appearances": 2
     },
     {
-      "id": "845ef86cc9add421",
-      "source": "BBC Technology",
-      "headline": "Tech Life",
-      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
-      "published": "Tue, 22 Dec 2026 22:30:00 GMT",
-      "sections": [
-        "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
-      "id": "ad2adfb6f1e6288c",
-      "source": "Taylor Alert",
-      "headline": "Taylor Swift’s choreographer awkwardly addresses pregnancy rumors: ‘I can’t really speak to it’ - Entertainment Weekly",
-      "summary": "Taylor Swift’s choreographer awkwardly addresses pregnancy rumors: ‘I can’t really speak to it’ Entertainment Weekly",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjgtNUhZbTdUcnFWbi1NUER4d3JjVlN5c1RVS2FFOTNRYnMwMkMzSzlrWlJGVW9uU0dFelg2RHdYUVN2RVlELVJSaDVCR0szOGF0SVlGYjB2UkhFa1pQTDBNckk3Mld4WVB3bDVjeDJqclNzd1dhZW9Kd0NMdTFnclRnWQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjgtNUhZbTdUcnFWbi1NUER4d3JjVlN5c1RVS2FFOTNRYnMwMkMzSzlrWlJGVW9uU0dFelg2RHdYUVN2RVlELVJSaDVCR0szOGF0SVlGYjB2UkhFa1pQTDBNckk3Mld4WVB3bDVjeDJqclNzd1dhZW9Kd0NMdTFnclRnWQ",
+      "id": "79acd5195904644f",
+      "source": "Taylor Fashion",
+      "headline": "Taylor Swift Has a Subtle Mrs. Claus Moment While Supporting Travis Kelce at His Pre-Christmas Game - Harper's BAZAAR",
+      "summary": "Taylor Swift Has a Subtle Mrs. Claus Moment While Supporting Travis Kelce at His Pre-Christmas Game Harper's BAZAAR",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLVNlcG1YRndfVU10bU50RXg0aUYzZUpMRmdjekdEYXJhaldsT3NJSW9la2NSN1ZnaWZ1NHpodnFDQUFkaTJaUjhDQjBzMXh0MXVQWGJwOExRWVl1UTJaNTF2WFliX2x6aWcwNmsxdVZpX3VKVzBOU3UxTFl6YTMxbVpHdmNwY3dJVTlrT2lIZWdUelFDTzZsS2t5RUZGTTNtWTNEREkxVFdER0ZqRDVxRmY3VlpjUXM5cG1fVU1HY01mXy1oUkE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLVNlcG1YRndfVU10bU50RXg0aUYzZUpMRmdjekdEYXJhaldsT3NJSW9la2NSN1ZnaWZ1NHpodnFDQUFkaTJaUjhDQjBzMXh0MXVQWGJwOExRWVl1UTJaNTF2WFliX2x6aWcwNmsxdVZpX3VKVzBOU3UxTFl6YTMxbVpHdmNwY3dJVTlrT2lIZWdUelFDTzZsS2t5RUZGTTNtWTNEREkxVFdER0ZqRDVxRmY3VlpjUXM5cG1fVU1HY01mXy1oUkE",
       "image": "",
-      "published": "Tue, 22 Dec 2026 23:52:40 GMT",
+      "published": "Tue, 22 Dec 2026 14:58:00 GMT",
       "sections": [
         "entertainment"
       ],
@@ -489,6 +470,25 @@
       "appearances": 1
     },
     {
+      "id": "4e4ef27d6e6ed3c2",
+      "source": "BBC US & Canada",
+      "headline": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4400/live/2a300160-fede-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "Wed, 23 Dec 2026 12:54:11 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
       "id": "1abcfb423264a812",
       "source": "BBC World",
       "headline": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
@@ -509,7 +509,7 @@
     },
     {
       "id": "f8f9f9d7e0065d8c",
-      "source": "BBC US & Canada",
+      "source": "BBC Entertainment",
       "headline": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
       "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
       "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
@@ -518,6 +518,44 @@
       "published": "Tue, 22 Dec 2026 22:37:13 GMT",
       "sections": [
         "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "2cd832cb8d3d319a",
+      "source": "Reuters",
+      "headline": "PODCAST: Red Cross HQ, Anthropic's AI agents, UN caretaker and Clint Eastwood - Reuters",
+      "summary": "PODCAST: Red Cross HQ, Anthropic's AI agents, UN caretaker and Clint Eastwood Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUx0M0prdkFtY2xUYWpkQ0p1R0s0by0zRDVpci1kZ1AtZzBfaTU0eTFFdXVRY1NVQkJub0VObHI2TTlpejJsVUNaSVVmajlEVEtLRGFXMElBbXY5LXlSQ0dzdERVd1E5TXdSeE5ES0dKSFBBT2hFZjBJWktBdWJoRmJQaUZ3S0RMUzNvSXBMT3hRd253YXZISmdJYXVtSVNLNkdMeWtabW9mdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUx0M0prdkFtY2xUYWpkQ0p1R0s0by0zRDVpci1kZ1AtZzBfaTU0eTFFdXVRY1NVQkJub0VObHI2TTlpejJsVUNaSVVmajlEVEtLRGFXMElBbXY5LXlSQ0dzdERVd1E5TXdSeE5ES0dKSFBBT2hFZjBJWktBdWJoRmJQaUZ3S0RMUzNvSXBMT3hRd253YXZISmdJYXVtSVNLNkdMeWtabW9mdw",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 13:08:58 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "714a521dc9614e74",
+      "source": "Smithsonian",
+      "headline": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
+      "summary": "An unconventional study conducted at a three-day summer music festival in the Netherlands offers fresh clues about mosquito attraction",
+      "url": "https://www.smithsonianmag.com/smart-news/party-hard-get-bitten-mosquitoes-seem-to-favor-festivalgoers-who-let-loose-by-drinking-beer-smoking-weed-and-sharing-beds-180990104/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/party-hard-get-bitten-mosquitoes-seem-to-favor-festivalgoers-who-let-loose-by-drinking-beer-smoking-weed-and-sharing-beds-180990104",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/o9fN3mHuHP5qXofOJZayQkQTHrE=/420x240/filters:focal(1250x839:1251x840)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dc/aa/dcaa2f86-8785-4c95-bdce-ea00961544e6/lowlands.jpg",
+      "published": "Wed, 23 Dec 2026 15:00:00 +0000",
+      "sections": [
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-23"
@@ -537,6 +575,25 @@
       "published": "Wed, 23 Dec 2026 10:59:03 GMT",
       "sections": [
         "must-know"
+      ],
+      "report_dates": [
+        "2026-12-23"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "appearances": 1
+    },
+    {
+      "id": "4dc849b99a6db5b8",
+      "source": "BBC Health",
+      "headline": "NHS waiting list is wrecking my life - I may have to go abroad for treatment again",
+      "summary": "The health minister has expressed \"frustration\" that the NHS waiting list has increased again.",
+      "url": "https://www.bbc.co.uk/news/articles/cx30g18d7p49o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cx30g18d7p49o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78a8/live/8d8bd340-fedb-11f1-b462-6bbda1ac84cb.jpg",
+      "published": "Wed, 23 Dec 2026 14:23:11 GMT",
+      "sections": [
+        "wellbeing"
       ],
       "report_dates": [
         "2026-12-23"
@@ -641,6 +698,26 @@
       "appearances": 1
     },
     {
+      "id": "7d57be1f46437d6a",
+      "source": "Pitchfork",
+      "headline": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+      "summary": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
+      "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+      "canonical_url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame",
+      "image": "https://media.pitchfork.com/photos/6b2565c6895cb77a873055dc/master/pass/Lou-Reed.jpeg",
+      "published": "Fri, 18 Dec 2026 20:46:03 +0000",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-23",
+        "2026-12-19"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "appearances": 2
+    },
+    {
       "id": "e63daf09413d6a99",
       "source": "Good News Network",
       "headline": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
@@ -679,16 +756,16 @@
       "appearances": 1
     },
     {
-      "id": "6591f75775846678",
-      "source": "Good News Network",
-      "headline": "Human Jawbone Found on the Beach Believed to Belong to Viking",
-      "summary": "A dog walker found a human jawbone washed up on a beach—and it’s thought to have belonged to a Viking. David Shand was strolling along the east side of the coastal stream known as the Dunnet Burn when he saw a mandible with five teeth sitting on the sand. The 66-year-old was walking at the",
-      "url": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
-      "canonical_url": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking",
+      "id": "6ca6a83cb8363008",
+      "source": "Search Engine Land",
+      "headline": "How to interpret Google’s SEO advice before acting on it - Search Engine Land",
+      "summary": "How to interpret Google’s SEO advice before acting on it Search Engine Land",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOUZhUnVaQWk3SjZCWjFPSFlDR0F3bWZNRnlhU2x0RFhxZzFLb0V6OGFsc1g1ODVtM2VJbFltNDdTZkNmNWZzMlAyakZITGpoWWJJU05EZVUtZG4yY2xYYm5WVDBEMmwySXBYV25VOGh0N2VPc2dCN0NQTm44OEd4amFaVlAydFFzbjhn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOUZhUnVaQWk3SjZCWjFPSFlDR0F3bWZNRnlhU2x0RFhxZzFLb0V6OGFsc1g1ODVtM2VJbFltNDdTZkNmNWZzMlAyakZITGpoWWJJU05EZVUtZG4yY2xYYm5WVDBEMmwySXBYV25VOGh0N2VPc2dCN0NQTm44OEd4amFaVlAydFFzbjhn",
       "image": "",
-      "published": "Sun, 20 Dec 2026 22:08:26 +0000",
+      "published": "Wed, 23 Dec 2026 15:00:00 GMT",
       "sections": [
-        "wonderful"
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-23"
@@ -727,25 +804,6 @@
       "published": "2026-12-22T17:54:35-05:00",
       "sections": [
         "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
-      "id": "8acb618a551eab02",
-      "source": "Search Engine Land",
-      "headline": "Google clarifies how Performance Max channel prioritization budget caps work - Search Engine Land",
-      "summary": "Google clarifies how Performance Max channel prioritization budget caps work Search Engine Land",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVzZHSE9RdE5MY0RKa2lxVXVEVkp6YVE5aTlpbW5Xb2RMRGwzQkM2T2FsTTZQUE51aVp4OUxmT0VNN3BhZWZENEdPWFV0eUhfbFNCazBzdGxkeEwycUl2R2lOMjZfNUV0SE9McS04c0FOZGtSMUIyNF8yQnliSkNQdDJObjdjRlJZUVhmVFRBRC1tNjhTclprZ2hGY1JiZE9KLWw5TlpnMzN1TVRCX0ZNVWlB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVzZHSE9RdE5MY0RKa2lxVXVEVkp6YVE5aTlpbW5Xb2RMRGwzQkM2T2FsTTZQUE51aVp4OUxmT0VNN3BhZWZENEdPWFV0eUhfbFNCazBzdGxkeEwycUl2R2lOMjZfNUV0SE9McS04c0FOZGtSMUIyNF8yQnliSkNQdDJObjdjRlJZUVhmVFRBRC1tNjhTclprZ2hGY1JiZE9KLWw5TlpnMzN1TVRCX0ZNVWlB",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 17:55:55 GMT",
-      "sections": [
-        "work-marketing"
       ],
       "report_dates": [
         "2026-12-23"
@@ -909,25 +967,6 @@
       "appearances": 1
     },
     {
-      "id": "96f8620a25cf06ef",
-      "source": "Variety",
-      "headline": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
-      "summary": "Donald Trump is remembering Clint Eastwood, the Hollywood icon who died Dec. 22 at 96 years old, albeit not in the traditional way. The U.S. president took to his Truth Social page Tuesday night to share a clip of Eastwood’s infamous speech at the 2012 Republican convention, where he spoke to an empty chair representing",
-      "url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
-      "canonical_url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393",
-      "image": "https://variety.com/wp-content/uploads/2026/12/The-U.S.-Hosts-The-G20-Leaders-Summit-In-Doral-Florida-CinemaCon-2015-CinemaCon-And-Warner-Bros.-Pictures-Present-The-Legend-Of-Cinema-Luncheon-A-Salute-To-Clint-Eastwood-1000.jpg",
-      "published": "Wed, 23 Dec 2026 06:34:32 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
       "id": "9ee04b44a42baf1b",
       "source": "BBC Entertainment",
       "headline": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
@@ -966,25 +1005,23 @@
       "appearances": 1
     },
     {
-      "id": "cb7a77a84970bedc",
-      "source": "Behavioral Health",
-      "headline": "Deals tracker: CentraCare to acquire Mille Lacs Health System - Modern Healthcare",
-      "summary": "Deals tracker: CentraCare to acquire Mille Lacs Health System Modern Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE",
+      "id": "07924bff7dfd91f9",
+      "source": "Medical Xpress",
+      "headline": "Decoding the neuroscience of chronic itch in atopic dermatitis - Medical Xpress",
+      "summary": "Decoding the neuroscience of chronic itch in atopic dermatitis Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONzFJWVpqUjFxbng1aWljU2xTam0tLWpfZ1JjVkRiN2dKMThKQVBTMFQ2S3RJVlYyeFF0dDhvZGZVYWhlc1JCWXpVYkJwbEdXUkFCYmFaTGJHMWdXTWJ0akN1ZHptaTB4bUJCT1RwNEVMWkZvbGRrekdLMXo3VXRoY2VjMFFTT2pMRHRpeElhUGR2Vlc5UXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONzFJWVpqUjFxbng1aWljU2xTam0tLWpfZ1JjVkRiN2dKMThKQVBTMFQ2S3RJVlYyeFF0dDhvZGZVYWhlc1JCWXpVYkJwbEdXUkFCYmFaTGJHMWdXTWJ0akN1ZHptaTB4bUJCT1RwNEVMWkZvbGRrekdLMXo3VXRoY2VjMFFTT2pMRHRpeElhUGR2Vlc5UXc",
       "image": "",
-      "published": "Wed, 23 Dec 2026 11:16:23 GMT",
+      "published": "Wed, 23 Dec 2026 14:40:05 GMT",
       "sections": [
         "wellbeing"
       ],
       "report_dates": [
-        "2026-12-23",
-        "2026-12-17",
-        "2026-10-30"
+        "2026-12-23"
       ],
-      "first_seen": "2026-10-30",
+      "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "appearances": 3
+      "appearances": 1
     },
     {
       "id": "f8e94aaba2db776a",
@@ -997,25 +1034,6 @@
       "published": "Tue, 22 Dec 2026 15:36:40 GMT",
       "sections": [
         "animals"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
-      "id": "2998f8a545dded0d",
-      "source": "Variety",
-      "headline": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise ‘One of the Greatest Stars of All Time’",
-      "summary": "Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he “ever set foot in America, I knew Clint Eastwood.” “I was a teenager in Austria, lifting weights and dreaming, and there he was on the",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
-      "canonical_url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371",
-      "image": "https://variety.com/wp-content/uploads/2026/11/Clint-Eastwood-The-Good-The-Bad-and-the-Ugly.jpg",
-      "published": "Wed, 23 Dec 2026 02:56:45 +0000",
-      "sections": [
-        "entertainment"
       ],
       "report_dates": [
         "2026-12-23"
@@ -1044,16 +1062,16 @@
       "appearances": 1
     },
     {
-      "id": "dcc3bb78174806bb",
-      "source": "Associated Press",
-      "headline": "China warns of countermeasures if US proceeds with AI export controls passed by Congress - AP News",
-      "summary": "China warns of countermeasures if US proceeds with AI export controls passed by Congress AP News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ",
+      "id": "2bf9fbe53d700063",
+      "source": "Mongabay",
+      "headline": "Caribbean fish conservation must look beyond reefs (commentary) - Mongabay",
+      "summary": "Caribbean fish conservation must look beyond reefs (commentary) Mongabay",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONVZ4MnVlQ2dPUnloV2VwVHF2RHdXd1NpSWlLQl82UU1NaktzTlZOOVFqc2JkUXMxVzhPRHlObXBuS05RMS16eUFVdlZTMDdPYjVKbllONC1SVVBOdU8wZXczUHFNb1FIVU9KYmhWVng1VmhRYUdWVHFPME5QLW5XVTZqODR2SVoxZlA4OFJTbzhkcGhQTElGOXF2NU3SAaIBQVVfeXFMUGI0WGthdXFlOEdtWW5udU41YlJtcEdRWmQzOGlXVk9UV29jN09rdTBabTBTOG1PNlU3R3lrT1FGaGFlbE9tSU9xVnExQS1nQTJNdldGLWYzWlpCSURpRTVfQjc5YjQtdmItTWRFSVBlLWkwWGJsR0ZtQXlJQWlrWTRabmlkYmNNN3NIRzdBNXhjbGVEVXhYdk5ZWGk0R0daSTdR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONVZ4MnVlQ2dPUnloV2VwVHF2RHdXd1NpSWlLQl82UU1NaktzTlZOOVFqc2JkUXMxVzhPRHlObXBuS05RMS16eUFVdlZTMDdPYjVKbllONC1SVVBOdU8wZXczUHFNb1FIVU9KYmhWVng1VmhRYUdWVHFPME5QLW5XVTZqODR2SVoxZlA4OFJTbzhkcGhQTElGOXF2NU3SAaIBQVVfeXFMUGI0WGthdXFlOEdtWW5udU41YlJtcEdRWmQzOGlXVk9UV29jN09rdTBabTBTOG1PNlU3R3lrT1FGaGFlbE9tSU9xVnExQS1nQTJNdldGLWYzWlpCSURpRTVfQjc5YjQtdmItTWRFSVBlLWkwWGJsR0ZtQXlJQWlrWTRabmlkYmNNN3NIRzdBNXhjbGVEVXhYdk5ZWGk0R0daSTdR",
       "image": "",
-      "published": "Tue, 22 Dec 2026 22:56:00 GMT",
+      "published": "Mon, 21 Dec 2026 22:52:47 GMT",
       "sections": [
-        "quick-scan"
+        "animals"
       ],
       "report_dates": [
         "2026-12-23"
@@ -1073,25 +1091,6 @@
       "published": "Tue, 22 Dec 2026 21:20:17 GMT",
       "sections": [
         "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-23"
-      ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "appearances": 1
-    },
-    {
-      "id": "4605e3937b46eca5",
-      "source": "Audubon",
-      "headline": "Birds Across the World Are Shapeshifting—and Scientists Aren’t Sure Why - National Audubon Society",
-      "summary": "Birds Across the World Are Shapeshifting—and Scientists Aren’t Sure Why National Audubon Society",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2pZTVQ1WXdaRG1sN0U1OXhpT2x2TXBNUGJwTnZHeGlrMUNBd2l6Z1A0cXczYUxXc3RQWjJTNkFQNG5aSjFodGdWSHpEUVNWempZRElnVU5kZ2REQ2dCRkIyMXV6eFRzOG5IZWtfTUVzU01JUEtIZW5kOVBxdHhsU0huVlphaEl3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2pZTVQ1WXdaRG1sN0U1OXhpT2x2TXBNUGJwTnZHeGlrMUNBd2l6Z1A0cXczYUxXc3RQWjJTNkFQNG5aSjFodGdWSHpEUVNWempZRElnVU5kZ2REQ2dCRkIyMXV6eFRzOG5IZWtfTUVzU01JUEtIZW5kOVBxdHhsU0huVlphaEl3",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 21:00:04 GMT",
-      "sections": [
-        "animals"
       ],
       "report_dates": [
         "2026-12-23"
@@ -1121,9 +1120,9 @@
     },
     {
       "id": "9db8da8ad3c73f31",
-      "source": "BBC US & Canada",
-      "headline": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "source": "BBC World",
+      "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
@@ -1196,14 +1195,14 @@
       "appearances": 1
     },
     {
-      "id": "55b66261d1a29d03",
-      "source": "Audubon",
-      "headline": "2026 Recap: Top Wins for Birds and Conservation in South Carolina - National Audubon Society",
-      "summary": "2026 Recap: Top Wins for Birds and Conservation in South Carolina National Audubon Society",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3o3UW8tZjMxV1V0TUNaMHdZaXA3Ymloekp4b3laa01MY1lnMHNxR3BOcktQYm1rRnhCS0hSYTdnV1BTMUlqMmpoN3UwaVhvZ2lYaFJzdkowRkhPMzZ2WjhPNnZWSjBKWEt0V3BzT05fR3hmYVRLbHFmM000clc2VlQwbDZ2bjJjaFNKY2hvVlQ2b0FwNWdWTkgwOFRrOHk2S1hn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3o3UW8tZjMxV1V0TUNaMHdZaXA3Ymloekp4b3laa01MY1lnMHNxR3BOcktQYm1rRnhCS0hSYTdnV1BTMUlqMmpoN3UwaVhvZ2lYaFJzdkowRkhPMzZ2WjhPNnZWSjBKWEt0V3BzT05fR3hmYVRLbHFmM000clc2VlQwbDZ2bjJjaFNKY2hvVlQ2b0FwNWdWTkgwOFRrOHk2S1hn",
+      "id": "fd70370e03f71dea",
+      "source": "Associated Press",
+      "headline": "A Beirut Christmas tree was torched as Hezbollah supporters block roads - FOX 56 News",
+      "summary": "A Beirut Christmas tree was torched as Hezbollah supporters block roads FOX 56 News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXZkcUx3bDJDQjJvUG5ITjFZZjYyT0gxUFEzalM2eXFnNXRYM2VTZHB5X043WDd0UDVndHkyUUxXWXNvckRrNVhZeEJ2d0tXMUFrNUs0ZlVENk5SWk9GSW9XdTBxNzR4THVjOWNoZHkwT0JJWHBkSFU5MUluREhfRDNaS2Q1aVlqRUxEOGdud3ZDZG9xSVR2d2dOWE4xSnhZNVNFOWVfTmNoQ0lOd1NWdVFxOW0weC1RRWM5TmdsbzDSAcYBQVVfeXFMUGZWVGFhVDlCVzd4WkhsVklNZ3Nka25zQ3ZlRHBVbTNTOW91V2pjblpud3RVRkZHTmZpMC1hbVZ6OUZ2T2MxeHVFbHVmc1hxMjdqYUQxUHpaaXl6elJPR3RNWWdiY2ZWN0pnX3ZvWF9uZE5VZ3cyTHgzWkVqbmxfTkx1eHRWT0NQR2lIX0xVaGJhaDEwWDh5QnltaUs1dGlqN01EdjdDUjg1M3B5X0JKVHJNaFhBa0xQMUlaZW9tbWNjUVFvMzNB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXZkcUx3bDJDQjJvUG5ITjFZZjYyT0gxUFEzalM2eXFnNXRYM2VTZHB5X043WDd0UDVndHkyUUxXWXNvckRrNVhZeEJ2d0tXMUFrNUs0ZlVENk5SWk9GSW9XdTBxNzR4THVjOWNoZHkwT0JJWHBkSFU5MUluREhfRDNaS2Q1aVlqRUxEOGdud3ZDZG9xSVR2d2dOWE4xSnhZNVNFOWVfTmNoQ0lOd1NWdVFxOW0weC1RRWM5TmdsbzDSAcYBQVVfeXFMUGZWVGFhVDlCVzd4WkhsVklNZ3Nka25zQ3ZlRHBVbTNTOW91V2pjblpud3RVRkZHTmZpMC1hbVZ6OUZ2T2MxeHVFbHVmc1hxMjdqYUQxUHpaaXl6elJPR3RNWWdiY2ZWN0pnX3ZvWF9uZE5VZ3cyTHgzWkVqbmxfTkx1eHRWT0NQR2lIX0xVaGJhaDEwWDh5QnltaUs1dGlqN01EdjdDUjg1M3B5X0JKVHJNaFhBa0xQMUlaZW9tbWNjUVFvMzNB",
       "image": "",
-      "published": "Tue, 22 Dec 2026 22:21:12 GMT",
+      "published": "Wed, 23 Dec 2026 12:41:22 GMT",
       "sections": [
         "animals"
       ],
@@ -1215,16 +1214,16 @@
       "appearances": 1
     },
     {
-      "id": "2741d2a3311a7f4f",
-      "source": "Associated Press",
-      "headline": "2026 Arizona Midterm Election Results - AP News",
-      "summary": "2026 Arizona Midterm Election Results AP News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv",
+      "id": "19f0a7d9a77f3e89",
+      "source": "Good News Network",
+      "headline": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+      "summary": "Every December, a package from Naples, Florida, arrives for each of Toni Tuttle’s nine great-grandchildren. Inside is a Christmas ornament she stitched by hand, one of about 129 the 102-year-old has made for them over 22 years. Her family calls her Mimmie. The great-grandkids, now ages four to 22, are spread across four states: New",
+      "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+      "canonical_url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren",
       "image": "",
-      "published": "Wed, 23 Dec 2026 08:54:27 GMT",
+      "published": "Wed, 23 Dec 2026 14:00:12 +0000",
       "sections": [
-        "must-know"
+        "wonderful"
       ],
       "report_dates": [
         "2026-12-23"
@@ -1262,7 +1261,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdec/live/4a536210-01ab-11f1-9972-d3f265c101c6.jpg",
       "published": "Tue, 22 Dec 2026 19:03:06 GMT",
       "sections": [
-        "wellbeing"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-23"
@@ -5847,25 +5846,6 @@
       "appearances": 1
     },
     {
-      "id": "7d57be1f46437d6a",
-      "source": "Pitchfork",
-      "headline": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
-      "summary": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
-      "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
-      "canonical_url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame",
-      "image": "https://media.pitchfork.com/photos/6b2565c6895cb77a873055dc/master/pass/Lou-Reed.jpeg",
-      "published": "Fri, 18 Dec 2026 20:46:03 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-19"
-      ],
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "appearances": 1
-    },
-    {
       "id": "2499c2d287ba0ec0",
       "source": "Audubon",
       "headline": "Local Counts, Big Picture: Counting Birds at Great Salt Lake’s Bear River Migratory Bird Refuge - National Audubon Society",
@@ -8400,6 +8380,26 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "appearances": 1
+    },
+    {
+      "id": "cb7a77a84970bedc",
+      "source": "Behavioral Health",
+      "headline": "Deals tracker: MultiCare to acquire Astria hospital - Modern Healthcare",
+      "summary": "Deals tracker: MultiCare to acquire Astria hospital Modern Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 11:06:46 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-17",
+        "2026-10-30"
+      ],
+      "first_seen": "2026-10-30",
+      "last_seen": "2026-12-17",
+      "appearances": 2
     },
     {
       "id": "1806adeba9f00b9d",
