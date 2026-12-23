@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-22.json",
-  "report_date": "2026-12-22",
-  "generated_at": "2026-12-22T17:59:31.386798+00:00",
-  "edition_count": 160,
+  "latest": "data/archive/2026-12-23.json",
+  "report_date": "2026-12-23",
+  "generated_at": "2026-12-23T13:56:37.098687+00:00",
+  "edition_count": 161,
   "editions": [
+    {
+      "report_date": "2026-12-23",
+      "generated_at": "2026-12-23T13:56:37.098687+00:00",
+      "path": "data/archive/2026-12-23.json",
+      "top_story": {
+        "source": "NPR",
+        "headline": "Trump upended education in America. What can a new Congress do about it?",
+        "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+        "image": "assets/images/clementine-madison-morning.webp"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-22",
       "generated_at": "2026-12-22T17:59:31.386798+00:00",
