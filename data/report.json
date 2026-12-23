@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T16:39:56.477073+00:00",
-  "generated_at_local": "2026-12-23T10:39:56.477073-06:00",
+  "generated_at": "2026-12-23T17:55:15.322297+00:00",
+  "generated_at_local": "2026-12-23T11:55:15.322297-06:00",
   "report_date": "2026-12-23",
   "top_story": {
     "source": "NPR",
@@ -18,6 +18,14 @@
       "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
       "published": "Tue, 22 Dec 2026 20:04:03 GMT"
+    },
+    {
+      "source": "Ars Technica",
+      "headline": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+      "published": "Tue, 22 Dec 2026 23:14:44 +0000"
     },
     {
       "source": "Reuters",
@@ -66,14 +74,6 @@
       "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
       "image": "",
       "published": "Tue, 22 Dec 2026 19:30:06 +0000"
-    },
-    {
-      "source": "BBC World",
-      "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-      "published": "Wed, 23 Dec 2026 10:54:54 GMT"
     }
   ],
   "sections": {
@@ -193,20 +193,20 @@
         "published": "Wed, 23 Dec 2026 07:14:37 -0500"
       },
       {
+        "source": "Associated Press",
+        "headline": "AP Interview: California's Newsom says LA wildfires changed his approach to Trump - News4JAX",
+        "summary": "AP Interview: California's Newsom says LA wildfires changed his approach to Trump News4JAX",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMWJWcXFYMks0R1Q1blFJRTRXQ0NtUjZkcjYwVk1MZHM2d1NZOE50RS1tVXdtek9Pc2kweHdwUlZjbHRHbGI0eWluc0VlYjMwb0tZdU45WVZqb0dVd3gxOWxJbkpJdnFjQkVlWURteTlUdzhWWE1SS1pHR0J2ak56NVhaTS05NWlUUGNrcDJvNFlOejBUX3VJOXBwd0ltU21lREVwUXphSExhY3F1OEFocWFWTUFRTEJxWWdMVFplc2t3M1p1UFJRMzV3?oc=5",
+        "image": "",
+        "published": "Wed, 23 Dec 2026 11:54:13 GMT"
+      },
+      {
         "source": "NPR",
         "headline": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
         "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
         "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
         "image": "",
         "published": "Wed, 23 Dec 2026 06:41:43 -0500"
-      },
-      {
-        "source": "BBC US & Canada",
-        "headline": "Why are tensions high between the US and Cuba right now?",
-        "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-        "published": "Wed, 23 Dec 2026 14:58:02 GMT"
       }
     ],
     "ai-tech": [
@@ -217,6 +217,14 @@
         "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
         "published": "Wed, 23 Dec 2026 09:57:01 GMT"
+      },
+      {
+        "source": "Ars Technica",
+        "headline": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+        "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+        "published": "Wed, 23 Dec 2026 17:22:03 +0000"
       },
       {
         "source": "BBC World",
@@ -259,14 +267,6 @@
         "published": "Wed, 23 Dec 2026 11:32:59 GMT"
       },
       {
-        "source": "Ars Technica",
-        "headline": "NASA schedules emergency spacewalks for space station due to thermal issue",
-        "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-        "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
-        "published": "Tue, 22 Dec 2026 23:14:44 +0000"
-      },
-      {
         "source": "AI News",
         "headline": "Microsoft, OpenAI and Anthropic pitch AI rules before Democrats take Congress - Cryptopolitan",
         "summary": "Microsoft, OpenAI and Anthropic pitch AI rules before Democrats take Congress Cryptopolitan",
@@ -283,6 +283,22 @@
         "url": "https://martech.org/where-should-your-next-marketing-dollar-go/",
         "image": "https://martech.org/wp-content/uploads/2026/04/investment-chart-coins-graph-hand-with-marker-800x450.png",
         "published": "Wed, 23 Dec 2026 13:38:00 +0000"
+      },
+      {
+        "source": "Search Engine Land",
+        "headline": "Google Ads replaces Smart campaigns with Performance Max for new campaigns - Search Engine Land",
+        "summary": "Google Ads replaces Smart campaigns with Performance Max for new campaigns Search Engine Land",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPczcwcm9CTFdlams0bnlBbnZDbWJvcnFtYVdXd2NmbVAwcDVFVHFDQ21PN2RYZVlsYmVxeXEwVWRxM25kdlozTEpKcndEUjFEVktnVlAyX3BpZl9sRzZLR3E3OWEwOTVuUWxCYmhoWS1hdXJDa2tJc0ZRR0RIXzFXd0JYWG96elNXbnc2anFZemMzUHF3MFZVUkhmRDg1NVFkLWVmbEQ4TzQxa3FnVFZZ?oc=5",
+        "image": "",
+        "published": "Wed, 23 Dec 2026 17:31:23 GMT"
+      },
+      {
+        "source": "B2B Marketing Ops",
+        "headline": "Business Travel Finishes Stronger Than Expected, Growth to Continue in 2027: GBTA - Demand Gen Report",
+        "summary": "Business Travel Finishes Stronger Than Expected, Growth to Continue in 2027: GBTA Demand Gen Report",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaXJqUTJtWWhnT1RYQmgwc2JlRGpBMVpDODhPaGJBOWZPWklmVmtsY1VvX2huaUFvZ2FHMkpVTTRONURtSGU2ck5BUDVaV0d1dUcyTndDV0stbWs4X3RYVDc3cGR5RWZmakNZdGRXMklpRmpfRl9BR1VfSDUwMUhYclAtcnFaNjVmbFNQMGx1VzZKck5jZnJSN2I0VTRtZDFxSzg4czhRMGctTXpYNVBxZ0o5VWFXVzAxNGNTWjl5OTFGMGxrLTlER0RaM0Vhc1FiZzB6T0dRQ083V0E?oc=5",
+        "image": "",
+        "published": "Wed, 23 Dec 2026 17:05:05 GMT"
       },
       {
         "source": "Search Engine Land",
@@ -323,22 +339,6 @@
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGd2dFJsUVhoeER2QmlvTktQbVhOMkp5RExRclJoTjRRYmxGbHRJVkk2VnJKd1FQYkM3TlN5emhYM0R6MVM2R2gzU1FYT3pYZG0xb0Q0V3hlZGdNTlJtQmJNWkdBSjdIZ25WckM5WnpGZ1BXb21iQWkzaDA0NE03dnl0eHBuQzBlOWNOeDV3?oc=5",
         "image": "",
         "published": "Tue, 22 Dec 2026 23:40:46 GMT"
-      },
-      {
-        "source": "Customer Data",
-        "headline": "Bridging the Healthcare Marketing Divide Through Omnichannel Strategy - ADWEEK",
-        "summary": "Bridging the Healthcare Marketing Divide Through Omnichannel Strategy ADWEEK",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN3UteE82dTFXQm5qWGI2cXBYWFhOWlJLa055LW94bHF5ajBmNmxoV0djVHUzSjNwb21rQmRMWVdNTnVTWmtGeHdkcHFFTXN6aURrTTd6RG1UXzd3R1JWcjJjRnA5WmZjQVBFNk9hT2lKLVZJRmlLZWV1eFVEbzlqVnZ3WXByMDZkS28wXzhhazZka0w5SlN0TzU1U3lCbnhmSVYwT29FR2VUd21KSUE?oc=5",
-        "image": "",
-        "published": "Tue, 22 Dec 2026 21:20:17 GMT"
-      },
-      {
-        "source": "B2B Marketing Ops",
-        "headline": "Amazon’s Instinct Deal Exposes The Line Between Shopping And Buying - Forrester",
-        "summary": "Amazon’s Instinct Deal Exposes The Line Between Shopping And Buying Forrester",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckRZN0x6V2pHWTQ2LUNjcGJ1TWRibFVVckRqNG5ndkV1N1RMOEdobDk5Y2hhYy1xQmZuQml6QVJncGZsQnpyT0wyTmNqYjBVOVN3eHdGQzhGMXF0RXFBWG1ZM21SbjJWYTBVc1hubHVHNGlrUElVRzJPaVdtUnJxVmxGdzhjX1pQd1ktRDgzRG1xWWhFLTVQWUNESnZZU3k1?oc=5",
-        "image": "",
-        "published": "Tue, 22 Dec 2026 21:01:02 GMT"
       }
     ],
     "wellbeing": [
@@ -392,19 +392,19 @@
       },
       {
         "source": "NPR",
-        "headline": "Psychedelics are nearing FDA approval, but strict limits could remain",
-        "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-        "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+        "headline": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+        "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
         "image": "",
-        "published": "Wed, 23 Dec 2026 05:00:00 -0500"
+        "published": "Wed, 23 Dec 2026 06:41:34 -0500"
       },
       {
-        "source": "Medical Xpress",
-        "headline": "Decoding the neuroscience of chronic itch in atopic dermatitis - Medical Xpress",
-        "summary": "Decoding the neuroscience of chronic itch in atopic dermatitis Medical Xpress",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONzFJWVpqUjFxbng1aWljU2xTam0tLWpfZ1JjVkRiN2dKMThKQVBTMFQ2S3RJVlYyeFF0dDhvZGZVYWhlc1JCWXpVYkJwbEdXUkFCYmFaTGJHMWdXTWJ0akN1ZHptaTB4bUJCT1RwNEVMWkZvbGRrekdLMXo3VXRoY2VjMFFTT2pMRHRpeElhUGR2Vlc5UXc?oc=5",
+        "source": "MIT Technology Review",
+        "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+        "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
         "image": "",
-        "published": "Wed, 23 Dec 2026 14:40:05 GMT"
+        "published": "Wed, 23 Dec 2026 17:00:00 +0000"
       }
     ],
     "entertainment": [
@@ -450,11 +450,11 @@
       },
       {
         "source": "Variety",
-        "headline": "Ming-Na Wen to be Honored by Society of Voice Arts and Sciences — Film News in Brief",
-        "summary": "The Society of Voice Arts and Sciences will honor Ming-Na Wen with the 2027 Voice Arts Legacy Award in recognition of her career and work. Wen has been a trailblazer for Asian American representation in Hollywood during her career, which spans film, television, animation and iconic characters and franchises. The original speaking voice of Disney’s",
-        "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-22-2026-1236983296/",
-        "image": "https://variety.com/wp-content/uploads/2026/12/Ming-Na-Wen-Photo-Credit-The-Riker-Brothers.jpg",
-        "published": "Wed, 23 Dec 2026 13:00:00 +0000"
+        "headline": "No One Loved Clint Eastwood Like France: Thierry Fremaux, Claude Lelouch and More Hail a ‘Man of His Time’",
+        "summary": "It took Clint Eastwood to knock France’s presidential race off the news cycle. The country has been mourning the Hollywood legend, who died Tuesday at 96, as if it had lost one of its own. Revered as a true icon in France, Eastwood was championed by local critics as an auteur long before Hollywood caught",
+        "url": "https://variety.com/2026/film/global/france-clint-eastwood-thierry-fremaux-claude-lelouch-cannes-1236983755/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/IMG_3591.jpg",
+        "published": "Wed, 23 Dec 2026 17:33:57 +0000"
       },
       {
         "source": "BBC Entertainment",
@@ -475,12 +475,52 @@
     ],
     "animals": [
       {
+        "source": "Ars Technica",
+        "headline": "Roku's home screen is recommending Fox apps following acquisition",
+        "summary": "Users can opt out of recommendations.",
+        "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+        "published": "Wed, 23 Dec 2026 17:20:38 +0000"
+      },
+      {
         "source": "Associated Press",
-        "headline": "AP Interview: California’s Newsom says LA wildfires changed his approach to Trump - FOX 56 News",
-        "summary": "AP Interview: California’s Newsom says LA wildfires changed his approach to Trump FOX 56 News",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkJZVEZlVzltOHBVU3R3RzYyR2oxMXhOTUdndHhkSWxmX21KeVhVeS1Wc1NIbzJsamZIVDQzUkUwRFQ1QzEteXp4OHYwZ01DVVBmemlJdXZ5ZnBQYkpMQThrY19jTGFFbmlHY3N0U25qRWhaYlpGYldRb2xrYkwtNnYxeV8xNWxhcnR1V3JVTW91bEIwS1o2YklvR1QzVDk5N0ZsblNjRmFCeEJyTGZtdXlBcnIxZHltMW1NYVVUMEdQMmhUaElTTjBn0gHPAUFVX3lxTFBLblFNc3J6V1VYZ2E5Wm00Q29jWG5nVURNa2hkZGJ2TnlDN0dGd2tTVmxUNElfeVNINUk3NlRjWV9qY21yX2RGVS1xQTdjM01tdF8wb1FXeDR0alpiX0JPSGk5a0FuVlgyLXJsNUVJQmtKUVpuNHRFVFNkdTU3UW9UTXMyQkVkdE50MlAtSEFTRUV1S0xTajlYblRxeTUtMjRmbXBNWF9sRkx3THlmZDBlOVRRanFDcVlobmhuNVRqYWIxdWR1Q3NKQ0JxUlZncw?oc=5",
+        "headline": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire - FOX 56 News",
+        "summary": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire FOX 56 News",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ2xuWmVFdE8tb2pkR3lfandoQXlwM3VQdzgxYVllYVRWYlluZUxoVDc1bXhJOUQzeW1uX2tybl80cDNiVXdDM3lrRV96RzNCYnJtQ0l3TUI2ZDh2YzFyenRJTHZNMWZ1VGJ1Uk5mNmRfc1FhUGZheUd0RW5tMS0tQ1YzWmdwd3FQZnhMRFNGNnRvaEoyYnpoZ0lNOTdTOURGdXBINWFoWG9PSE5tcnhnLWVVZmk0V1JEdzZFQ3owOG1wOGNmMnRCN1JmQzhlYzdwNXdJbHFNdnfSAd4BQVVfeXFMTXpqVmVNZnliM0hNLXJWNnNRRDRrYThjX1doUXFreEVIWEJJcEFrWmFuRjI0Z2QxakoyT3Qta2xqY1JCUVZ0Vk9ibElHUEE2N1RaSjVaT21DMkZNUVRVYjFGRU1LUmdHUkk1eUlZYTJuckhBdkIzcEdRendseEpyeHdyU21FY2pWT1JPNnBoN1Z1N2FEb1F0Q0ktNDhOTWxrbzdvUUxscnhxTWc3QnkwRW9xc09RYjdHUU03UVgyRW9TQmRMeGNfWjVab2Q4VkpMc1ppOFZnbFgwR3RNdXBR?oc=5",
         "image": "",
-        "published": "Wed, 23 Dec 2026 11:54:13 GMT"
+        "published": "Wed, 23 Dec 2026 12:41:56 GMT"
+      },
+      {
+        "source": "Animals",
+        "headline": "Christmas decorations can pose hidden risks for wildlife, rescue group warns - WestCentralOnline",
+        "summary": "Christmas decorations can pose hidden risks for wildlife, rescue group warns WestCentralOnline",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFA3aWZjcGJGRTFSS2dnZ2xBbWs1ZU1SaW9JOFFBaHp5VU5XbFRteGNnOTN3NTYxUl9sQUUzUHdtT190MXhYckFON294SFF4QVFJbVpQcy1LN3ZiaFBvZTl5VF94b3ZVSUtxVWtXd2RyOXQxb2JmTkNrQTV1ZnROUTJSSE9JaURBenZnU3hFbXlYaHYzek1ieU9RZnU4ZTFIaEZfakZrVFpwQnl3Y29rZ01ORjM?oc=5",
+        "image": "",
+        "published": "Wed, 23 Dec 2026 13:34:13 GMT"
+      },
+      {
+        "source": "Audubon",
+        "headline": "119th Congress Closes with Bipartisan Wins for Birds and Habitat - National Audubon Society",
+        "summary": "119th Congress Closes with Bipartisan Wins for Birds and Habitat National Audubon Society",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPalREWl9MdXc2Nl9vVC11YkpxenBBZTdfZ2d1WFdVMWtiR0ZfQ1BKUWs5bC0zZVNKUWVMajUyZy1QZVdyTHd1MTlwMlVfc0hBdmFVQ09CbjZwVlJvcWpudnlnak55TFpSVjFKTVlKUmpUQUJ5QnpKY3ZHTFBfOVA2a3JNYlFMS0JJcW1oNw?oc=5",
+        "image": "",
+        "published": "Wed, 23 Dec 2026 17:03:03 GMT"
+      },
+      {
+        "source": "Smithsonian Animals",
+        "headline": "The National Zoo’s Photographers Pick Their Favorite Photos of 2026 - Smithsonian Magazine",
+        "summary": "The National Zoo’s Photographers Pick Their Favorite Photos of 2026 Smithsonian Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYlZjcjN1QXhGLVJlbFBnWEJEYzc1U2hWVDZiZGM4cWxhaEVOem9GT1dIT2JGYkh5ekwtYlZBeTU3R1U0MkRyNHNrdGlKa2hjTGZQaTd0Vnd1MlJEbFUxcHJwQzJVSTlHallNdERqNlY5MDRFNnViMkFBWnFDNXJ2TUtXaldQSUVNMEkxbHBsd1VMTGY4Z2VDMEgxel9BeXdINkhLUTk0eUlvdEJZWkZaa09ITUdHNnFhVlhJZVh4RUZZLWZNeTVuaC1jREg5MHc3THJzeHVXUWpJRjhsaWNxTVg4QlQzRmpqdW8zV3gxR3U?oc=5",
+        "image": "",
+        "published": "Wed, 23 Dec 2026 17:00:00 GMT"
+      },
+      {
+        "source": "Animals",
+        "headline": "Shrinking forests heighten human-wildlife conflict, endanger biodiversity - Business Standard",
+        "summary": "Shrinking forests heighten human-wildlife conflict, endanger biodiversity Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTlVmcUtjWldiN1V4MzlDZ0c1emtMSm5SdHFvWlpZYkdWazlnSHBDbmlnOW0yZlNTU1lCWjJxUjVmeVZ0RU1waW1ORDU3dlNGNlJMOERVeE1TTHNFMFkxem8wUnpBY2VLWHVHd1BING5acFJyLV93ZFVfT0VMNmk5OUNOMmw5NmJDam1PeUQxcHVGdGI4XzBLdFA2cFdJY00yZ3pjV0cxSHo0OERqS0FLOEVpcE1SWXREQ0d6akZmZ2M2M3dob0kyVVlrSV9vSl9GVU0xbnJfdDJ0aWZz0gHiAUFVX3lxTE0xaExTdzc4MzVYUnZYeUpKQWdWZEJEUFdpeXFhaU9xT2M2ZlA0YzZLaml5Z2t4RkZwUXo5WEFfYXlJMURqdkVvRXllTzNZWEFkOFp5NUI2Yzljc1Q4MTg0ZzBjZFNFZUNrLVZhSFJ4MnBLQWMwcjNTU2pZSTc0RWFaT0QzLU9OZlNNQl9wN2JROHMtdDJFZFhQaVZCUkpUdVNPMGJHUmJMeG1kZTRSQWFBN3dWTW11ZEg0amVpZ0VrQ0hYTng3NGdnUDREZ0VWV1hoaDc1OHBoTzh6dGNjN2syMkE?oc=5",
+        "image": "",
+        "published": "Wed, 23 Dec 2026 16:41:56 GMT"
       },
       {
         "source": "Animals",
@@ -491,52 +531,12 @@
         "published": "Wed, 23 Dec 2026 16:01:07 GMT"
       },
       {
-        "source": "Associated Press",
-        "headline": "A Beirut Christmas tree was torched as Hezbollah supporters block roads - FOX 56 News",
-        "summary": "A Beirut Christmas tree was torched as Hezbollah supporters block roads FOX 56 News",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXZkcUx3bDJDQjJvUG5ITjFZZjYyT0gxUFEzalM2eXFnNXRYM2VTZHB5X043WDd0UDVndHkyUUxXWXNvckRrNVhZeEJ2d0tXMUFrNUs0ZlVENk5SWk9GSW9XdTBxNzR4THVjOWNoZHkwT0JJWHBkSFU5MUluREhfRDNaS2Q1aVlqRUxEOGdud3ZDZG9xSVR2d2dOWE4xSnhZNVNFOWVfTmNoQ0lOd1NWdVFxOW0weC1RRWM5TmdsbzDSAcYBQVVfeXFMUGZWVGFhVDlCVzd4WkhsVklNZ3Nka25zQ3ZlRHBVbTNTOW91V2pjblpud3RVRkZHTmZpMC1hbVZ6OUZ2T2MxeHVFbHVmc1hxMjdqYUQxUHpaaXl6elJPR3RNWWdiY2ZWN0pnX3ZvWF9uZE5VZ3cyTHgzWkVqbmxfTkx1eHRWT0NQR2lIX0xVaGJhaDEwWDh5QnltaUs1dGlqN01EdjdDUjg1M3B5X0JKVHJNaFhBa0xQMUlaZW9tbWNjUVFvMzNB?oc=5",
-        "image": "",
-        "published": "Wed, 23 Dec 2026 12:41:22 GMT"
-      },
-      {
         "source": "Smithsonian",
         "headline": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
         "summary": "Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados",
         "url": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/",
         "image": "https://th-thumbnailer.cdn-si-edu.com/N6OBI-QtW6j40QF92t-AT37ZUW0=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/29/5f293eb8-4f12-4407-ac83-1c74e6e5c7af/smithsonian_feature_images_38.png",
         "published": "Fri, 18 Dec 2026 19:36:48 +0000"
-      },
-      {
-        "source": "Animals",
-        "headline": "He broke his leg while rescuing a sloth bear; Rajasthan wildlife rescuer Jaskaran Meena has helped save a - The Times of India",
-        "summary": "He broke his leg while rescuing a sloth bear; Rajasthan wildlife rescuer Jaskaran Meena has helped save a The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQVE9ReG95YUlzeEZ5V3lmcWNENHhXNzhnbzRkR00xWHVYaWI1UHRWb0RIa3NSd05VMWU4QTdZS0V1dy1MM05QdmhmZllval9DN3E3U283SGxSTmVuUTBoUzV6ZDZWVlB3OF9yTmdtRE1Td05wQkxXLU1vdFM0aUhCejIzVlY3cTJVNlNBbHF3aExJbXRBNldDZWV1V3ZqMmFZVkdIRUxXTE1hM21ma19aenVTdEpDRlREVjdLeS1YT0RjMUpkMXF6X2lFQzEycGxzbnRmN3JrbTZrOXZjbW5RM0NmY3FScVJFMTNZSDQ1d2MwZlpQYlpFeGRMdEs0Z04wVUN2VUZ3RkZ2X3M3cmZPUkFRZFZSa01LWk0wcFNMQjQ2eG9CZzI3QUUwMFlWcGllV09RVWtXRmNxU2l6cEpkNmJXcUlicVhNdUhUU0NBWFlNbWvSAdgCQVVfeXFMTWd3MVlBQ0pjNEhvLVVYUUhLZUVLNTlVX05Jd1ZWaVAyNDducUl3YzY0LXM3cTQwN3JmdzkxRFozZWtiMTd4Rzg4ZmZIUmlfS2RKWWNNMkFTUE1QU0dmd1VzSUNLNl81RmYzZlFjb252U05DVlJSWlBGbnJqS3NfXzhIa0IxVlBDNmdUcjFWUEMtVFZHcTdTbjViT0lLMXEzdFhSaWZ3NzdHcmxfcjh1RTdVSHBOZTRkSnRSTGRIR1pXbFUxS095UVdhekxHLUk5TXppQ252VVBFaXBta19oT0pOM0c0MXZia3hNLUZMRjJYeTdBZEJMNDA1WEw1aUV4b0VFalZBUkFONjB1SElGWVU2U2h1c3lwZDJyZzVOYUZmSW5GaXVBNV9QUlhwSFRsVG1pTkZoTFBzVEY4aTRBU3drQjNBdGE2dVprTmJLdUhOZmd3THlPTTI?oc=5",
-        "image": "",
-        "published": "Wed, 23 Dec 2026 09:49:00 GMT"
-      },
-      {
-        "source": "Animals",
-        "headline": "Andhra Pradesh Forest Department rescues 257 animals in 10 months under HANUMAN project - The Hindu",
-        "summary": "Andhra Pradesh Forest Department rescues 257 animals in 10 months under HANUMAN project The Hindu",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdWEtb2VnVnJmSzk3WmxDNGhBVHNYaHJSTllKZHo4WWpuMnZ3THRhZldWWDdPY2dMLW50Z0hpUHNfc3Q4eGpxa0dvdHdlRjRUYl9HUUt3bjJNSTB0RllDYkpQLW9QWHd2dW9vREFzVEExdVdSd1J6ZFlBTElHTHlCdGs2Sm03V1ZYSmx6TlE1SEFXRTFDMV9KbGNfNjFHejRESVVKby13WHlNMmxJUE01cWNXMV9jOXFSck5QaWt2X0NOTEYyUFVULTVPdzdYQkVLbUJVSUFaRzhfNDJydDF4ZjFyNU9wUFk2WTdKNEV0RnhnNnpsMTFnMXd30gH6AUFVX3lxTFB1YS1vZWdWcmZLOTdabEM0aEFUc1hoclJOWUpkejhZam4ydndMdGFmV1ZYN09jZ0wtbnRnSGlQc19zdDh4anFrR290d2VGNFRiX0dRS3duMk1JMHRGWUNiSlAtb1BYd3Z1b29EQXNUQTF1V1J3UnpkWUFMSUdMeUJ0azZKbTdXVlhKbHpOUTVIQVdFMUMxX0psY182MUd6NERJVUpvLXdYeU0ybElQTTVxY1cxX2M5cVJyTlBpa3ZfQ05MRjJQVVQtNU93N1hCRUttQlVJQVpHOF80MnJ0MXhmMXI1T3BQWTZZN0o0RXRGeGc2emwxMWcxd3c?oc=5",
-        "image": "",
-        "published": "Wed, 23 Dec 2026 08:32:20 GMT"
-      },
-      {
-        "source": "Audubon",
-        "headline": "2026 Recap: Top Wins for Birds and Conservation in South Carolina - National Audubon Society",
-        "summary": "2026 Recap: Top Wins for Birds and Conservation in South Carolina National Audubon Society",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3o3UW8tZjMxV1V0TUNaMHdZaXA3Ymloekp4b3laa01MY1lnMHNxR3BOcktQYm1rRnhCS0hSYTdnV1BTMUlqMmpoN3UwaVhvZ2lYaFJzdkowRkhPMzZ2WjhPNnZWSjBKWEt0V3BzT05fR3hmYVRLbHFmM000clc2VlQwbDZ2bjJjaFNKY2hvVlQ2b0FwNWdWTkgwOFRrOHk2S1hn?oc=5",
-        "image": "",
-        "published": "Tue, 22 Dec 2026 22:21:12 GMT"
-      },
-      {
-        "source": "Mongabay",
-        "headline": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi - Mongabay",
-        "summary": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi Mongabay",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDgyd1ViUWFFNXNMZ0xYZm5VSllob21OOTFxa3k5aW8yaHZMYUZQT3I5eF9ZZnZhOFVZcXJhYU1JclJhdzlYRV9Qd0JsX2FqSEV4OV9iOWZwNEpfOGNhNUphYWh6QnZpZW91c01jbFR4Z1R4akF1YjFmLUx2V3NHa2RCdXpmaVh1ak5sb2Y4c1o3YWJXX0RxVTVLQU8zd01DTVRIVHVQbVMxZWtxWmtZLTY1d0Z5bThYaGI3ajFmNjVuMzJVUHByVdIBzgFBVV95cUxQWVEtNzgxRXozckpjdzE4SGJielJLbDN0Mm1INGg1ekxEQnJyc2tGWXlzQjk2TEZON0VkM05wVmdlY3E1U1BES0F0U29BY2JTNHB5dDBkc1k2cndWQUxfTW42MWtSbUZKU21OeW14b0JLRmZEdXE4MkhiQ2x4bmQyQ3hwbGZzdEgtLUNLajBDcGlXQS05cVEtTzJMcjZCNUw0NERKS1FsU0Z6SnZkNTV4WlNDNlhxMVBfLWxjSlpHdXBxWVdRbzNQWXVieVY0UQ?oc=5",
-        "image": "",
-        "published": "Wed, 23 Dec 2026 03:12:50 GMT"
       }
     ],
     "wonderful": [
