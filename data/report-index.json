@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-23.json",
-  "report_date": "2026-12-23",
-  "generated_at": "2026-12-23T17:55:15.322297+00:00",
-  "edition_count": 161,
+  "latest": "data/archive/2026-12-24.json",
+  "report_date": "2026-12-24",
+  "generated_at": "2026-12-24T13:59:33.253482+00:00",
+  "edition_count": 162,
   "editions": [
+    {
+      "report_date": "2026-12-24",
+      "generated_at": "2026-12-24T13:59:33.253482+00:00",
+      "path": "data/archive/2026-12-24.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+        "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-23",
       "generated_at": "2026-12-23T17:55:15.322297+00:00",
