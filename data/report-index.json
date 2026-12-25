@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-24.json",
-  "report_date": "2026-12-24",
-  "generated_at": "2026-12-24T17:47:32.688896+00:00",
-  "edition_count": 162,
+  "latest": "data/archive/2026-12-25.json",
+  "report_date": "2026-12-25",
+  "generated_at": "2026-12-25T13:57:22.032211+00:00",
+  "edition_count": 163,
   "editions": [
+    {
+      "report_date": "2026-12-25",
+      "generated_at": "2026-12-25T13:57:22.032211+00:00",
+      "path": "data/archive/2026-12-25.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+        "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+        "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-24",
       "generated_at": "2026-12-24T17:47:32.688896+00:00",
