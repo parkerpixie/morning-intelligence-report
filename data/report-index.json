@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-26.json",
-  "report_date": "2026-12-26",
-  "generated_at": "2026-12-26T16:52:27.965278+00:00",
-  "edition_count": 164,
+  "latest": "data/archive/2026-12-27.json",
+  "report_date": "2026-12-27",
+  "generated_at": "2026-12-27T13:28:21.331153+00:00",
+  "edition_count": 165,
   "editions": [
+    {
+      "report_date": "2026-12-27",
+      "generated_at": "2026-12-27T13:28:21.331153+00:00",
+      "path": "data/archive/2026-12-27.json",
+      "top_story": {
+        "source": "Reuters",
+        "headline": "Presidential election, in Belgrade - The Lufkin Daily News",
+        "summary": "Presidential election, in Belgrade The Lufkin Daily News",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOODdNcFJFY2E5bjg0VVc5Zmw5OFJKN0VmX2RSTm5YMzRHNlpIWnk3SmwxT01DeFlfemM3WXdLcXBhTWI5UmUxbGpodHdyX1AyYy1VYlo0TUNVa3dXTzFYMl9xOWNpTmtRanF0X1BWaU1XZ0RkODVVNVMzNEFhTmZ2ZDNpbFFGMzRiYjg0TEdmYnpCTGJwMjQzanlRa2dOdFFoMWd3SDZRSGZjQmo2cTRhUXVWTk9LSktiVzlZendPRU85S3dLaVRTODZhVQ?oc=5",
+        "image": "assets/images/clementine-madison-morning.webp"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-26",
       "generated_at": "2026-12-26T16:52:27.965278+00:00",
