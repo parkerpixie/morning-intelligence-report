@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-27.json",
-  "report_date": "2026-12-27",
-  "generated_at": "2026-12-27T17:24:17.603113+00:00",
-  "edition_count": 165,
+  "latest": "data/archive/2026-12-28.json",
+  "report_date": "2026-12-28",
+  "generated_at": "2026-12-28T16:50:45.382076+00:00",
+  "edition_count": 166,
   "editions": [
+    {
+      "report_date": "2026-12-28",
+      "generated_at": "2026-12-28T16:50:45.382076+00:00",
+      "path": "data/archive/2026-12-28.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "Serbia's student-led movement declares victory in presidential election",
+        "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      "story_count": 68,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-27",
       "generated_at": "2026-12-27T17:24:17.603113+00:00",
