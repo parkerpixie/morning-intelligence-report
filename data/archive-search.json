@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T15:59:00.718099+00:00",
+  "generated_at": "2026-12-29T17:19:15.242522+00:00",
   "edition_count": 167,
-  "story_count": 10343,
+  "story_count": 10340,
   "stories": [
     {
       "id": "15b0c6722305421a",
@@ -43,25 +43,6 @@
       "appearances": 1
     },
     {
-      "id": "14cac0e4f742fa82",
-      "source": "NPR",
-      "headline": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
-      "summary": "Former New Orleans Saint player Steve Gleason is defying the odds of ALS, collaborating with leading musicians on a new album celebrating life and the city he loves.",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
-      "canonical_url": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 04:44:50 -0500",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
       "id": "db8e1bc240b36bc4",
       "source": "Wisconsin Public Radio",
       "headline": "Wisconsin advocates say Medicaid expansion isn’t dead — but it will look different",
@@ -91,64 +72,6 @@
       "published": "Tue, 29 Dec 2026 08:11:52 GMT",
       "sections": [
         "animals"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
-      "id": "3be78b8277662034",
-      "source": "BBC Health",
-      "headline": "What it's like to work the Christmas shift - by those on the NHS front line",
-      "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg",
-      "published": "Fri, 25 Dec 2026 00:06:55 GMT",
-      "sections": [
-        "wellbeing"
-      ],
-      "report_dates": [
-        "2026-12-29",
-        "2026-12-25"
-      ],
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "appearances": 2
-    },
-    {
-      "id": "34241b8835bab14b",
-      "source": "Animals",
-      "headline": "What It Takes to Rescue Thousands of Pets Under Russian Drone Fire on Ukraine's Front Lines - UNITED24 Media",
-      "summary": "What It Takes to Rescue Thousands of Pets Under Russian Drone Fire on Ukraine's Front Lines UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdHZkaVc4b211aUtmVDdhRThQTEtaN0RieHlxemdXbVRuNmVoOTJSX3FSTGRqdFhEcThVQUUwUEhWNC1Ybkp6enBxR0lRTnRBY0VhVGJtdFBYQnpwYTA0M2FzWm51TG41aWlPd2FMTnN0QWhOY3dPNjhFdGVHYWxNM215U2NrTGxqa054anNaakh6MTZINnpKc2dFcHdWMFFQaGNTTGV3Qk9WbEdGd2Y4T2V5dG16VUJSa3JpY2NnTl9wR2FLdmZSajFKdGZnWWpOSlZBd0FmN3FYcC1Yb0M4UmlNbTQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdHZkaVc4b211aUtmVDdhRThQTEtaN0RieHlxemdXbVRuNmVoOTJSX3FSTGRqdFhEcThVQUUwUEhWNC1Ybkp6enBxR0lRTnRBY0VhVGJtdFBYQnpwYTA0M2FzWm51TG41aWlPd2FMTnN0QWhOY3dPNjhFdGVHYWxNM215U2NrTGxqa054anNaakh6MTZINnpKc2dFcHdWMFFQaGNTTGV3Qk9WbEdGd2Y4T2V5dG16VUJSa3JpY2NnTl9wR2FLdmZSajFKdGZnWWpOSlZBd0FmN3FYcC1Yb0M4UmlNbTQ",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 09:00:00 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
-      "id": "827896f64d0c7570",
-      "source": "Adweek",
-      "headline": "Week of Dec. 14 Evening News Ratings: CBS Evening News Grows in Both Categories - ADWEEK",
-      "summary": "Week of Dec. 14 Evening News Ratings: CBS Evening News Grows in Both Categories ADWEEK",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmw3OFhtcHdZSzI2YXZXbGprS0VEQ1Z1cVdGaENZb3B6NjhIYWZHMjc5WFk0aUFfSjNiYmZsNjB2b05zUExCLU5BWTd0SFBkYXhLdzF4N1Mxb0hWVFVvWnpBbHJiWThDcEdWSW5Mcm0zdzhkcWhqQkF5RnVCSl84VVR2Yw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmw3OFhtcHdZSzI2YXZXbGprS0VEQ1Z1cVdGaENZb3B6NjhIYWZHMjc5WFk0aUFfSjNiYmZsNjB2b05zUExCLU5BWTd0SFBkYXhLdzF4N1Mxb0hWVFVvWnpBbHJiWThDcEdWSW5Mcm0zdzhkcWhqQkF5RnVCSl84VVR2Yw",
-      "image": "",
-      "published": "Mon, 28 Dec 2026 15:58:31 GMT",
-      "sections": [
-        "work-marketing"
       ],
       "report_dates": [
         "2026-12-29"
@@ -224,7 +147,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
       "published": "Tue, 29 Dec 2026 11:22:35 GMT",
       "sections": [
-        "big-story"
+        "must-know"
       ],
       "report_dates": [
         "2026-12-29"
@@ -293,6 +216,25 @@
       "appearances": 1
     },
     {
+      "id": "cc49136c7c5dc7a2",
+      "source": "BBC World",
+      "headline": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
+      "published": "Tue, 29 Dec 2026 17:09:57 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
       "id": "018c58188a239f3d",
       "source": "Good News Network",
       "headline": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
@@ -314,8 +256,8 @@
     {
       "id": "50cb95c50249c7a9",
       "source": "Associated Press",
-      "headline": "The Latest: UN to hold emergency meeting over US attack on Cuba - News4JAX",
-      "summary": "The Latest: UN to hold emergency meeting over US attack on Cuba News4JAX",
+      "headline": "The Latest: UN holds emergency meeting over US attack on Cuba - News4JAX",
+      "summary": "The Latest: UN holds emergency meeting over US attack on Cuba News4JAX",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb1JQR1JDb3NCMmdkX2JSZ05aWHdERVdOMjZNNzdmVDRFbEpSbWlvRzNROXc1TURmSURnSWxVVWJBVkkxMEVOZlhWRGlyNjBhR1dlNzFweWlWanVIUEJ5WjlPZHB3MlppUjhiTjFIVzRmQXcxU2dwMFNUS3lpRzFwUk5pb0NtMWltY2Q1Si1iNDlTNEVWTzc1aG1UWU4zM1pnd0duV1ozaw?oc=5",
       "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb1JQR1JDb3NCMmdkX2JSZ05aWHdERVdOMjZNNzdmVDRFbEpSbWlvRzNROXc1TURmSURnSWxVVWJBVkkxMEVOZlhWRGlyNjBhR1dlNzFweWlWanVIUEJ5WjlPZHB3MlppUjhiTjFIVzRmQXcxU2dwMFNUS3lpRzFwUk5pb0NtMWltY2Q1Si1iNDlTNEVWTzc1aG1UWU4zM1pnd0duV1ozaw",
       "image": "",
@@ -350,6 +292,25 @@
       "appearances": 1
     },
     {
+      "id": "83cc00bfe7b8ff9f",
+      "source": "B2B Marketing Ops",
+      "headline": "Smartsheet Launches Plugin for Google Cloud’s Gemini Agent - www.demandgenreport.com",
+      "summary": "Smartsheet Launches Plugin for Google Cloud’s Gemini Agent www.demandgenreport.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0pBMEdXNHAwbms1YTNwb0hKY1pGemhkb0YtSndSU2p1bmxLbGw5SHZ1ZFZ6YjEwN1hjdVhGX2w4WExTdzg3LUJwTWh6em0zY3JINnp6YnJFSERQR0xjWHB2aEd2M1lmd291YUF6bEl2cEZVODRHLXdMOEk3ZE9yeDdaQ3V6aHN1SWt3MEpEcVJPR2xiZTktZDVoMzJ0NW1idFBNZXpua2tNbWVyWlhhRHZkdzFQcmNkV2RTVDFB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0pBMEdXNHAwbms1YTNwb0hKY1pGemhkb0YtSndSU2p1bmxLbGw5SHZ1ZFZ6YjEwN1hjdVhGX2w4WExTdzg3LUJwTWh6em0zY3JINnp6YnJFSERQR0xjWHB2aEd2M1lmd291YUF6bEl2cEZVODRHLXdMOEk3ZE9yeDdaQ3V6aHN1SWt3MEpEcVJPR2xiZTktZDVoMzJ0NW1idFBNZXpua2tNbWVyWlhhRHZkdzFQcmNkV2RTVDFB",
+      "image": "",
+      "published": "Tue, 29 Dec 2026 17:02:40 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
       "id": "b6e9c58fef6658d4",
       "source": "BBC World",
       "headline": "Serbia's student-led movement declares victory in presidential election",
@@ -371,6 +332,44 @@
       "appearances": 2
     },
     {
+      "id": "d43fcbce5202919b",
+      "source": "Associated Press",
+      "headline": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire - AP News",
+      "summary": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw",
+      "image": "assets/images/clementine-madison-morning.webp",
+      "published": "Tue, 29 Dec 2026 15:53:00 GMT",
+      "sections": [
+        "big-story"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
+      "id": "f0232ae064b96243",
+      "source": "Animals",
+      "headline": "Running a Hobby Farm in Hawaii: Zoning, Animal, and Sales Rules You Need to Know - NewsBreak: Local News & Alerts",
+      "summary": "Running a Hobby Farm in Hawaii: Zoning, Animal, and Sales Rules You Need to Know NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRzNNTVIwMXdrVlI5clZGRjNoaUtVQXNiUnUxbHRyTm5mM3hBRGRwLUt0MGpqVE9qM21hbF9CUEd6UmZqTk5jUlE0UWdzNjl5eXk4bG5fRV9ZTTJmdWlqa2JyM2R5VTNQbkFWSFZBZ0NfekgtQjM3ZWRKSjdRaXpjZkcxdnpoajY2Q1ppQklMQTc1OGRrNHNHYUV6aXdiTnozQkpRTFEzNUNUa1VHcUVqRG5ocTVUZVFhVFo0SjJtWHVOcHM3eGNHSFkyZ3pTa0tmbk9NTlBvdWx5WEpx?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRzNNTVIwMXdrVlI5clZGRjNoaUtVQXNiUnUxbHRyTm5mM3hBRGRwLUt0MGpqVE9qM21hbF9CUEd6UmZqTk5jUlE0UWdzNjl5eXk4bG5fRV9ZTTJmdWlqa2JyM2R5VTNQbkFWSFZBZ0NfekgtQjM3ZWRKSjdRaXpjZkcxdnpoajY2Q1ppQklMQTc1OGRrNHNHYUV6aXdiTnozQkpRTFEzNUNUa1VHcUVqRG5ocTVUZVFhVFo0SjJtWHVOcHM3eGNHSFkyZ3pTa0tmbk9NTlBvdWx5WEpx",
+      "image": "",
+      "published": "Tue, 29 Dec 2026 10:06:53 GMT",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
       "id": "3e21430c2cc3a9d4",
       "source": "NPR",
       "headline": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
@@ -390,23 +389,24 @@
       "appearances": 1
     },
     {
-      "id": "d2c489824b00cc29",
-      "source": "BBC World",
-      "headline": "Putin admits Russian cruise missile entered Finnish airspace",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
-      "published": "Mon, 28 Dec 2026 20:03:17 GMT",
+      "id": "5ffa7d5d5f0cfc5f",
+      "source": "BBC US & Canada",
+      "headline": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+      "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg",
+      "published": "Fri, 25 Dec 2026 19:25:43 GMT",
       "sections": [
-        "must-know"
+        "animals"
       ],
       "report_dates": [
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-26"
       ],
-      "first_seen": "2026-12-29",
+      "first_seen": "2026-12-26",
       "last_seen": "2026-12-29",
-      "appearances": 1
+      "appearances": 2
     },
     {
       "id": "d2d435ecc0db4fdd",
@@ -466,35 +466,16 @@
       "appearances": 1
     },
     {
-      "id": "cfb054a58b859cc7",
-      "source": "AI News",
-      "headline": "OpenAI and Anthropic Face Allegations of Reducing Safety Checks - 조선일보",
-      "summary": "OpenAI and Anthropic Face Allegations of Reducing Safety Checks 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1J6MTZJNlNGRGg5MVJkWl9NbU55QTg0aVNzNS1uWF9JcDNVWnZ3bHllQU16b1JnaU9QNWxOa1h5RU9pdFp3ckc0emIwZEFSUUFpdWN2YTYydGdzWHF0dFhjbXhSWGtZWnROcWc1bllDem5pS0NwMkR5d2d4V3NzaGlBYThxaGIx?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1J6MTZJNlNGRGg5MVJkWl9NbU55QTg0aVNzNS1uWF9JcDNVWnZ3bHllQU16b1JnaU9QNWxOa1h5RU9pdFp3ckc0emIwZEFSUUFpdWN2YTYydGdzWHF0dFhjbXhSWGtZWnROcWc1bllDem5pS0NwMkR5d2d4V3NzaGlBYThxaGIx",
+      "id": "8f9e7d0ac17a9b72",
+      "source": "Adweek",
+      "headline": "News Networks Plan Mix of Festive and Introspective to Ring in 2027 - ADWEEK",
+      "summary": "News Networks Plan Mix of Festive and Introspective to Ring in 2027 ADWEEK",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTQ4QkZvRkh6NGFYOXhQQkVxREVaaWlPeW9QRXNrSnQzUER0Z0I3VEZPamIzTmllTmlvMmNaTjdmelNCV2loRDgwOUEySHhfaG82Mk5OMFBNeDN3Q2JVTGI3dWwxWi0tMWd1b1IzcDJwNGJXVzBadEtwMlhnRko0N044ZmxBQ2M?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTQ4QkZvRkh6NGFYOXhQQkVxREVaaWlPeW9QRXNrSnQzUER0Z0I3VEZPamIzTmllTmlvMmNaTjdmelNCV2loRDgwOUEySHhfaG82Mk5OMFBNeDN3Q2JVTGI3dWwxWi0tMWd1b1IzcDJwNGJXVzBadEtwMlhnRko0N044ZmxBQ2M",
       "image": "",
-      "published": "Tue, 29 Dec 2026 05:33:48 GMT",
+      "published": "Tue, 29 Dec 2026 15:00:00 GMT",
       "sections": [
-        "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
-      "id": "fe09000b7353f1d3",
-      "source": "BBC World",
-      "headline": "One dead and five injured after California Sikh temple shooting",
-      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
-      "published": "Tue, 29 Dec 2026 14:27:41 GMT",
-      "sections": [
-        "must-know"
+        "work-marketing"
       ],
       "report_dates": [
         "2026-12-29"
@@ -523,25 +504,6 @@
       "appearances": 1
     },
     {
-      "id": "eff1022193ef1a61",
-      "source": "Variety",
-      "headline": "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
-      "summary": "Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects. Filoni, who was promoted to the position from chief creative officer in January, is deeply involved with “Ahsoka,” “The Mandalorian,” and “The Book of Boba Fett,” and created the company’s",
-      "url": "https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/",
-      "canonical_url": "https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418",
-      "image": "https://variety.com/wp-content/uploads/2026/08/ahsoka.jpg",
-      "published": "Tue, 29 Dec 2026 04:16:15 +0000",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
       "id": "87cc22172dbeffa8",
       "source": "Wisconsin Public Radio",
       "headline": "New central Wisconsin recovery high school offers students a different path forward",
@@ -552,25 +514,6 @@
       "published": "Tue, 29 Dec 2026 11:00:00 +0000",
       "sections": [
         "local"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
-      "id": "ccf251e5786a100b",
-      "source": "Customer Data",
-      "headline": "NaviStone - Direct Mail Retargeting - yespress.io",
-      "summary": "NaviStone - Direct Mail Retargeting yespress.io",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE16NUtoRW82ZnJtZFlyajNZX2xMNG81ZHR2Y2VoSWlfcGI0QnNHZDkzQXRycmJjTWV6N3ZvQzJLSzRnSTQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE16NUtoRW82ZnJtZFlyajNZX2xMNG81ZHR2Y2VoSWlfcGI0QnNHZDkzQXRycmJjTWV6N3ZvQzJLSzRnSTQ",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 05:50:17 GMT",
-      "sections": [
-        "work-marketing"
       ],
       "report_dates": [
         "2026-12-29"
@@ -618,6 +561,26 @@
       "appearances": 1
     },
     {
+      "id": "6bca0a20f20cc6de",
+      "source": "Associated Press",
+      "headline": "Miami (FL) Hurricanes - AP News",
+      "summary": "Miami (FL) Hurricanes AP News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Bel9xbEQxXzZPQUh1Q2lNcDNILVZTZ2ZaTXgwX1B2bVNLaHpDQzAtMmpvYmNMZ05SU2QxWUh4dFZ0ejlUZTRUMnAzY2N1MEV4cHVRSnpKU3JaU2hx?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Bel9xbEQxXzZPQUh1Q2lNcDNILVZTZ2ZaTXgwX1B2bVNLaHpDQzAtMmpvYmNMZ05SU2QxWUh4dFZ0ejlUZTRUMnAzY2N1MEV4cHVRSnpKU3JaU2hx",
+      "image": "",
+      "published": "Tue, 29 Dec 2026 12:40:03 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-29",
+        "2026-12-21"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-29",
+      "appearances": 2
+    },
+    {
       "id": "267f93c9bc8a6427",
       "source": "Good News Network",
       "headline": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
@@ -656,16 +619,16 @@
       "appearances": 1
     },
     {
-      "id": "735f638d7979ee25",
-      "source": "Adweek",
-      "headline": "Keep the Messy Middle Human ft. Ollie’s Allison Stadd - ADWEEK",
-      "summary": "Keep the Messy Middle Human ft. Ollie’s Allison Stadd ADWEEK",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSENMVHRfWnVPVXVhQUZnem9aSGdKaXZYWVhDUF9VdHhSMF82RDl6MUhaRkpvZENvWlQ1M3JnamIzZlBCUUwyMndYQ0pfMGUwaFk1RkwtQmpVRGg1SWZKb1lGU3NYY1lQd2hrYk96UUlwUVVwdnk3ZGcyNVNKZzlwTzU4QlJXX3VXZi1kR3ZxQVJDemZELWc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSENMVHRfWnVPVXVhQUZnem9aSGdKaXZYWVhDUF9VdHhSMF82RDl6MUhaRkpvZENvWlQ1M3JnamIzZlBCUUwyMndYQ0pfMGUwaFk1RkwtQmpVRGg1SWZKb1lGU3NYY1lQd2hrYk96UUlwUVVwdnk3ZGcyNVNKZzlwTzU4QlJXX3VXZi1kR3ZxQVJDemZELWc",
+      "id": "6d0ea0aa61181529",
+      "source": "Good News Network",
+      "headline": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+      "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized swimming pools. The cumulative amount captured between November 30 and December 2 was roughly enough to meet the annual water needs of",
+      "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+      "canonical_url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms",
       "image": "",
-      "published": "Mon, 28 Dec 2026 21:30:35 GMT",
+      "published": "Sun, 27 Dec 2026 19:28:23 +0000",
       "sections": [
-        "work-marketing"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-29"
@@ -685,25 +648,6 @@
       "published": "Tue, 29 Dec 2026 15:30:00 GMT",
       "sections": [
         "local"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
-      "id": "8764c70a6fd7616d",
-      "source": "Animals",
-      "headline": "India tightens animal import rules under CITES, but questions over past acquisitions remain - Mongabay India",
-      "summary": "India tightens animal import rules under CITES, but questions over past acquisitions remain Mongabay India",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlIxOFBlU1dpOC1LdnI5WmV6X213RGFhdTJpZ1NmbUJ4LUJHbmZ5V29CRkpuMWk3OVdsM2dfMjdwVDVBdFhqdGx0N0NnRTdyZW84SFEzcFBJTGVjVmhFYWd4elVXR3BUNFE3d0xfNEtaMi1KRktQTnVhN1ZPd1VhNGZsNm1kQlZSY1V1VVlvS0NmaFVnSVFsSTg3OUtfazE1MTh6Ni1fN3FpanAwSjIzZzVGMXdJdUZQQmd0ZVdNY2hCN3ht?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlIxOFBlU1dpOC1LdnI5WmV6X213RGFhdTJpZ1NmbUJ4LUJHbmZ5V29CRkpuMWk3OVdsM2dfMjdwVDVBdFhqdGx0N0NnRTdyZW84SFEzcFBJTGVjVmhFYWd4elVXR3BUNFE3d0xfNEtaMi1KRktQTnVhN1ZPd1VhNGZsNm1kQlZSY1V1VVlvS0NmaFVnSVFsSTg3OUtfazE1MTh6Ni1fN3FpanAwSjIzZzVGMXdJdUZQQmd0ZVdNY2hCN3ht",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 04:01:45 GMT",
-      "sections": [
-        "animals"
       ],
       "report_dates": [
         "2026-12-29"
@@ -960,25 +904,6 @@
       "appearances": 1
     },
     {
-      "id": "cd63aef4f403f256",
-      "source": "Isthmus",
-      "headline": "Emily Mills - Isthmus | Madison, Wisconsin",
-      "summary": "Emily Mills Isthmus | Madison, Wisconsin",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uTDYxOEVLUWhUMmw2UTZ4ZmhxMmdUbWt6VnA2M2YxcmNaX00xb0dZWVh4eF9teXF6RGlkUXlRdkpkd0pnZ0x6WmF0MW5JZl9WYlFj?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uTDYxOEVLUWhUMmw2UTZ4ZmhxMmdUbWt6VnA2M2YxcmNaX00xb0dZWVh4eF9teXF6RGlkUXlRdkpkd0pnZ0x6WmF0MW5JZl9WYlFj",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 15:53:30 GMT",
-      "sections": [
-        "local"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
       "id": "3d3666ccb10645f3",
       "source": "Associated Press",
       "headline": "Donald Trump News: Breaking Headlines and Video on President Trump - NBC News",
@@ -1017,27 +942,6 @@
       "appearances": 1
     },
     {
-      "id": "08fc61e8b932428c",
-      "source": "BBC World",
-      "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-      "published": "Tue, 29 Dec 2026 01:41:10 GMT",
-      "sections": [
-        "must-know",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-29",
-        "2026-12-28"
-      ],
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29",
-      "appearances": 2
-    },
-    {
       "id": "27435bdddc0253d4",
       "source": "Customer Data",
       "headline": "Composable DXP: what it is, how it is built and when it pays off - Netguru",
@@ -1048,25 +952,6 @@
       "published": "Tue, 29 Dec 2026 08:47:23 GMT",
       "sections": [
         "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
-      "id": "0090ead7488fa960",
-      "source": "Wonderful News",
-      "headline": "Community Heroes of 2026: Celebrating the people who made a difference in Nebraska - KMTV 3 News Now Omaha",
-      "summary": "Community Heroes of 2026: Celebrating the people who made a difference in Nebraska KMTV 3 News Now Omaha",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVHFxZEZTYWctQTJnYVNYemRoWXhNREFfZlFnWERjYlZiV3d5UW10QTBCdkZibXJFY09mNnA1SXlWV2hUUlZCTHc3Z2hmNFhuZVprRW9MZmhFVWI1eG1iTEwwRlV4YU9IOWFST1BFbFlvMmY5YWJlWnROejNPNVpGS3liVHM5N1QyRHNKTUdKTWdUSmVjeXpNVGZGSWRvY0ZuemN2d3oyT3Foclc4TVl3bTRha2FfSmZmbld0OUdjSQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVHFxZEZTYWctQTJnYVNYemRoWXhNREFfZlFnWERjYlZiV3d5UW10QTBCdkZibXJFY09mNnA1SXlWV2hUUlZCTHc3Z2hmNFhuZVprRW9MZmhFVWI1eG1iTEwwRlV4YU9IOWFST1BFbFlvMmY5YWJlWnROejNPNVpGS3liVHM5N1QyRHNKTUdKTWdUSmVjeXpNVGZGSWRvY0ZuemN2d3oyT3Foclc4TVl3bTRha2FfSmZmbld0OUdjSQ",
-      "image": "",
-      "published": "Mon, 28 Dec 2026 15:00:00 GMT",
-      "sections": [
-        "wonderful"
       ],
       "report_dates": [
         "2026-12-29"
@@ -1093,6 +978,26 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "appearances": 1
+    },
+    {
+      "id": "a03ae2823fe66868",
+      "source": "BBC US & Canada",
+      "headline": "Bruce Willis' wife calls for US dementia registry",
+      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+      "published": "Fri, 25 Dec 2026 21:01:04 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-29",
+        "2026-12-26"
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
+      "appearances": 2
     },
     {
       "id": "a3ea9fbccebc7f18",
@@ -1133,6 +1038,64 @@
       "appearances": 1
     },
     {
+      "id": "e274ce72dcec6c6b",
+      "source": "B2B Marketing Ops",
+      "headline": "B2BMX Insights 2027 Predictions: CTM’s Erika Rollins - Demand Gen Report",
+      "summary": "B2BMX Insights 2027 Predictions: CTM’s Erika Rollins Demand Gen Report",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcENIN2I1dTdncEE5TE92dHhYV0k5Z09pRE56R0NoNkxhX05TVTJVLWlzaDFsQ0N6MUttbUkyZ1IycnNNSnY2dEpKazBaVThlc0xEQ3lXRXVodzE3SWpSSjJGWWcwR0dsOTc1cmw5R3EyUXdEVmxmSzNPU19NNENUZmpKSC12dHRYTzdZOU5qYTdkZzM0UGY3OG1sTkhFaEtMTHhlNlBTV2s?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcENIN2I1dTdncEE5TE92dHhYV0k5Z09pRE56R0NoNkxhX05TVTJVLWlzaDFsQ0N6MUttbUkyZ1IycnNNSnY2dEpKazBaVThlc0xEQ3lXRXVodzE3SWpSSjJGWWcwR0dsOTc1cmw5R3EyUXdEVmxmSzNPU19NNENUZmpKSC12dHRYTzdZOU5qYTdkZzM0UGY3OG1sTkhFaEtMTHhlNlBTV2s",
+      "image": "",
+      "published": "Tue, 29 Dec 2026 15:01:26 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
+      "id": "45578d302ba833ac",
+      "source": "Isthmus",
+      "headline": "Austin Cebulske Quartet - Isthmus | Madison, Wisconsin",
+      "summary": "Austin Cebulske Quartet Isthmus | Madison, Wisconsin",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3RyRU4wTWlMVTg1MVFSY0ZHeF84bURKalNRZGYzMU9pSmZ2Sk9adk02cFU3c0hWdF9GSEl5dTY1OEhwWlRVSmo0amwyd0E4VDRFS2wtT3NIN1RET2NORTdGZUZMbkl4M1ZST0RsQ2NKWGxDeUFEWVY4dU4ybHJwN0xiNnA3XzNRbzRXV2l3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3RyRU4wTWlMVTg1MVFSY0ZHeF84bURKalNRZGYzMU9pSmZ2Sk9adk02cFU3c0hWdF9GSEl5dTY1OEhwWlRVSmo0amwyd0E4VDRFS2wtT3NIN1RET2NORTdGZUZMbkl4M1ZST0RsQ2NKWGxDeUFEWVY4dU4ybHJwN0xiNnA3XzNRbzRXV2l3",
+      "image": "",
+      "published": "Tue, 29 Dec 2026 11:54:30 GMT",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
+      "id": "145f76001269ce3b",
+      "source": "BBC Health",
+      "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+      "published": "Sat, 26 Dec 2026 12:10:29 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-29",
+        "2026-12-26"
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
+      "appearances": 2
+    },
+    {
       "id": "6d4a61b1ed9e68be",
       "source": "Wisconsin Examiner",
       "headline": "Are California factory farms routinely skirting air pollution laws? - Wisconsin Examiner",
@@ -1143,6 +1106,25 @@
       "published": "Tue, 29 Dec 2026 09:49:45 GMT",
       "sections": [
         "local"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
+      "id": "cdf687cf643ba060",
+      "source": "Smithsonian",
+      "headline": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
+      "summary": "The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scientific inquiry",
+      "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/F09QwoSSZliCQQ5vfdCi8e50o_c=/420x240/filters:focal(2736x1824:2737x1825)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/39/87/3987f781-4468-4ea9-8c83-2dd94888ca02/pexels-shootkin-41735695.jpg",
+      "published": "Tue, 29 Dec 2026 16:38:44 +0000",
+      "sections": [
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-29"
@@ -1200,6 +1182,25 @@
       "published": "Tue, 29 Dec 2026 11:01:00 GMT",
       "sections": [
         "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
+      "id": "75e47ad12a311869",
+      "source": "Variety",
+      "headline": "A Record-Breaking Cast and a Whole Lot of Chutzpah: Inside the Making of ‘Being Heumann’",
+      "summary": "A few improv games or group vocal warm-ups might be the typical solution for a director looking to break the ice among a new cast. Siân Heder on the other hand, had something else in mind. “Alright, guys, I need you to build a sex tent,” Ruth Madeley laughingly recalled. With zero context, Madeley and",
+      "url": "https://variety.com/2026/biz/news/inside-making-of-being-heumann-casting-directors-bernard-telsey-adam-caldwell-ruth-madeley-1236976110/",
+      "canonical_url": "https://variety.com/2026/biz/news/inside-making-of-being-heumann-casting-directors-bernard-telsey-adam-caldwell-ruth-madeley-1236976110",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Adam-Caldwell-Ruth-Madeley-and-Bernard-Telsey12889.jpg",
+      "published": "Tue, 29 Dec 2026 17:00:00 +0000",
+      "sections": [
+        "entertainment"
       ],
       "report_dates": [
         "2026-12-29"
@@ -1276,25 +1277,6 @@
       "published": "Mon, 28 Dec 2026 13:21:11 +0000",
       "sections": [
         "wonderful"
-      ],
-      "report_dates": [
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "appearances": 1
-    },
-    {
-      "id": "62ec733fb3aaaa3a",
-      "source": "BBC US & Canada",
-      "headline": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
-      "summary": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.",
-      "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d0/live/829f7f80-0373-11f2-b462-6bbda1ac84cb.jpg",
-      "published": "Tue, 29 Dec 2026 15:03:20 GMT",
-      "sections": [
-        "must-know"
       ],
       "report_dates": [
         "2026-12-29"
@@ -2292,6 +2274,25 @@
       "published": "Mon, 28 Dec 2026 19:22:36 GMT",
       "sections": [
         "local"
+      ],
+      "report_dates": [
+        "2026-12-28"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "appearances": 1
+    },
+    {
+      "id": "08fc61e8b932428c",
+      "source": "BBC US & Canada",
+      "headline": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+      "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4b8/live/3046fca0-02c8-11f2-abcf-c1c05d62fe1b.jpg",
+      "published": "Mon, 28 Dec 2026 18:31:32 GMT",
+      "sections": [
+        "must-know"
       ],
       "report_dates": [
         "2026-12-28"
@@ -4531,25 +4532,6 @@
       "appearances": 2
     },
     {
-      "id": "5ffa7d5d5f0cfc5f",
-      "source": "BBC US & Canada",
-      "headline": "Rare pygmy hippo born at Virginia zoo days before Christmas",
-      "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
-      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg",
-      "published": "Fri, 25 Dec 2026 19:25:43 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-26"
-      ],
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "appearances": 1
-    },
-    {
       "id": "1d30f72f3953dd6a",
       "source": "Behavioral Health",
       "headline": "PointClickCare Outage Disrupts Nursing Home Health Records - Limapagi",
@@ -4994,25 +4976,6 @@
       "appearances": 2
     },
     {
-      "id": "a03ae2823fe66868",
-      "source": "BBC World",
-      "headline": "Bruce Willis' wife calls for US dementia registry",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
-      "published": "Fri, 25 Dec 2026 21:01:04 GMT",
-      "sections": [
-        "entertainment"
-      ],
-      "report_dates": [
-        "2026-12-26"
-      ],
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "appearances": 1
-    },
-    {
       "id": "8a3067a80dee85c4",
       "source": "Adweek",
       "headline": "Bridging the Healthcare Marketing Divide Through Omnichannel Strategy - ADWEEK",
@@ -5080,25 +5043,6 @@
       "published": "Tue, 22 Dec 2026 23:03:10 GMT",
       "sections": [
         "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-26"
-      ],
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "appearances": 1
-    },
-    {
-      "id": "145f76001269ce3b",
-      "source": "BBC Health",
-      "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
-      "published": "Sat, 26 Dec 2026 12:10:29 GMT",
-      "sections": [
-        "wellbeing"
       ],
       "report_dates": [
         "2026-12-26"
@@ -5357,6 +5301,25 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-25",
       "appearances": 2
+    },
+    {
+      "id": "3be78b8277662034",
+      "source": "BBC Health",
+      "headline": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg",
+      "published": "Fri, 25 Dec 2026 00:06:55 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-25"
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "appearances": 1
     },
     {
       "id": "937fdc68509eca03",
@@ -10132,25 +10095,6 @@
       "published": "Mon, 21 Dec 2026 16:30:38 GMT",
       "sections": [
         "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-21"
-      ],
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "appearances": 1
-    },
-    {
-      "id": "6bca0a20f20cc6de",
-      "source": "Associated Press",
-      "headline": "Miami (FL) Hurricanes - AP News",
-      "summary": "Miami (FL) Hurricanes AP News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Bel9xbEQxXzZPQUh1Q2lNcDNILVZTZ2ZaTXgwX1B2bVNLaHpDQzAtMmpvYmNMZ05SU2QxWUh4dFZ0ejlUZTRUMnAzY2N1MEV4cHVRSnpKU3JaU2hx?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Bel9xbEQxXzZPQUh1Q2lNcDNILVZTZ2ZaTXgwX1B2bVNLaHpDQzAtMmpvYmNMZ05SU2QxWUh4dFZ0ejlUZTRUMnAzY2N1MEV4cHVRSnpKU3JaU2hx",
-      "image": "",
-      "published": "Mon, 21 Dec 2026 11:09:36 GMT",
-      "sections": [
-        "must-know"
       ],
       "report_dates": [
         "2026-12-21"
