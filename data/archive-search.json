@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T14:28:47.499939+00:00",
+  "generated_at": "2026-12-30T15:35:28.027194+00:00",
   "edition_count": 168,
-  "story_count": 10404,
+  "story_count": 10409,
   "stories": [
     {
       "id": "1a4fb9f8ec3a047a",
@@ -24,16 +24,54 @@
       "appearances": 1
     },
     {
-      "id": "735bdb3b1b1a3641",
-      "source": "BBC Entertainment",
-      "headline": "Where are Banksy's Spraycation artworks five years on?",
-      "summary": "Some of the pieces created by the artist on his trip to the East Anglian coast can still be seen.",
-      "url": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cbd/live/08595020-f4cd-11f1-9328-4b2948afd13d.png",
-      "published": "Wed, 30 Dec 2026 05:22:45 GMT",
+      "id": "81743ca3b36a4f01",
+      "source": "Variety",
+      "headline": "‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties",
+      "summary": "K-pop star Rain is facing pressure from a United Nations human rights expert and Myanmar pro-democracy campaigners to pull out of a New Year’s Eve concert in Yangon, the largest city in a country where civil war has raged since the military seized power in 2021. Kelley Currie, the U.N. special rapporteur on human rights",
+      "url": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/",
+      "canonical_url": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Rain.jpg",
+      "published": "Wed, 30 Dec 2026 15:33:32 +0000",
       "sections": [
         "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
+      "id": "c82bb0194d6f99e6",
+      "source": "Wisconsin Public Radio",
+      "headline": "WPR’s 2027 EAS Schedule",
+      "summary": "WPR's Emergency Alerting System test schedule for 2027.",
+      "url": "https://www.wpr.org/news/wprs-eas-schedule",
+      "canonical_url": "https://www.wpr.org/news/wprs-eas-schedule",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 15:00:00 +0000",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
+      "id": "c16ba8e9685d2e23",
+      "source": "Wisconsin News",
+      "headline": "Wisconsin thwarted by No. 4 Trojans, 79-55 - Wisconsin Badgers",
+      "summary": "Wisconsin thwarted by No. 4 Trojans, 79-55 Wisconsin Badgers",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX3Z0V3Z5bVFITGYtREVEanVaZFNYUlh3QW1Da2t3REgtNzZLSlFqU3ZMX1YyY0ZPN1lBUzFpblN2WXcybEZHaFZMX2RiYXFoOThhUHBsTjlxeWttMWxnX2NHc1RsUVVWdmhfbzVoSXVYZGpRZnJwR3l2VHpHNWFLakxtRkpoNWN4NVhBLUY4Z3Zna08tWHYzd09pdy0?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX3Z0V3Z5bVFITGYtREVEanVaZFNYUlh3QW1Da2t3REgtNzZLSlFqU3ZMX1YyY0ZPN1lBUzFpblN2WXcybEZHaFZMX2RiYXFoOThhUHBsTjlxeWttMWxnX2NHc1RsUVVWdmhfbzVoSXVYZGpRZnJwR3l2VHpHNWFLakxtRkpoNWN4NVhBLUY4Z3Zna08tWHYzd09pdy0",
+      "image": "",
+      "published": "Tue, 29 Dec 2026 22:46:31 GMT",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-30"
@@ -166,7 +204,7 @@
       "image": "",
       "published": "Wed, 30 Dec 2026 11:24:00 +0000",
       "sections": [
-        "local"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-30"
@@ -174,27 +212,6 @@
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "appearances": 1
-    },
-    {
-      "id": "ed64a2479c49d956",
-      "source": "AI News",
-      "headline": "The executives of Anthropic, Google, Meta, OpenAI and SpaceX will go to the US Congress - Demócrata",
-      "summary": "The executives of Anthropic, Google, Meta, OpenAI and SpaceX will go to the US Congress Demócrata",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHc4TE1EelBSdW1Hb3RTSU02S1ZUV0liZXAyZm00ZlRPbE1ERHFMSXVTU3N5QjFmZGhUYzcteWVwU1dKMUxiZ1ZsVi1oWUxoMU5faUVsYjJpcjM4WnRDWmVEcnZUMldBT3d1eWs3a2M2ellxY19KTC1OSy1Ba0cxS04ydlRtYWdpYU9Bd3VoVnJmZ1pSc2FXMnZyMzdrMzdYaHQ3cE0xbUtPN3RabS1IRU9laldpRzN4X2Zvc3J30gHDAUFVX3lxTE1qWTc0RG1wdlFicE0tSkpOejlUMUw1cVBxTEFXRW4zaWVOaTI1aTFxeDhFQ2xvOEIyQTRZYTBNQ0lmT2tnaFBKVlZwQlZlcHloSFg2SFpBQjdJY0pOVm9MYjN5OER2ZEtidUNxcVRqZ3B6ZmhYN2ZPb09hcHpXajVnLTYxMDZYVEF0S1FEQmY1TFMtR2FCSVJmVTA2R1dXd3R4RkZHOTFDNUxlUVl3ZThUQVR1VmVwenh5dmtlLW9jRllSZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHc4TE1EelBSdW1Hb3RTSU02S1ZUV0liZXAyZm00ZlRPbE1ERHFMSXVTU3N5QjFmZGhUYzcteWVwU1dKMUxiZ1ZsVi1oWUxoMU5faUVsYjJpcjM4WnRDWmVEcnZUMldBT3d1eWs3a2M2ellxY19KTC1OSy1Ba0cxS04ydlRtYWdpYU9Bd3VoVnJmZ1pSc2FXMnZyMzdrMzdYaHQ3cE0xbUtPN3RabS1IRU9laldpRzN4X2Zvc3J30gHDAUFVX3lxTE1qWTc0RG1wdlFicE0tSkpOejlUMUw1cVBxTEFXRW4zaWVOaTI1aTFxeDhFQ2xvOEIyQTRZYTBNQ0lmT2tnaFBKVlZwQlZlcHloSFg2SFpBQjdJY0pOVm9MYjN5OER2ZEtidUNxcVRqZ3B6ZmhYN2ZPb09hcHpXajVnLTYxMDZYVEF0S1FEQmY1TFMtR2FCSVJmVTA2R1dXd3R4RkZHOTFDNUxlUVl3ZThUQVR1VmVwenh5dmtlLW9jRllSZw",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 18:28:29 GMT",
-      "sections": [
-        "ai-tech",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-30",
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
-      "appearances": 2
     },
     {
       "id": "27b596af699e60bd",
@@ -235,14 +252,33 @@
       "appearances": 1
     },
     {
-      "id": "123f78229d4b8116",
-      "source": "Customer Data",
-      "headline": "Tech Lab Server-Side Ad Framework Rolls Out For Publishers 12/08/2026 - MediaPost",
-      "summary": "Tech Lab Server-Side Ad Framework Rolls Out For Publishers 12/08/2026 MediaPost",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVotSkpFWG1OZS15VExxaWlMMTRBcnlXNVNMRWpiekUtR3pHQlhnbm5ya09NLXNLaU9XX3Q5Q3JuMjJZM1FvS2RvclBPV0p5Zk85NTlOWFY5VGJSZUFNYTBUOGJuV0hnVW5GeWpRMG1DdFVSYmJBSmlyb1RMaE5TYXhiM25tcHowaHR2ajVSa1N5Uy03VGYzazVXRUtRbGFXeFl6d0JjV2hHTGxHV1A2STkyckNld3ZhSnc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVotSkpFWG1OZS15VExxaWlMMTRBcnlXNVNMRWpiekUtR3pHQlhnbm5ya09NLXNLaU9XX3Q5Q3JuMjJZM1FvS2RvclBPV0p5Zk85NTlOWFY5VGJSZUFNYTBUOGJuV0hnVW5GeWpRMG1DdFVSYmJBSmlyb1RMaE5TYXhiM25tcHowaHR2ajVSa1N5Uy03VGYzazVXRUtRbGFXeFl6d0JjV2hHTGxHV1A2STkyckNld3ZhSnc",
+      "id": "f057ff396813951c",
+      "source": "Taylor Fashion",
+      "headline": "Taylor Swift’s Best Shoe Moments in 2026 [PHOTOS] - WWD",
+      "summary": "Taylor Swift’s Best Shoe Moments in 2026 [PHOTOS] WWD",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd0dUakdUMU9RSVhOaFYzY1RGczA2bTZ6aFgwQUVObm96SHlxcEUyVzJmcGtfeFpGaTRESTdxaDRpMzlNLWFNbGpYR2dOLXdzbHdxM3RuVjg4UExZaWRiMWhWLWJUYW1PcnJ5clpmcHBxN2dTYUt3SG5MZnk2ZlFlZFNkTE45S2tIWTdySmp4TF9wbV9fUy1UaVRTd3pHZkhq?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd0dUakdUMU9RSVhOaFYzY1RGczA2bTZ6aFgwQUVObm96SHlxcEUyVzJmcGtfeFpGaTRESTdxaDRpMzlNLWFNbGpYR2dOLXdzbHdxM3RuVjg4UExZaWRiMWhWLWJUYW1PcnJ5clpmcHBxN2dTYUt3SG5MZnk2ZlFlZFNkTE45S2tIWTdySmp4TF9wbV9fUy1UaVRTd3pHZkhq",
       "image": "",
-      "published": "Tue, 29 Dec 2026 19:27:18 GMT",
+      "published": "Wed, 30 Dec 2026 13:55:18 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
+      "id": "2c98695a6e37cc4e",
+      "source": "Adweek",
+      "headline": "Speaker Details - ADWEEK",
+      "summary": "Speaker Details ADWEEK",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JVy1TOFE0NG9qdEdtX3BzTkVsWkUwVVNtWTlVejZ4UEhkWGFMTkMxZWZ6UDc4SUJQZm1aaWxQSko5Z29BR25jRmhQa0dqbWlDM0h0RmFvOHhMZkR0Tm5hRHdwRDZYcHBzUEZ6aVhGRmxZbkR1?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JVy1TOFE0NG9qdEdtX3BzTkVsWkUwVVNtWTlVejZ4UEhkWGFMTkMxZWZ6UDc4SUJQZm1aaWxQSko5Z29BR25jRmhQa0dqbWlDM0h0RmFvOHhMZkR0Tm5hRHdwRDZYcHBzUEZ6aVhGRmxZbkR1",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 13:19:00 GMT",
       "sections": [
         "work-marketing"
       ],
@@ -309,46 +345,6 @@
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "appearances": 1
-    },
-    {
-      "id": "45f2612866660768",
-      "source": "Salesforce",
-      "headline": "Salesforce builds integrated customer management system for Samsonite Korea - Chosunbiz",
-      "summary": "Salesforce builds integrated customer management system for Samsonite Korea Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZY3I3WVVQenl2UE5UTTRZNlozR2VlVzVjMTczSE83YjRMODJHblNuM2p3dlh6UUVEVG9leEpTblc2d2s4QXJwQlJrb3JNTU15ekNHemF5RWlEWkRjSk9qeHhzMndXN3ROTDAxd2d6MElWYkJuaEpFWXdn0gGOAUFVX3lxTFBIaG1lY2JRR2lRcDBQSU8wRWhHekx3d1ctWEMxTmFVY1RVNTI2dFlGOVlZR3Zlc3ZtVXM4WWx1NEpiMWR0MWRzbExfdEtTVmZ6RDdfbGdWdFUzWHE4X0tTYTZpSzRUcTNVSWs5Z0h2LTQwVGUyNjg0T1NUUzFlSUo5cWJOZUxBRXZjdGdCbGc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZY3I3WVVQenl2UE5UTTRZNlozR2VlVzVjMTczSE83YjRMODJHblNuM2p3dlh6UUVEVG9leEpTblc2d2s4QXJwQlJrb3JNTU15ekNHemF5RWlEWkRjSk9qeHhzMndXN3ROTDAxd2d6MElWYkJuaEpFWXdn0gGOAUFVX3lxTFBIaG1lY2JRR2lRcDBQSU8wRWhHekx3d1ctWEMxTmFVY1RVNTI2dFlGOVlZR3Zlc3ZtVXM4WWx1NEpiMWR0MWRzbExfdEtTVmZ6RDdfbGdWdFUzWHE4X0tTYTZpSzRUcTNVSWs5Z0h2LTQwVGUyNjg0T1NUUzFlSUo5cWJOZUxBRXZjdGdCbGc",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 00:51:00 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "appearances": 1
-    },
-    {
-      "id": "d43fcbce5202919b",
-      "source": "Associated Press",
-      "headline": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire - AP News",
-      "summary": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire AP News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw",
-      "image": "assets/images/clementine-madison-morning.webp",
-      "published": "Tue, 29 Dec 2026 15:53:00 GMT",
-      "sections": [
-        "big-story",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-30",
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
-      "appearances": 2
     },
     {
       "id": "bea7d6216f2b83cd",
@@ -446,27 +442,6 @@
       "appearances": 1
     },
     {
-      "id": "87cc22172dbeffa8",
-      "source": "Wisconsin Public Radio",
-      "headline": "New central Wisconsin recovery high school offers students a different path forward",
-      "summary": "A new recovery high school in central Wisconsin is helping teenagers struggling with substance use disorders stay on track academically while building a foundation for long-term recovery. But the future of the program depends on continued funding.",
-      "url": "https://www.wpr.org/news/central-wisconsin-recovery-high-school-offers-students-different-path",
-      "canonical_url": "https://www.wpr.org/news/central-wisconsin-recovery-high-school-offers-students-different-path",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 11:00:00 +0000",
-      "sections": [
-        "local",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-30",
-        "2026-12-29"
-      ],
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
-      "appearances": 2
-    },
-    {
       "id": "9284d746f0a50d44",
       "source": "Smithsonian",
       "headline": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
@@ -486,16 +461,16 @@
       "appearances": 1
     },
     {
-      "id": "1fccf4f4c213c91c",
-      "source": "NPR",
-      "headline": "Morning news brief",
-      "summary": "Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives.",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
-      "canonical_url": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 04:43:23 -0500",
+      "id": "497a13f0d7625b33",
+      "source": "HubSpot Marketing",
+      "headline": "Model Context Protocol: How it connects AI to your CRM",
+      "summary": "Model Context Protocol (MCP) is an open standard that connects AI assistants to approved tools and data sources, such as customer relationship management (CRM) software. Instead of copying CRM data into a chat, a marketer can ask an AI assistant to retrieve information or make supported changes within its granted permissions.",
+      "url": "https://blog.hubspot.com/marketing/model-context-protocol",
+      "canonical_url": "https://blog.hubspot.com/marketing/model-context-protocol",
+      "image": "https://blog.hubspot.com/hubfs/blogbot/model-context-protocol-featured-4622260.webp",
+      "published": "Wed, 30 Dec 2026 14:50:02 GMT",
       "sections": [
-        "quick-scan"
+        "ai-tech"
       ],
       "report_dates": [
         "2026-12-30"
@@ -515,25 +490,6 @@
       "published": "Wed, 30 Dec 2026 05:13:56 GMT",
       "sections": [
         "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "appearances": 1
-    },
-    {
-      "id": "5b7b31d0f82490e8",
-      "source": "Variety",
-      "headline": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
-      "summary": "If you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight — “Is there a map somewhere, a notebook,",
-      "url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
-      "canonical_url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD042.jpg",
-      "published": "Wed, 30 Dec 2026 03:35:28 +0000",
-      "sections": [
-        "entertainment"
       ],
       "report_dates": [
         "2026-12-30"
@@ -626,7 +582,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5",
       "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV",
       "image": "",
-      "published": "Tue, 29 Dec 2026 18:51:08 GMT",
+      "published": "Tue, 29 Dec 2026 19:03:00 GMT",
       "sections": [
         "ai-tech"
       ],
@@ -695,6 +651,25 @@
       "appearances": 1
     },
     {
+      "id": "84e9331b711523fc",
+      "source": "HubSpot Marketing",
+      "headline": "How to measure ChatGPT referral traffic in HubSpot",
+      "summary": "HubSpot lets marketers measure ChatGPT referral traffic by identifying visits from the answer engine. On eligible plans, attribution reporting can also help marketers connect tracked interactions to contacts, deals, and revenue.",
+      "url": "https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic",
+      "canonical_url": "https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic",
+      "image": "https://blog.hubspot.com/hubfs/blogbot/measure-chatgpt-referral-traffic-featured-2337054.webp",
+      "published": "Wed, 30 Dec 2026 14:35:02 GMT",
+      "sections": [
+        "work-marketing"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
       "id": "b27adc0af40690b2",
       "source": "Adweek",
       "headline": "Here are TVNewser’s Top 5 Stories of 2026 - ADWEEK",
@@ -743,25 +718,6 @@
       "published": "Tue, 29 Dec 2026 13:51:11 GMT",
       "sections": [
         "animals"
-      ],
-      "report_dates": [
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "appearances": 1
-    },
-    {
-      "id": "c2b0227fd9ddbefc",
-      "source": "Reuters",
-      "headline": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-      "summary": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 22:13:28 GMT",
-      "sections": [
-        "ai-tech"
       ],
       "report_dates": [
         "2026-12-30"
@@ -906,25 +862,6 @@
       "appearances": 1
     },
     {
-      "id": "c2993aebfa55e674",
-      "source": "Wisconsin News",
-      "headline": "Eye Clinic of Wisconsin warns patients of phone scam - WSAW",
-      "summary": "Eye Clinic of Wisconsin warns patients of phone scam WSAW",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVWd4ZDZJNFRneGNISGl2cEJJT05uVkl2TUVOWkFQNUR6ZEU3UHY5SWZNRUs3aTdIN2V3STVWSTU0NFhaRmh5UHo1Yml0WFVieFdlVTY0Y1JmYUtpd0VBWTljN0xGeXl3b0ZRczJzd0dxUGtkalJpdHRHMjljMFQzdWhLMTZKdw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVWd4ZDZJNFRneGNISGl2cEJJT05uVkl2TUVOWkFQNUR6ZEU3UHY5SWZNRUs3aTdIN2V3STVWSTU0NFhaRmh5UHo1Yml0WFVieFdlVTY0Y1JmYUtpd0VBWTljN0xGeXl3b0ZRczJzd0dxUGtkalJpdHRHMjljMFQzdWhLMTZKdw",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 12:31:00 GMT",
-      "sections": [
-        "local"
-      ],
-      "report_dates": [
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "appearances": 1
-    },
-    {
       "id": "6270602dca4ee383",
       "source": "Dane County",
       "headline": "Derrick Johnson, NAACP president, to keynote 42nd annual Madison-Dane County MLK Day observance - Madison365",
@@ -942,27 +879,6 @@
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "appearances": 1
-    },
-    {
-      "id": "08fc61e8b932428c",
-      "source": "BBC World",
-      "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-      "published": "Tue, 29 Dec 2026 01:41:10 GMT",
-      "sections": [
-        "must-know",
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-30",
-        "2026-12-28"
-      ],
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
-      "appearances": 2
     },
     {
       "id": "95a76598d660337d",
@@ -1022,25 +938,6 @@
       "appearances": 1
     },
     {
-      "id": "6737a490287db46e",
-      "source": "Salesforce",
-      "headline": "Customer Centria - Enterprise Customer Engagement - yespress.io",
-      "summary": "Customer Centria - Enterprise Customer Engagement yespress.io",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOUDVtM0JnOHFfYUdTZnB5SFZTRXFIalkyYjctQTI4MnVsdGtzeXF3TDh3ajJYR3lSLTF4Y0NpWFB1Nk1OX0pNMHZOc2c?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOUDVtM0JnOHFfYUdTZnB5SFZTRXFIalkyYjctQTI4MnVsdGtzeXF3TDh3ajJYR3lSLTF4Y0NpWFB1Nk1OX0pNMHZOc2c",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 20:52:48 GMT",
-      "sections": [
-        "work-marketing"
-      ],
-      "report_dates": [
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "appearances": 1
-    },
-    {
       "id": "43df3a50d2a6be5a",
       "source": "BBC World",
       "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
@@ -1070,6 +967,25 @@
       "published": "Wed, 30 Dec 2026 01:33:11 GMT",
       "sections": [
         "must-know"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
+      "id": "06553913f10f2fc7",
+      "source": "Adweek",
+      "headline": "Corey+Emily Lend Their Cinematic Aesthetic to Stulz USA - ADWEEK",
+      "summary": "Corey+Emily Lend Their Cinematic Aesthetic to Stulz USA ADWEEK",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY2J4ZmdZYzYtYnFCNFhrbVlJMzBjM2dpWlZ2aHVUM0poTW93eGplZEtoUlBZQzlCWkxvX0NCc21UQzRLTTh5LVhQR3ZEZTU4Tk9rU2FLQ01QR2xMOUptN3M5NzAyTklKQTR5aWdmcklVbEQwRTJhZFpVY3BTT2JvWmxSY1k2U1o5N3FlTWFld21hQnlNbEVxRV9OZEdfMURxM1N6RWNQajd2d29jeUV4Y2htdVJPX056NXhGUzZWUkRZNGRjdTdaUXJaaE1VODdwUzh1Ml84QWNseXd4by1tdkpuVGZSeTND?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY2J4ZmdZYzYtYnFCNFhrbVlJMzBjM2dpWlZ2aHVUM0poTW93eGplZEtoUlBZQzlCWkxvX0NCc21UQzRLTTh5LVhQR3ZEZTU4Tk9rU2FLQ01QR2xMOUptN3M5NzAyTklKQTR5aWdmcklVbEQwRTJhZFpVY3BTT2JvWmxSY1k2U1o5N3FlTWFld21hQnlNbEVxRV9OZEdfMURxM1N6RWNQajd2d29jeUV4Y2htdVJPX056NXhGUzZWUkRZNGRjdTdaUXJaaE1VODdwUzh1Ml84QWNseXd4by1tdkpuVGZSeTND",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 02:52:00 GMT",
+      "sections": [
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-30"
@@ -1164,7 +1080,7 @@
       "image": "",
       "published": "Tue, 29 Dec 2026 18:38:20 GMT",
       "sections": [
-        "animals"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-30"
@@ -1193,6 +1109,44 @@
       "appearances": 1
     },
     {
+      "id": "92639ef865f6a12e",
+      "source": "BBC World",
+      "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg",
+      "published": "Wed, 30 Dec 2026 15:10:12 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
+      "id": "341cedabf9709dc5",
+      "source": "BBC World",
+      "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db71/live/93deaed0-0461-11f2-bf77-69cfcc2b6d8b.jpg",
+      "published": "Wed, 30 Dec 2026 15:01:36 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
       "id": "677f5b9f1ea12d4f",
       "source": "Taylor Fashion",
       "headline": "Biggest celebrity weddings of 2026 from Taylor Swift's dress to Dua Lipa's guest list - AOL.com",
@@ -1212,25 +1166,23 @@
       "appearances": 1
     },
     {
-      "id": "cdf687cf643ba060",
-      "source": "Smithsonian",
-      "headline": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
-      "summary": "The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scientific inquiry",
-      "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/",
-      "canonical_url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/F09QwoSSZliCQQ5vfdCi8e50o_c=/420x240/filters:focal(2736x1824:2737x1825)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/39/87/3987f781-4468-4ea9-8c83-2dd94888ca02/pexels-shootkin-41735695.jpg",
-      "published": "Tue, 29 Dec 2026 16:38:44 +0000",
+      "id": "8e0179717841b93b",
+      "source": "B2B Marketing Ops",
+      "headline": "B2BMX Insights 2027 Predictions: Akeneo’s Romain Fouache - www.demandgenreport.com",
+      "summary": "B2BMX Insights 2027 Predictions: Akeneo’s Romain Fouache www.demandgenreport.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY21Kb0QxMGoyYTNpSmlRdF9pY2l2d1c1OXJRUE9fbmpYRF91akFXbmRaY2xSSnc1WFVWMGpQazl0emZRU1hhNldKRHd3VGlScUFkV01UVjRfTEVjUE1SVllIeGxrSmVIU0Z1cDdPZl9ndjduXzc5bGFsRENKR1U3QmpqckNUaTJyeVU1cFdrRXZEQjZrMWhmVU9hOE5WNG1wcUNQVHc4TlNUakhwMHc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY21Kb0QxMGoyYTNpSmlRdF9pY2l2d1c1OXJRUE9fbmpYRF91akFXbmRaY2xSSnc1WFVWMGpQazl0emZRU1hhNldKRHd3VGlScUFkV01UVjRfTEVjUE1SVllIeGxrSmVIU0Z1cDdPZl9ndjduXzc5bGFsRENKR1U3QmpqckNUaTJyeVU1cFdrRXZEQjZrMWhmVU9hOE5WNG1wcUNQVHc4TlNUakhwMHc",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 15:03:20 GMT",
       "sections": [
-        "ai-tech",
-        "quick-scan"
+        "work-marketing"
       ],
       "report_dates": [
-        "2026-12-30",
-        "2026-12-29"
+        "2026-12-30"
       ],
-      "first_seen": "2026-12-29",
+      "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "appearances": 2
+      "appearances": 1
     },
     {
       "id": "e9c029719f129f59",
@@ -1252,6 +1204,25 @@
       "appearances": 1
     },
     {
+      "id": "03dbffed17da3ed8",
+      "source": "Adweek",
+      "headline": "Agency Roundup: Folio illustration and animation agency - ADWEEK",
+      "summary": "Agency Roundup: Folio illustration and animation agency ADWEEK",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObmJoRndLZk42dVpmOW9sR092c25jcU5YOVBEX1NWNGhmenlsREJxZWl3UFg3aWlhZVRseW5IRDRzRF9pc08zcUo1TlhKUWczdVlLaFV2N2F0MS1zQUxMM3laQTBYWkpWNjNfeUpmcFV0N3BfRWlkOVFoYXFzNGQ0T1JsTTk3dFk0MmxuZzF0eXZRTXhjREFmdFZXS2k4QTJSdWoyaWFXaFo3djNjWWhjR251WG1aSzk1REI5QTdEa3F4ZXB4M01zanM3MWdiejFlZUkzVXRiVVo4LW1OMW9VOXd2dzBKUkQ3YjBV?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObmJoRndLZk42dVpmOW9sR092c25jcU5YOVBEX1NWNGhmenlsREJxZWl3UFg3aWlhZVRseW5IRDRzRF9pc08zcUo1TlhKUWczdVlLaFV2N2F0MS1zQUxMM3laQTBYWkpWNjNfeUpmcFV0N3BfRWlkOVFoYXFzNGQ0T1JsTTk3dFk0MmxuZzF0eXZRTXhjREFmdFZXS2k4QTJSdWoyaWFXaFo3djNjWWhjR251WG1aSzk1REI5QTdEa3F4ZXB4M01zanM3MWdiejFlZUkzVXRiVVo4LW1OMW9VOXd2dzBKUkQ3YjBV",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 02:57:00 GMT",
+      "sections": [
+        "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
       "id": "1590e3e11d564cf5",
       "source": "UW-Madison Science",
       "headline": "Acadia Early-Career Gero Fellowships in Science Research, Science Communication, and Environmental Science Education - Nelson Institute for Environmental Studies",
@@ -1262,6 +1233,25 @@
       "published": "Wed, 30 Dec 2026 02:42:42 GMT",
       "sections": [
         "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
+      "id": "aa22d982110a23ce",
+      "source": "Smithsonian",
+      "headline": "A Yellow-Bellied Bird With a Strange Call Appeared in Rhode Island. Birders Are Flocking to It but Still Can't Identify Its Species",
+      "summary": "The leading theory is that the far-from-home visitor is a hybrid of a western kingbird and either a tropical or Couch's kingbird",
+      "url": "https://www.smithsonianmag.com/smart-news/a-yellow-bellied-bird-with-a-strange-call-appeared-in-rhode-island-birders-are-flocking-to-see-it-but-still-cant-identify-its-species-180990120/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/a-yellow-bellied-bird-with-a-strange-call-appeared-in-rhode-island-birders-are-flocking-to-see-it-but-still-cant-identify-its-species-180990120",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/HUgRF9UHYX2lP9hbIghi2VAnNQE=/420x240/filters:focal(1200x1200:1201x1201)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/15/9a/159a9963-1e5b-4547-9b65-fdc3f40ec293/preferred-bird-by-zs.webp",
+      "published": "Wed, 30 Dec 2026 15:00:00 +0000",
+      "sections": [
+        "animals"
       ],
       "report_dates": [
         "2026-12-30"
@@ -1615,6 +1605,25 @@
       "appearances": 1
     },
     {
+      "id": "ed64a2479c49d956",
+      "source": "AI News",
+      "headline": "The executives of Anthropic, Google, Meta, OpenAI and SpaceX will go to the US Congress - Demócrata",
+      "summary": "The executives of Anthropic, Google, Meta, OpenAI and SpaceX will go to the US Congress Demócrata",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHc4TE1EelBSdW1Hb3RTSU02S1ZUV0liZXAyZm00ZlRPbE1ERHFMSXVTU3N5QjFmZGhUYzcteWVwU1dKMUxiZ1ZsVi1oWUxoMU5faUVsYjJpcjM4WnRDWmVEcnZUMldBT3d1eWs3a2M2ellxY19KTC1OSy1Ba0cxS04ydlRtYWdpYU9Bd3VoVnJmZ1pSc2FXMnZyMzdrMzdYaHQ3cE0xbUtPN3RabS1IRU9laldpRzN4X2Zvc3J30gHDAUFVX3lxTE1qWTc0RG1wdlFicE0tSkpOejlUMUw1cVBxTEFXRW4zaWVOaTI1aTFxeDhFQ2xvOEIyQTRZYTBNQ0lmT2tnaFBKVlZwQlZlcHloSFg2SFpBQjdJY0pOVm9MYjN5OER2ZEtidUNxcVRqZ3B6ZmhYN2ZPb09hcHpXajVnLTYxMDZYVEF0S1FEQmY1TFMtR2FCSVJmVTA2R1dXd3R4RkZHOTFDNUxlUVl3ZThUQVR1VmVwenh5dmtlLW9jRllSZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHc4TE1EelBSdW1Hb3RTSU02S1ZUV0liZXAyZm00ZlRPbE1ERHFMSXVTU3N5QjFmZGhUYzcteWVwU1dKMUxiZ1ZsVi1oWUxoMU5faUVsYjJpcjM4WnRDWmVEcnZUMldBT3d1eWs3a2M2ellxY19KTC1OSy1Ba0cxS04ydlRtYWdpYU9Bd3VoVnJmZ1pSc2FXMnZyMzdrMzdYaHQ3cE0xbUtPN3RabS1IRU9laldpRzN4X2Zvc3J30gHDAUFVX3lxTE1qWTc0RG1wdlFicE0tSkpOejlUMUw1cVBxTEFXRW4zaWVOaTI1aTFxeDhFQ2xvOEIyQTRZYTBNQ0lmT2tnaFBKVlZwQlZlcHloSFg2SFpBQjdJY0pOVm9MYjN5OER2ZEtidUNxcVRqZ3B6ZmhYN2ZPb09hcHpXajVnLTYxMDZYVEF0S1FEQmY1TFMtR2FCSVJmVTA2R1dXd3R4RkZHOTFDNUxlUVl3ZThUQVR1VmVwenh5dmtlLW9jRllSZw",
+      "image": "",
+      "published": "Tue, 29 Dec 2026 18:28:29 GMT",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
       "id": "5c4441bf18f82c92",
       "source": "Madison Local",
       "headline": "Special election ordered to fill Milwaukee Common Council seat - WTMJ",
@@ -1672,6 +1681,25 @@
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-29",
       "appearances": 2
+    },
+    {
+      "id": "d43fcbce5202919b",
+      "source": "Associated Press",
+      "headline": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire - AP News",
+      "summary": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw",
+      "image": "assets/images/clementine-madison-morning.webp",
+      "published": "Tue, 29 Dec 2026 15:53:00 GMT",
+      "sections": [
+        "big-story"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
     },
     {
       "id": "5ffa7d5d5f0cfc5f",
@@ -1799,6 +1827,25 @@
       "published": "Tue, 29 Dec 2026 14:00:45 +0000",
       "sections": [
         "wonderful"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
+    },
+    {
+      "id": "87cc22172dbeffa8",
+      "source": "Wisconsin Public Radio",
+      "headline": "New central Wisconsin recovery high school offers students a different path forward",
+      "summary": "A new recovery high school in central Wisconsin is helping teenagers struggling with substance use disorders stay on track academically while building a foundation for long-term recovery. But the future of the program depends on continued funding.",
+      "url": "https://www.wpr.org/news/central-wisconsin-recovery-high-school-offers-students-different-path",
+      "canonical_url": "https://www.wpr.org/news/central-wisconsin-recovery-high-school-offers-students-different-path",
+      "image": "",
+      "published": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-29"
@@ -2340,6 +2387,25 @@
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-29",
       "appearances": 2
+    },
+    {
+      "id": "cdf687cf643ba060",
+      "source": "Smithsonian",
+      "headline": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
+      "summary": "The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scientific inquiry",
+      "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/F09QwoSSZliCQQ5vfdCi8e50o_c=/420x240/filters:focal(2736x1824:2737x1825)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/39/87/3987f781-4468-4ea9-8c83-2dd94888ca02/pexels-shootkin-41735695.jpg",
+      "published": "Tue, 29 Dec 2026 16:38:44 +0000",
+      "sections": [
+        "ai-tech"
+      ],
+      "report_dates": [
+        "2026-12-29"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "appearances": 1
     },
     {
       "id": "711573dcb6334a91",
@@ -3501,6 +3567,25 @@
       "published": "Mon, 28 Dec 2026 19:22:36 GMT",
       "sections": [
         "local"
+      ],
+      "report_dates": [
+        "2026-12-28"
+      ],
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "appearances": 1
+    },
+    {
+      "id": "08fc61e8b932428c",
+      "source": "BBC US & Canada",
+      "headline": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+      "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4b8/live/3046fca0-02c8-11f2-abcf-c1c05d62fe1b.jpg",
+      "published": "Mon, 28 Dec 2026 18:31:32 GMT",
+      "sections": [
+        "must-know"
       ],
       "report_dates": [
         "2026-12-28"
