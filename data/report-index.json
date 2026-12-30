@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-29.json",
-  "report_date": "2026-12-29",
-  "generated_at": "2026-12-29T18:54:15.054431+00:00",
-  "edition_count": 167,
+  "latest": "data/archive/2026-12-30.json",
+  "report_date": "2026-12-30",
+  "generated_at": "2026-12-30T14:27:32.882396+00:00",
+  "edition_count": 168,
   "editions": [
+    {
+      "report_date": "2026-12-30",
+      "generated_at": "2026-12-30T14:27:32.882396+00:00",
+      "path": "data/archive/2026-12-30.json",
+      "top_story": {
+        "source": "Wisconsin Public Radio",
+        "headline": "UW-Madison research finds evidence that education may reduce dementia risk",
+        "summary": "A decades-old shift policy in the United Kingdom might provide evidence that education can reduce people’s chances of developing dementia.",
+        "url": "https://www.wpr.org/news/uw-madison-research-finds-evidence-education-reduce-dementia",
+        "image": "assets/images/clementine-madison-morning.webp"
+      },
+      "story_count": 69,
+      "section_counts": {
+        "local": 8,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 8,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 4
+      }
+    },
     {
       "report_date": "2026-12-29",
       "generated_at": "2026-12-29T18:54:15.054431+00:00",
