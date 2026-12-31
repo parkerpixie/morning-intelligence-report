@@ -1,9 +1,32 @@
 {
-  "latest": "data/archive/2026-12-30.json",
-  "report_date": "2026-12-30",
-  "generated_at": "2026-12-30T18:30:00.178286+00:00",
-  "edition_count": 168,
+  "latest": "data/archive/2026-12-31.json",
+  "report_date": "2026-12-31",
+  "generated_at": "2026-12-31T14:39:58.402145+00:00",
+  "edition_count": 169,
   "editions": [
+    {
+      "report_date": "2026-12-31",
+      "generated_at": "2026-12-31T14:39:58.402145+00:00",
+      "path": "data/archive/2026-12-31.json",
+      "top_story": {
+        "source": "BBC World",
+        "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
+      },
+      "story_count": 58,
+      "section_counts": {
+        "local": 3,
+        "must-know": 8,
+        "ai-tech": 8,
+        "work-marketing": 3,
+        "wellbeing": 8,
+        "entertainment": 8,
+        "animals": 8,
+        "wonderful": 3
+      }
+    },
     {
       "report_date": "2026-12-30",
       "generated_at": "2026-12-30T18:30:00.178286+00:00",
