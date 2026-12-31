@@ -1,12 +1,12 @@
 {
   "latest": "data/archive/2026-12-31.json",
   "report_date": "2026-12-31",
-  "generated_at": "2026-12-31T14:39:58.402145+00:00",
+  "generated_at": "2026-12-31T15:46:11.358395+00:00",
   "edition_count": 169,
   "editions": [
     {
       "report_date": "2026-12-31",
-      "generated_at": "2026-12-31T14:39:58.402145+00:00",
+      "generated_at": "2026-12-31T15:46:11.358395+00:00",
       "path": "data/archive/2026-12-31.json",
       "top_story": {
         "source": "BBC World",
@@ -15,12 +15,12 @@
         "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
       },
-      "story_count": 58,
+      "story_count": 68,
       "section_counts": {
-        "local": 3,
+        "local": 8,
         "must-know": 8,
         "ai-tech": 8,
-        "work-marketing": 3,
+        "work-marketing": 8,
         "wellbeing": 8,
         "entertainment": 8,
         "animals": 8,
