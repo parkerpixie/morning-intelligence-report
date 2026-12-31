@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T15:47:55.294393+00:00",
+  "generated_at": "2026-12-31T17:16:17.743091+00:00",
   "edition_count": 169,
-  "story_count": 10460,
+  "story_count": 10463,
   "stories": [
     {
       "id": "f3c2d662d9126b27",
@@ -24,16 +24,16 @@
       "appearances": 1
     },
     {
-      "id": "2e298dbe53d63db3",
-      "source": "Wisconsin Public Radio",
-      "headline": "WPR Music Album of the Week: ‘Philip Glass: For Cello’",
-      "summary": "No one composer can be credited with inventing musical minimalism, but there is one who did more than anyone else to bring it to the mainstream: Philip Glass.",
-      "url": "https://www.wpr.org/music/wpr-music-album-of-the-week-philip-glass-for-cello",
-      "canonical_url": "https://www.wpr.org/music/wpr-music-album-of-the-week-philip-glass-for-cello",
+      "id": "2128ad3113e1b529",
+      "source": "NPR",
+      "headline": "With few federal or state rules on kratom, counties make their own",
+      "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+      "canonical_url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
       "image": "",
-      "published": "Thu, 31 Dec 2026 01:00:00 +0000",
+      "published": "Wed, 30 Dec 2026 17:16:49 -0500",
       "sections": [
-        "entertainment"
+        "wellbeing"
       ],
       "report_dates": [
         "2026-12-31"
@@ -118,26 +118,6 @@
         "2026-12-04"
       ],
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-31",
-      "appearances": 2
-    },
-    {
-      "id": "7b094c5e3eae829e",
-      "source": "BBC Science",
-      "headline": "What is the state of wildlife and nature in the West?",
-      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2339/live/fb95ca70-f3c9-11f1-b69c-7967aa6eaa8e.png",
-      "published": "Wed, 30 Dec 2026 06:20:43 GMT",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-31",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-30",
       "last_seen": "2026-12-31",
       "appearances": 2
     },
@@ -257,25 +237,6 @@
       "appearances": 2
     },
     {
-      "id": "458c6f0a8ee14ac5",
-      "source": "Associated Press",
-      "headline": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned' - AP News",
-      "summary": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned' AP News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ",
-      "image": "",
-      "published": "Thu, 31 Dec 2026 04:35:00 GMT",
-      "sections": [
-        "must-know"
-      ],
-      "report_dates": [
-        "2026-12-31"
-      ],
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "appearances": 1
-    },
-    {
       "id": "2abf368789aba4b3",
       "source": "Good News Network",
       "headline": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
@@ -295,6 +256,44 @@
       "appearances": 1
     },
     {
+      "id": "01f9366ccb3548e7",
+      "source": "Taylor Alert",
+      "headline": "Travis Kelce shares heartwarming Christmas news for he and Taylor Swift - Yahoo Sports",
+      "summary": "Travis Kelce shares heartwarming Christmas news for he and Taylor Swift Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObkdFNkZPTTBhdDM0S1JjZnY2dGVQTmlHblJwTGJwMDZuamxnMEtDbTRLT0t1Qk9HVnFXOWpOczVCNms0anNuQjlkWW5DamV4OURkcm9td19Bek92dHNtYl80S3BlWTgwb0JsMndzT21qa1pDYWRZb04zcHdiUl8tQ1RMQnFSM2luUEdjZF9POFdtWkIzY3FMaTRjcw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObkdFNkZPTTBhdDM0S1JjZnY2dGVQTmlHblJwTGJwMDZuamxnMEtDbTRLT0t1Qk9HVnFXOWpOczVCNms0anNuQjlkWW5DamV4OURkcm9td19Bek92dHNtYl80S3BlWTgwb0JsMndzT21qa1pDYWRZb04zcHdiUl8tQ1RMQnFSM2luUEdjZF9POFdtWkIzY3FMaTRjcw",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 15:35:41 GMT",
+      "sections": [
+        "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-31"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "appearances": 1
+    },
+    {
+      "id": "a7981492a6791d94",
+      "source": "Associated Press",
+      "headline": "Top news searches of 2026: election results, hantavirus and Iran lead the list - WJAC",
+      "summary": "Top news searches of 2026: election results, hantavirus and Iran lead the list WJAC",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeVNKUDBZNjRiTTNyWG5Ud09adGd4aHR2RTZPTy1PS3ZMT1pTN0kwcUw5ZTRJOG5jT2ctRmdsX3RXUVRxR2NFRmh1c1NxLThGQUp1ZHZMS0JVcURYMV9zZmhQSnJxN0R4RTVnMHdyVFotRVEzYXNKdTZ2b0dIMDlLMnBMcDZFTTRZaXR4T3hWTlNzZTNUOGdrNHZiMVJKTnZwbjk5LTUwWk1wT2FBc0NBbV93c3AyQmp0YkxDOUVRRFZuSWVvQy1RNHZlNUdFUHZlUFRWTzEwSVZEdDhJbmozbnlLNFBVNjBCcWVXQWpPZzJkTzctUFdfV2xlSmxfMHBsR0EwbkN3RkNrWDI1?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeVNKUDBZNjRiTTNyWG5Ud09adGd4aHR2RTZPTy1PS3ZMT1pTN0kwcUw5ZTRJOG5jT2ctRmdsX3RXUVRxR2NFRmh1c1NxLThGQUp1ZHZMS0JVcURYMV9zZmhQSnJxN0R4RTVnMHdyVFotRVEzYXNKdTZ2b0dIMDlLMnBMcDZFTTRZaXR4T3hWTlNzZTNUOGdrNHZiMVJKTnZwbjk5LTUwWk1wT2FBc0NBbV93c3AyQmp0YkxDOUVRRFZuSWVvQy1RNHZlNUdFUHZlUFRWTzEwSVZEdDhJbmozbnlLNFBVNjBCcWVXQWpPZzJkTzctUFdfV2xlSmxfMHBsR0EwbkN3RkNrWDI1",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 14:55:54 GMT",
+      "sections": [
+        "must-know"
+      ],
+      "report_dates": [
+        "2026-12-31"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "appearances": 1
+    },
+    {
       "id": "7194d339011b40b6",
       "source": "Good News Network",
       "headline": "The Year People Showed Up: 10 Stories of Kindness From 2026",
@@ -304,7 +303,7 @@
       "image": "",
       "published": "Thu, 31 Dec 2026 11:30:11 +0000",
       "sections": [
-        "wonderful"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-31"
@@ -343,25 +342,6 @@
       "published": "Thu, 31 Dec 2026 11:02:33 GMT",
       "sections": [
         "ai-tech"
-      ],
-      "report_dates": [
-        "2026-12-31"
-      ],
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "appearances": 1
-    },
-    {
-      "id": "96841d53f4b5f364",
-      "source": "The Verge",
-      "headline": "The EPA won’t pull the plug on its online archive just yet",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "canonical_url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "image": "",
-      "published": "2026-12-30T17:59:07-05:00",
-      "sections": [
-        "wellbeing"
       ],
       "report_dates": [
         "2026-12-31"
@@ -455,6 +435,25 @@
       "appearances": 3
     },
     {
+      "id": "c2d8194c3f0b1e1a",
+      "source": "Medical Xpress",
+      "headline": "Study links overlooked RNA sequences to ALS onset and progression - Medical Xpress",
+      "summary": "Study links overlooked RNA sequences to ALS onset and progression Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVWh6NUNfOXliMzM4VWJ0eXdVMEJzWlRMYXVuVjlKMnVyZ2VQUG05QmZWTjF2eXhRX3FkREM3T0R4LUI4Y28ycDVzZnRCdFc5MGNteUJPVlpVZzUwenpOaGl2cklYTDlobnpraXhJM0docHpnazlkR09xWkhWRFg3dUM1ekM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVWh6NUNfOXliMzM4VWJ0eXdVMEJzWlRMYXVuVjlKMnVyZ2VQUG05QmZWTjF2eXhRX3FkREM3T0R4LUI4Y28ycDVzZnRCdFc5MGNteUJPVlpVZzUwenpOaGl2cklYTDlobnpraXhJM0docHpnazlkR09xWkhWRFg3dUM1ekM",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 12:40:01 GMT",
+      "sections": [
+        "wellbeing"
+      ],
+      "report_dates": [
+        "2026-12-31"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "appearances": 1
+    },
+    {
       "id": "bcf835dfb8f64e7f",
       "source": "Adweek",
       "headline": "Sponsor Details - ADWEEK",
@@ -513,6 +512,25 @@
       "appearances": 1
     },
     {
+      "id": "353f382cdb9d597e",
+      "source": "Wisconsin Public Radio",
+      "headline": "Rehlko opens new manufacturing plant in Kenosha",
+      "summary": "A new manufacturing facility in Kenosha is making enclosures for industrial generators used to provide backup power for data centers.",
+      "url": "https://www.wpr.org/news/rehlko-opens-new-manufacturing-plant-in-kenosha",
+      "canonical_url": "https://www.wpr.org/news/rehlko-opens-new-manufacturing-plant-in-kenosha",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "sections": [
+        "local"
+      ],
+      "report_dates": [
+        "2026-12-31"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "appearances": 1
+    },
+    {
       "id": "0a889c47aa92190c",
       "source": "BBC Entertainment",
       "headline": "Reform says it would sell Channel 4 to help fund stripped back BBC",
@@ -532,16 +550,16 @@
       "appearances": 1
     },
     {
-      "id": "4b2e1385bf91a4aa",
-      "source": "Behavioral Health",
-      "headline": "Psychedelic Therapies to Watch in 2027: Psilocybin, LSD and Esketamine Drive a Market Heading to USD 12.40 Billion by 2035 - Business Insider",
-      "summary": "Psychedelic Therapies to Watch in 2027: Psilocybin, LSD and Esketamine Drive a Market Heading to USD 12.40 Billion by 2035 Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNSENwYWNwQmdqODltX3NFaEhiVTM0Y0hyc0F2dUR4dklpaWJZTVA0REFkamZSbjdjVzBYLU9UbWp5TmNIeWVlSGtHQ2JmVUowRjg0THBjNGMxOEwyVnBEcW45RlMxS3NYLUI2SEVNS0RMWHd6SC10UjlVLWxnN19PajhFTnQzbmZPbUFGQU5hdWlxMlpyTkc5Z05MbjdFZENPOHlVUVN1X0VrbXU1UFdnTFZjem9tVm1xanVHZU0xSjR5ZDdKRzgzSFlYajhYemFQeS15YWN6STZMSjdQREhSUWNtTklaM0V3MmNSMHdwVkxOTXA0bWhnNmtSLXIzYS1qTFVkbVl4bkNqaEQwMTJsN3JmMWpRczh0anVfUkZUMlVHRWJpRWtV?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNSENwYWNwQmdqODltX3NFaEhiVTM0Y0hyc0F2dUR4dklpaWJZTVA0REFkamZSbjdjVzBYLU9UbWp5TmNIeWVlSGtHQ2JmVUowRjg0THBjNGMxOEwyVnBEcW45RlMxS3NYLUI2SEVNS0RMWHd6SC10UjlVLWxnN19PajhFTnQzbmZPbUFGQU5hdWlxMlpyTkc5Z05MbjdFZENPOHlVUVN1X0VrbXU1UFdnTFZjem9tVm1xanVHZU0xSjR5ZDdKRzgzSFlYajhYemFQeS15YWN6STZMSjdQREhSUWNtTklaM0V3MmNSMHdwVkxOTXA0bWhnNmtSLXIzYS1qTFVkbVl4bkNqaEQwMTJsN3JmMWpRczh0anVfUkZUMlVHRWJpRWtV",
+      "id": "9964c8fb051d25d4",
+      "source": "Good News Network",
+      "headline": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+      "summary": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of its approximately 9,500 plant species are found nowhere else on Earth. Scientists call it a “Floral Kingdom,” a place where every year millions of wildflowers carpet coastal grasslands",
+      "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "canonical_url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation",
       "image": "",
-      "published": "Thu, 31 Dec 2026 06:19:00 GMT",
+      "published": "Thu, 31 Dec 2026 16:30:19 +0000",
       "sections": [
-        "wellbeing"
+        "wonderful"
       ],
       "report_dates": [
         "2026-12-31"
@@ -561,44 +579,6 @@
       "published": "Wed, 30 Dec 2026 21:31:57 GMT",
       "sections": [
         "must-know"
-      ],
-      "report_dates": [
-        "2026-12-31"
-      ],
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "appearances": 1
-    },
-    {
-      "id": "673c8a4ee5e70be6",
-      "source": "Mongabay",
-      "headline": "Officially declared extinct in 2026: A look back at some of the species we lost - Mongabay",
-      "summary": "Officially declared extinct in 2026: A look back at some of the species we lost Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUVgxcFZsTmFNbE1BQ1p5RHR2LWtFc0hGc1RxLURKRnp1eExFRElxSUttOGYxRzJSck8tbUZUWEFQTHV4UFJXWDhpY3g5aWFNTFA4QkFFSmRuMzBObGNwOGk5dEpQVktVUVNYYTBDLXN6ZkxLdXMtUWVDZWQwMDlSLTgzV2xWdHhoZ243ZXFwYVBnUUthdXNOX1Vzall5N3RuUmhmclJjaS0wUS1DUl9NZXpxNUdBRXFDcUJuellTN2hhWmNEVWc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUVgxcFZsTmFNbE1BQ1p5RHR2LWtFc0hGc1RxLURKRnp1eExFRElxSUttOGYxRzJSck8tbUZUWEFQTHV4UFJXWDhpY3g5aWFNTFA4QkFFSmRuMzBObGNwOGk5dEpQVktVUVNYYTBDLXN6ZkxLdXMtUWVDZWQwMDlSLTgzV2xWdHhoZ243ZXFwYVBnUUthdXNOX1Vzall5N3RuUmhmclJjaS0wUS1DUl9NZXpxNUdBRXFDcUJuellTN2hhWmNEVWc",
-      "image": "",
-      "published": "Thu, 31 Dec 2026 08:10:11 GMT",
-      "sections": [
-        "quick-scan"
-      ],
-      "report_dates": [
-        "2026-12-31"
-      ],
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "appearances": 1
-    },
-    {
-      "id": "f18baddb7be09d03",
-      "source": "BBC Entertainment",
-      "headline": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
-      "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png",
-      "published": "Wed, 30 Dec 2026 23:56:58 GMT",
-      "sections": [
-        "entertainment"
       ],
       "report_dates": [
         "2026-12-31"
@@ -666,25 +646,6 @@
       "appearances": 1
     },
     {
-      "id": "e3d6941cce187f10",
-      "source": "Isthmus",
-      "headline": "Missing ingredients - Isthmus | Madison, Wisconsin",
-      "summary": "Missing ingredients Isthmus | Madison, Wisconsin",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTzhDZ2xuV1BtZGxEenJKSldUR0ZMUXE2ZEVQMGpHRGd4Y1lJYjFjVE1uR1g5VGlCVnlFaUhjSWFLVnJtZEdZb1VCaVBHUWVSMDhVeGFscldoVmhybHB4d3pfZzZuMWdBZG14V1BPcmlMdzVEY1psdDloZi1KRXZ5Mw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTzhDZ2xuV1BtZGxEenJKSldUR0ZMUXE2ZEVQMGpHRGd4Y1lJYjFjVE1uR1g5VGlCVnlFaUhjSWFLVnJtZEdZb1VCaVBHUWVSMDhVeGFscldoVmhybHB4d3pfZzZuMWdBZG14V1BPcmlMdzVEY1psdDloZi1KRXZ5Mw",
-      "image": "",
-      "published": "Thu, 31 Dec 2026 14:00:00 GMT",
-      "sections": [
-        "local"
-      ],
-      "report_dates": [
-        "2026-12-31"
-      ],
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "appearances": 1
-    },
-    {
       "id": "782bb9f050237e19",
       "source": "Wisconsin Public Radio",
       "headline": "Milwaukee’s new public museum is set to open in 2027. Here’s what visitors can expect.",
@@ -723,6 +684,25 @@
       "appearances": 1
     },
     {
+      "id": "754e8aede7f8fb20",
+      "source": "Smithsonian",
+      "headline": "Meet Max, the Fluffy White Puppy Who Recently Joined the Pope's Household",
+      "summary": "The Vatican emphasized that the 6-month-old chow chow is not the Pope's personal pet and is being cared for by the entire papal team",
+      "url": "https://www.smithsonianmag.com/smart-news/meet-max-the-fluffy-white-puppy-who-recently-joined-the-popes-household-180990130/",
+      "canonical_url": "https://www.smithsonianmag.com/smart-news/meet-max-the-fluffy-white-puppy-who-recently-joined-the-popes-household-180990130",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/FfSodkAVtkFUDELCvhyrl1F2YUU=/420x240/filters:focal(540x676:541x677)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f9/8a/f98ada90-331e-446e-adc2-d4ed79b4b36c/989854916_2400814550674880_3060825523852526180_n.png",
+      "published": "Thu, 31 Dec 2026 16:08:15 +0000",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-31"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "appearances": 1
+    },
+    {
       "id": "72251332b49b8d15",
       "source": "Good News Network",
       "headline": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home",
@@ -742,16 +722,16 @@
       "appearances": 1
     },
     {
-      "id": "fba7f5849f477ded",
-      "source": "Associated Press",
-      "headline": "Judge allows planning commission meeting to move forward to approve Trump-supported projects - AP News",
-      "summary": "Judge allows planning commission meeting to move forward to approve Trump-supported projects AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelpQZVhWX0ZzNENTa2RUZ09Cbm1MMy1wYTdDSm0yaUZUdTZkejJsMkVpaU9DMDdEZXlaLVBkcVlrUkxpbGg5bUFfYWpISDNhbmQ3U1c4SEZ4MjVDQ2tJV2tFLVlaNExjV2pjTDFkWEFabFNZTlFJSlY5bHFyNGVwZEV3WDExLW9sUF9rMGlNeXdxbjdnV2w0WXk4ZnRjOTZ2WHVOZnlYbnk?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelpQZVhWX0ZzNENTa2RUZ09Cbm1MMy1wYTdDSm0yaUZUdTZkejJsMkVpaU9DMDdEZXlaLVBkcVlrUkxpbGg5bUFfYWpISDNhbmQ3U1c4SEZ4MjVDQ2tJV2tFLVlaNExjV2pjTDFkWEFabFNZTlFJSlY5bHFyNGVwZEV3WDExLW9sUF9rMGlNeXdxbjdnV2w0WXk4ZnRjOTZ2WHVOZnlYbnk",
+      "id": "b08c13fb3f13f618",
+      "source": "Animals",
+      "headline": "Leaving Pets Outside in Winter in California: What the Law Requires - NewsBreak: Local News & Alerts",
+      "summary": "Leaving Pets Outside in Winter in California: What the Law Requires NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORzFIcnMxQ1c4QmdLcExIS1R6cnBhT1hOdUFGVUZ5RzJYWjdSeE9IU18tYmZtVUFOUjh4MDY0QVQ1cW5kREtteVl6ZFNLU1hoTUhIZ2JyQ2ZSOE1ZUUh4VDUyTDBWenl0dDJ4RWw0cmhjUHdXbnhEU3RiaGtpZm9WMjdXUGFZM0RabWdzanJDaUJJVEZlY2F2SkdtMDNJcTBNeW5KeGcwYWZmbmNmYnRORC1ZUjlYSnFrX2VCRW9XSWdTaFI5MFNCcTJxb0NkQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORzFIcnMxQ1c4QmdLcExIS1R6cnBhT1hOdUFGVUZ5RzJYWjdSeE9IU18tYmZtVUFOUjh4MDY0QVQ1cW5kREtteVl6ZFNLU1hoTUhIZ2JyQ2ZSOE1ZUUh4VDUyTDBWenl0dDJ4RWw0cmhjUHdXbnhEU3RiaGtpZm9WMjdXUGFZM0RabWdzanJDaUJJVEZlY2F2SkdtMDNJcTBNeW5KeGcwYWZmbmNmYnRORC1ZUjlYSnFrX2VCRW9XSWdTaFI5MFNCcTJxb0NkQQ",
       "image": "",
-      "published": "Thu, 31 Dec 2026 00:45:00 GMT",
+      "published": "Thu, 31 Dec 2026 03:02:17 GMT",
       "sections": [
-        "must-know"
+        "animals"
       ],
       "report_dates": [
         "2026-12-31"
@@ -799,16 +779,16 @@
       "appearances": 1
     },
     {
-      "id": "ad092f7bc7db2420",
-      "source": "Reuters",
-      "headline": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
-      "summary": "Iran warns it is ready for return to war as Trump said to mull resuming strikes Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4",
-      "image": "",
-      "published": "Thu, 31 Dec 2026 15:17:02 GMT",
+      "id": "9619b3356de8115f",
+      "source": "BBC World",
+      "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+      "published": "Thu, 31 Dec 2026 12:33:17 GMT",
       "sections": [
-        "must-know"
+        "big-story"
       ],
       "report_dates": [
         "2026-12-31"
@@ -818,16 +798,16 @@
       "appearances": 1
     },
     {
-      "id": "9619b3356de8115f",
-      "source": "BBC World",
-      "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "canonical_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
-      "published": "Thu, 31 Dec 2026 12:33:17 GMT",
+      "id": "ad092f7bc7db2420",
+      "source": "Reuters",
+      "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "summary": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 16:49:17 GMT",
       "sections": [
-        "big-story"
+        "must-know"
       ],
       "report_dates": [
         "2026-12-31"
@@ -911,26 +891,6 @@
         "2026-12-29"
       ],
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
-      "appearances": 2
-    },
-    {
-      "id": "2d415d5c40a69307",
-      "source": "NPR",
-      "headline": "Greetings from Iraq's central marshes, where water is returning after drought",
-      "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-      "canonical_url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 12:31:40 -0500",
-      "sections": [
-        "animals"
-      ],
-      "report_dates": [
-        "2026-12-31",
-        "2026-12-30"
-      ],
-      "first_seen": "2026-12-30",
       "last_seen": "2026-12-31",
       "appearances": 2
     },
@@ -1020,7 +980,7 @@
       "image": "",
       "published": "Thu, 31 Dec 2026 12:03:39 GMT",
       "sections": [
-        "animals"
+        "quick-scan"
       ],
       "report_dates": [
         "2026-12-31"
@@ -1030,25 +990,23 @@
       "appearances": 1
     },
     {
-      "id": "6270602dca4ee383",
-      "source": "Dane County",
-      "headline": "Derrick Johnson, NAACP president, to keynote 42nd annual Madison-Dane County MLK Day observance - Madison365",
-      "summary": "Derrick Johnson, NAACP president, to keynote 42nd annual Madison-Dane County MLK Day observance Madison365",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUFRU3Rualk3enRZMEtRcDQxWUpKOVVQbk1pcTV6NDJ2V1daU3kzVmZtNUZ3UjVDaVlJekFic3NFdnk2WVdQSGdFVk5sN0psaXhHZmV6d0RsOTRINTN1bDdveGI1OVFvaTRHS0Y2NXplVWQ1UElDdlFIM0xxdmtkY2NZaF9hNEhXczlFN2Izb2FoV0p6VUhLNjJiSGIzYm1aNXVQdGxIVUF5VEtBQUl5VmJDNkU5SFNv?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUFRU3Rualk3enRZMEtRcDQxWUpKOVVQbk1pcTV6NDJ2V1daU3kzVmZtNUZ3UjVDaVlJekFic3NFdnk2WVdQSGdFVk5sN0psaXhHZmV6d0RsOTRINTN1bDdveGI1OVFvaTRHS0Y2NXplVWQ1UElDdlFIM0xxdmtkY2NZaF9hNEhXczlFN2Izb2FoV0p6VUhLNjJiSGIzYm1aNXVQdGxIVUF5VEtBQUl5VmJDNkU5SFNv",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 11:58:52 GMT",
+      "id": "5ee0cc981ebdd020",
+      "source": "Variety",
+      "headline": "Denis Villeneuve Says Directing James Bond Is For ‘Joy’ and Not a Career Boost: ‘It’s Not Something That Will Get Me Closer to Awards or Bring More Glory’",
+      "summary": "Denis Villeneuve recently told “CBS Sunday Morning” that he is directing the next James Bond purely because the idea excites him and brings him joy. After helming the “Dune” trilogy and a career full of franchise fare (“Blade Runner 2049”) and studio hits (“Prisoners,” “Sicario” and “Arrival,” the latter of which scored him an Oscar",
+      "url": "https://variety.com/2026/film/news/denis-villeneuve-james-bond-oscars-director-glory-1236985542/",
+      "canonical_url": "https://variety.com/2026/film/news/denis-villeneuve-james-bond-oscars-director-glory-1236985542",
+      "image": "https://variety.com/wp-content/uploads/2026/11/robert-pattinson-james-bond.jpg",
+      "published": "Thu, 31 Dec 2026 16:45:44 +0000",
       "sections": [
-        "local",
-        "quick-scan"
+        "entertainment"
       ],
       "report_dates": [
-        "2026-12-31",
-        "2026-12-30"
+        "2026-12-31"
       ],
-      "first_seen": "2026-12-30",
+      "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "appearances": 2
+      "appearances": 1
     },
     {
       "id": "5f3876a480e719bf",
@@ -1116,10 +1074,29 @@
       "summary": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
       "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
       "canonical_url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1413/live/c65664c0-0506-11f2-857b-116d6e26972c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d302/live/23a952f0-053d-11f2-83aa-1be806eb3ef7.jpg",
       "published": "Thu, 31 Dec 2026 01:57:48 GMT",
       "sections": [
         "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-31"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "appearances": 1
+    },
+    {
+      "id": "e82eadcf88e661b6",
+      "source": "Reuters",
+      "headline": "China passes financial sector law to tighten oversight, protect investors - Reuters",
+      "summary": "China passes financial sector law to tighten oversight, protect investors Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOUZWZlRFUkY0eDJHSXJ5SEZFZXVOZ2NnTDNaNm5zby11emlPck04Y3U3LTB2NFVxb2ZBZjFZQThNS1A3bUFlcEF0SnlReHZwckpuUmJTNmZqcGhQcFZ4WFh0bGZZNmFrUjlGenpTUTBmOU05SjgxWkd0ZDBNUVlLcGVGLW83MFpUYUJhT0lRREl6cFVzTFEwTkMtdVFwTFMzVUdGX2xRLS1BN1B4eFJKWQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOUZWZlRFUkY0eDJHSXJ5SEZFZXVOZ2NnTDNaNm5zby11emlPck04Y3U3LTB2NFVxb2ZBZjFZQThNS1A3bUFlcEF0SnlReHZwckpuUmJTNmZqcGhQcFZ4WFh0bGZZNmFrUjlGenpTUTBmOU05SjgxWkd0ZDBNUVlLcGVGLW83MFpUYUJhT0lRREl6cFVzTFEwTkMtdVFwTFMzVUdGX2xRLS1BN1B4eFJKWQ",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 16:42:25 GMT",
+      "sections": [
+        "must-know"
       ],
       "report_dates": [
         "2026-12-31"
@@ -1285,6 +1262,25 @@
       "appearances": 2
     },
     {
+      "id": "3209db52bb97e558",
+      "source": "NPR",
+      "headline": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
+      "summary": "It was a big year for species discovery. Scientists identified the first new species of cat and penguin in more than a century. And many more, less charismatic, critters.",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+      "canonical_url": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 17:24:17 -0500",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-31"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "appearances": 1
+    },
+    {
       "id": "54e577a69c6c1b48",
       "source": "HubSpot Marketing",
       "headline": "7 email automation workflows to set up in HubSpot",
@@ -1372,6 +1368,25 @@
       "published": "Wed, 30 Dec 2026 05:22:45 GMT",
       "sections": [
         "entertainment"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
+      "id": "7b094c5e3eae829e",
+      "source": "BBC Science",
+      "headline": "What is the state of wildlife and nature in the West?",
+      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+      "canonical_url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2339/live/fb95ca70-f3c9-11f1-b69c-7967aa6eaa8e.png",
+      "published": "Wed, 30 Dec 2026 06:20:43 GMT",
+      "sections": [
+        "animals"
       ],
       "report_dates": [
         "2026-12-30"
@@ -2047,6 +2062,25 @@
       "appearances": 1
     },
     {
+      "id": "2d415d5c40a69307",
+      "source": "NPR",
+      "headline": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "canonical_url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 12:31:40 -0500",
+      "sections": [
+        "animals"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
       "id": "5766f4c12a78ce72",
       "source": "BBC World",
       "headline": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -2190,6 +2224,25 @@
       "published": "Wed, 30 Dec 2026 09:13:57 EST",
       "sections": [
         "quick-scan"
+      ],
+      "report_dates": [
+        "2026-12-30"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "appearances": 1
+    },
+    {
+      "id": "6270602dca4ee383",
+      "source": "Dane County",
+      "headline": "Derrick Johnson, NAACP president, to keynote 42nd annual Madison-Dane County MLK Day observance - Madison365",
+      "summary": "Derrick Johnson, NAACP president, to keynote 42nd annual Madison-Dane County MLK Day observance Madison365",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUFRU3Rualk3enRZMEtRcDQxWUpKOVVQbk1pcTV6NDJ2V1daU3kzVmZtNUZ3UjVDaVlJekFic3NFdnk2WVdQSGdFVk5sN0psaXhHZmV6d0RsOTRINTN1bDdveGI1OVFvaTRHS0Y2NXplVWQ1UElDdlFIM0xxdmtkY2NZaF9hNEhXczlFN2Izb2FoV0p6VUhLNjJiSGIzYm1aNXVQdGxIVUF5VEtBQUl5VmJDNkU5SFNv?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUFRU3Rualk3enRZMEtRcDQxWUpKOVVQbk1pcTV6NDJ2V1daU3kzVmZtNUZ3UjVDaVlJekFic3NFdnk2WVdQSGdFVk5sN0psaXhHZmV6d0RsOTRINTN1bDdveGI1OVFvaTRHS0Y2NXplVWQ1UElDdlFIM0xxdmtkY2NZaF9hNEhXczlFN2Izb2FoV0p6VUhLNjJiSGIzYm1aNXVQdGxIVUF5VEtBQUl5VmJDNkU5SFNv",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 11:58:52 GMT",
+      "sections": [
+        "local"
       ],
       "report_dates": [
         "2026-12-30"
