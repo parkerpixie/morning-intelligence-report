@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T17:28:48.193310+00:00",
-  "generated_at_local": "2027-01-01T11:28:48.193310-06:00",
+  "generated_at": "2027-01-01T18:53:29.094335+00:00",
+  "generated_at_local": "2027-01-01T12:53:29.094335-06:00",
   "report_date": "2027-01-01",
   "top_story": {
     "source": "BBC World",
@@ -28,20 +28,20 @@
       "published": "Fri, 01 Jan 2027 13:00:00 +0000"
     },
     {
+      "source": "Good News Network",
+      "headline": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+      "summary": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year. This included a world-first marriage back in March of two forms of infrastructure believed to be completely impossible to reconcile. GNN has already",
+      "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 20:00:07 +0000"
+    },
+    {
       "source": "BBC World",
       "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
       "published": "Thu, 31 Dec 2026 12:33:17 GMT"
-    },
-    {
-      "source": "BBC US & Canada",
-      "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-      "published": "Wed, 30 Dec 2026 18:49:24 GMT"
     },
     {
       "source": "BBC US & Canada",
@@ -100,7 +100,7 @@
         "summary": "New Laws Taking Effect In Wisconsin Seehafer News",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcEJtOHBfUXg4ZDVOTW5MOW82Zndfa3ZaM0EzZ2F4RWt6VWhtUDlIc2xKdkpiUmstRlg2VkpjZ01yTV9tX1QzbGxzalhXQUdtTDRYby1YU1NTcUVIQXFsdTA3Sl9ZVm9TV200eU0zTGxyME9PVjVsbVMwWi02ai1mRkNB?oc=5",
         "image": "",
-        "published": "Fri, 01 Jan 2027 15:55:20 GMT"
+        "published": "Fri, 01 Jan 2027 15:51:30 GMT"
       },
       {
         "source": "Dane County",
@@ -145,7 +145,15 @@
     ],
     "must-know": [
       {
-        "source": "BBC World",
+        "source": "Reuters",
+        "headline": "Historic Election Gains Put New Faces in Power as Congress Convenes - U.S. News & World Report",
+        "summary": "Historic Election Gains Put New Faces in Power as Congress Convenes U.S. News & World Report",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSFZISjBHOEZQaXMwdUJPUVRvZ25kNDdPakg4a3VYdjRXSkNMZjhhQXR6aGhXYWZ0VXRES1oyTTRPTWc4V1J5MEVKZTk4aENLb1FOYmRIdXh6RXRUWl9qcDl6VklHSTRJd1hXeGg3NXBEWlpiUGY4Wk40ZlYwMTQ3NU9LREo2d2RxRUl0UzZiTS1GdnNvNGFUd055dC1UUkdPYlhhdkJBclVIeUxDYTVzVE1LbWI2eEpKdzY1MTV3?oc=5",
+        "image": "",
+        "published": "Fri, 01 Jan 2027 14:35:00 GMT"
+      },
+      {
+        "source": "BBC US & Canada",
         "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
         "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
         "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -185,28 +193,20 @@
         "published": "Fri, 01 Jan 2027 14:16:59 GMT"
       },
       {
-        "source": "Reuters",
-        "headline": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’ - Al Jazeera",
-        "summary": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’ Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5",
+        "source": "Associated Press",
+        "headline": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike - WV News",
+        "summary": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike WV News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZEVnQklvbXBPcnMzWnRKT0ViVExsUkd5M1hzWnNZamxYQThYaGlMemo4eDRZUDRHUl96bjVRa3RENHhfdnRWOXpsV3FpLUtuemJLeDFTWUR6elQwcVVfcXB6ckZ0amVKbnpaOHQ5b3FkcW1zWDFBM002M2F4T3pmRTVJaUdnSlhMT1JndjRRUFhPNUNXRzZJQmpxUzRTUlp0V3pOXzdjeU5nOG9HalRmOVg1ekVqWGpJZFE?oc=5",
         "image": "",
-        "published": "Fri, 01 Jan 2027 03:32:56 GMT"
+        "published": "Fri, 01 Jan 2027 16:07:30 GMT"
       },
       {
-        "source": "BBC US & Canada",
-        "headline": "Board approves four of Trump's controversial DC renovation projects",
-        "summary": "Many Washingtonians had opposed the projects in the nation's capital and sued to halt construction.",
-        "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
-        "published": "Fri, 01 Jan 2027 15:02:17 GMT"
-      },
-      {
-        "source": "BBC US & Canada",
-        "headline": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-        "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
-        "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg",
-        "published": "Fri, 01 Jan 2027 13:48:33 GMT"
+        "source": "BBC World",
+        "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+        "published": "Fri, 01 Jan 2027 18:18:02 GMT"
       }
     ],
     "ai-tech": [
@@ -233,6 +233,14 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRFBCcXRNRUVFOFptaDBFenQ0czA1TlNISnUxUWN6NlFUTFBFNEVNSkxCbFpiTl9mMWVQSlhFWTFHOVR6dXBPNXlWV05JUjJFWHZUd2FrQWdwMHc5RExQSmtSLTYzRk5CclJqeV9pemZRT3B2Qkg1WmFlTE9RZUZYZkFxRTg1MkdJSXN0Zmw0NDVhUld3bFpZaG05NWpTRS1Vcm9pUHFRcHdGajhISzl4R3YyZTJQeVc2OGFqeEV1VVVueTJMb1I4?oc=5",
         "image": "",
         "published": "Fri, 01 Jan 2027 14:40:35 GMT"
+      },
+      {
+        "source": "AI News",
+        "headline": "OpenAI, Google And Meta Are Now On A 72-Hour Clock. New York's AI Safety Law Has Just Taken Effect. - International Business Times",
+        "summary": "OpenAI, Google And Meta Are Now On A 72-Hour Clock. New York's AI Safety Law Has Just Taken Effect. International Business Times",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BR0ZxVnVzQlhpY3k0TW9IcEVPZnc5aUJMUzFmeTN1cUFtMEZxaXM0WktoLTdTYnowNDdYbFFna09CQ0k2SzZsdERad1VKSEdaMzMySlVCZTd1bzRleFNabG9vOWNwT0hMaTY2WXNXZDFhNTU1cmtrSVFB?oc=5",
+        "image": "",
+        "published": "Fri, 01 Jan 2027 16:46:47 GMT"
       },
       {
         "source": "AI News",
@@ -265,24 +273,24 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
         "image": "",
         "published": "2027-01-01T11:56:47-05:00"
-      },
-      {
-        "source": "The Verge",
-        "headline": "Meet the new tech laws of 2027",
-        "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI",
-        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-        "image": "",
-        "published": "2027-01-01T08:00:00-05:00"
       }
     ],
     "work-marketing": [
       {
-        "source": "Reuters",
-        "headline": "Oil Jumps Nearly 6% on Report Trump Weighs New Iran Strikes, Nears Best Year Since 2021 - immigration-analytics.com",
-        "summary": "Oil Jumps Nearly 6% on Report Trump Weighs New Iran Strikes, Nears Best Year Since 2021 immigration-analytics.com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmt1YmhLMVNjR1AyWFVvWlZlSjlTQTc3WGJCeVkwTmI0Ulcza1h1bkd1M2lmWUxUNW5pN2lLWk0tUkNMZzdhbHAtT1VXTG9xU1BRdHIzcDlwR0cyRDNOVXo4X1FEd0tjQ1JLY1duWFJyTzlTQVpXa1VvTG15Z25GUHlualVUdHFlbGNZQjZpTFFoekJrZGVJUndCVQ?oc=5",
+        "source": "B2B Marketing Ops",
+        "headline": "B2BMX Insights 2027 Predictions: ContinuumGlobal’s Marie Aiello - Demand Gen Report",
+        "summary": "B2BMX Insights 2027 Predictions: ContinuumGlobal’s Marie Aiello Demand Gen Report",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXRQaWlNTzBpS2lSX0tVRFd1TmNQMFRhV3ZiSjM5X3VQYjV0cXotTm5xWUZZTnktcmdtLUk3WEhTdFNONlFSVFZBdVJuWEdmM08zQmhOZHpkQS1xODEyRXptX2xqamlvTnJTOGxHZDd1OWZ3VFMtSW9HU0lURGIyTzNkWk1YdWhyNFFHQVBNaUFvZTJreUx6dVoxdDB6SmFoVUI0?oc=5",
         "image": "",
-        "published": "Fri, 01 Jan 2027 10:56:53 GMT"
+        "published": "Fri, 01 Jan 2027 18:01:17 GMT"
+      },
+      {
+        "source": "B2B Marketing Ops",
+        "headline": "TripleDart - yespress.io",
+        "summary": "TripleDart yespress.io",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlT3VhTVN4Um9qUFlSOVZkRXZWOTFxMHdlZVlZcEN6LVp5LWpHbVZvMWN4MV9MVTJaTXFOdnFyUmZHTVRk?oc=5",
+        "image": "",
+        "published": "Fri, 01 Jan 2027 05:48:11 GMT"
       },
       {
         "source": "B2B Marketing Ops",
@@ -325,20 +333,12 @@
         "published": "Wed, 30 Dec 2026 17:28:36 GMT"
       },
       {
-        "source": "B2B Marketing Ops",
-        "headline": "VPs of Marketing and CMOs, Take the SPS 2027 Survey Today - Demand Gen Report",
-        "summary": "VPs of Marketing and CMOs, Take the SPS 2027 Survey Today Demand Gen Report",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUkpCQ1JzV2NqbXUxdTlGRDE1TUFnSDBCOTlJU2pvNG5xUU5HajVLc2I3WFZQZ1pvZnBKWXFQcmxqV2JGUW55cF96U1I5bWJycFdVU3ZvTFRvQWRXQWk3dVhVMWZOV1hHenA2OTNCUzhNNlI3N0hialR4MUJsUTYtRm00bzgxQU9GRU8xMFpyc0lGZ0RUWGVNRGl3NzVpTHhNWG5lUndSbmU1R1hTVVJMbk5iWXF4VHhHOG1FNUVyS01pdXdCa0pkSFo0MXh4dVByQjdHTl9mRDFtUQ?oc=5",
-        "image": "",
-        "published": "Wed, 30 Dec 2026 17:03:18 GMT"
-      },
-      {
         "source": "Customer Data",
-        "headline": "FullContact-A Ziff Davis Company - Enterprise identity resolution - yespress.io",
-        "summary": "FullContact-A Ziff Davis Company - Enterprise identity resolution yespress.io",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFVVZNUHpoRWgxN3N1OTFTZVZCZVJTakgzVW9kLWV4a1B1anNJN2swY2xsSUVqWEkwbk5FMF83UlVPUkQ4NFNQajRJMWU0THpnWTd6enZzcDBPWmpzSHFKUHF3?oc=5",
+        "headline": "Zeotap - Customer Data Platform - yespress.io",
+        "summary": "Zeotap - Customer Data Platform yespress.io",
+        "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwRE1maWNpRUNPdmJUQ0dHTV9PSzdGci1KX0habE1FREpIUlYweWZCUS13N3NfR3VrT1JodXhycw?oc=5",
         "image": "",
-        "published": "Wed, 30 Dec 2026 08:00:00 GMT"
+        "published": "Wed, 30 Dec 2026 13:12:37 GMT"
       }
     ],
     "wellbeing": [
@@ -433,6 +433,14 @@
         "published": "Fri, 01 Jan 2027 01:08:55 GMT"
       },
       {
+        "source": "Taylor Fashion",
+        "headline": "Travis Kelce Reveals How He and Taylor Swift Marked Their First Christmas as Newlyweds - Harper's BAZAAR",
+        "summary": "Travis Kelce Reveals How He and Taylor Swift Marked Their First Christmas as Newlyweds Harper's BAZAAR",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnFSR0llWDdxZ3RrSVpHbFA4Z3gyQUhfRXhpR0FCV0VfWTBQVGdOajRZZXp6ZjBpcE5wOFI2OVJnYnpzcGp4VFhvTGM5bDd6b05ZbER6V2hvQktWVlJ2U0kzUTlIQlZYMkxEd0YzbTdPVWFaT2NqaThTMjJqT3o3QW5OWllxMmVmU0FzMHAyYXctRkN6c3ozWjMycTFZNUg3c2hTdTNJSEhfNE82R1E?oc=5",
+        "image": "",
+        "published": "Fri, 01 Jan 2027 17:21:00 GMT"
+      },
+      {
         "source": "Variety",
         "headline": "The Most Anticipated Films of 2027",
         "summary": "After the domestic box office rebounded and hit $10 billion for the first time since the pandemic, the bar is set high for 2027. Luckily, there are some major movies on the horizon that should please just about everyone. For many fans, the biggest movie to watch is “Avengers: Secret Wars,” arriving a year after",
@@ -463,14 +471,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c9/live/4c599300-05cd-11f2-8bbd-7fc3ccdec2af.jpg",
         "published": "Fri, 01 Jan 2027 11:19:42 GMT"
-      },
-      {
-        "source": "BBC Entertainment",
-        "headline": "The Who to return with first album in nearly eight years in 2027",
-        "summary": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
-        "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg",
-        "published": "Fri, 01 Jan 2027 09:40:46 GMT"
       }
     ],
     "animals": [
@@ -492,11 +492,11 @@
       },
       {
         "source": "Animals",
-        "headline": "Washington Bans Private Elk Ownership Under State Wildlife Rules, but Grandfathered Animals and Permits Still Create Narrow Exceptions - NewsBreak: Local News & Alerts",
-        "summary": "Washington Bans Private Elk Ownership Under State Wildlife Rules, but Grandfathered Animals and Permits Still Create Narrow Exceptions NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxORWNhSkhtTUtGZngtZ1pSVDVjX0pvRjVHYjI5YWdzRXJGT3BqcFNVS1h0YXVOdEYtVEROLVhBY0JIaHVaTk5IcDJ0X0t4dGk2dTNzTk9XVXFXRTByQ3I2Mjdad3BiczJ3NDdNUFpWRXo3X2c3M09yTFV2bno2c3BMUEhRSExJeEtTUU8yRlVTMnJhMS1kamRhb05UNnNjbmZTTlRoWk5ua0M5clkzbXdMQm9FVjNsU3ZVc1dEV1VZTUJlLWoyczZrSC1STXdULUF3RkRCZ29zWWJJSmdvUk82YXloQTF5aTV5YnFNMDhxajctTVJwb09oa2JPQzNiQTlwamhzNFhyQWhvN2dPNzVicVVOUm9PbGdEUDBLOE54aFZmcUpLSHlr?oc=5",
+        "headline": "Why Wyoming’s Efforts to Restore Trumpeter Swans Became Part of a Much Larger American Conservation Success Story - NewsBreak: Local News & Alerts",
+        "summary": "Why Wyoming’s Efforts to Restore Trumpeter Swans Became Part of a Much Larger American Conservation Success Story NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOZHkxMk5vRjNZbzN3U2h6elRoa0ZjQk4zeUd1akFxRkxHRk03RjZxTEoyaUs3ajNCX0ViMlVGVTd0aGhUQXRPM1FJSGVwUlBpVzBsX1VYOVZDM1IwSFdXaGo2WFZxSXZrUWpYMzUyLTNqWW9uNk5leDZ6alEwRG85NHM5WkRDVGFuSDNLUXUtZzdEZGVBSkFxX1JxWHl5UV8zUzlteUpUaTFQd3FkYVlfVWdpUHRQTE1ST1hMT2xyWWRSU2ZveGFGb2lWbTA1bWtCMUk3QmVOVFB4OWI5WDRMeVE3U2ktdFdrdzZPaVZrMHJISmduTjFxaldDcVdwdEVoRkpGSnJiUkxtRHQxc082YjZ3eGFocGM?oc=5",
         "image": "",
-        "published": "Fri, 01 Jan 2027 10:45:32 GMT"
+        "published": "Fri, 01 Jan 2027 14:44:55 GMT"
       },
       {
         "source": "Audubon",
@@ -542,6 +542,14 @@
     "wonderful": [
       {
         "source": "Good News Network",
+        "headline": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+        "summary": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies. The Grammy-winning rock band, led by singer Amy Lee, announced the total and thanked its fans on X. “We are so beyond grateful that so many",
+        "url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+        "image": "",
+        "published": "Fri, 01 Jan 2027 17:30:40 +0000"
+      },
+      {
+        "source": "Good News Network",
         "headline": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
         "summary": "A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services. Dominic Botea wasn’t pawing around in guts of Bell Buckle United Methodist Church’s broken organ because he was hired to fix it, but rather because he had",
         "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
@@ -555,24 +563,16 @@
         "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
         "image": "",
         "published": "Fri, 01 Jan 2027 12:00:17 +0000"
-      },
-      {
-        "source": "Good News Network",
-        "headline": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
-        "summary": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year. This included a world-first marriage back in March of two forms of infrastructure believed to be completely impossible to reconcile. GNN has already",
-        "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
-        "image": "",
-        "published": "Wed, 30 Dec 2026 20:00:07 +0000"
       }
     ]
   },
   "wonderful": {
     "source": "Good News Network",
-    "headline": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
-    "summary": "A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services. Dominic Botea wasn’t pawing around in guts of Bell Buckle United Methodist Church’s broken organ because he was hired to fix it, but rather because he had",
-    "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+    "headline": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+    "summary": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies. The Grammy-winning rock band, led by singer Amy Lee, announced the total and thanked its fans on X. “We are so beyond grateful that so many",
+    "url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
     "image": "",
-    "published": "Fri, 01 Jan 2027 14:00:39 +0000"
+    "published": "Fri, 01 Jan 2027 17:30:40 +0000"
   },
   "capybara_message": "A steady morning is not wasted time. Roots are doing work even when nobody applauds them.",
   "personalization": {
